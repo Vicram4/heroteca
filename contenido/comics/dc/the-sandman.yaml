@@ -1,0 +1,34 @@
+titulo: The Sandman
+tituloEs: Sandman
+universo: dc
+tipo: etapa
+anio: 1989
+anioFin: 1996
+numeros: "The Sandman #1-75"
+guion:
+  - Neil Gaiman
+dibujo:
+  - Sam Kieth
+  - Mike Dringenberg
+  - Jill Thompson
+  - Marc Hempel
+sinopsis: Sueño, uno de los Eternos, escapa tras décadas de cautiverio y tiene que recuperar su reino y sus objetos de poder. Es el principio de una historia sobre los sueños, las historias y el cambio.
+sinopsisEn: Dream, one of the Endless, escapes after decades of captivity and must reclaim his kingdom and his tools of power. It is the beginning of a story about dreams, stories and change.
+destacado: Una de las grandes obras de la literatura gráfica; la serie Sandman la adapta temporada a temporada.
+destacadoEn: One of the great works of graphic literature; the Sandman series adapts it season by season.
+personajes:
+  - constantine
+  - lucifer
+adaptaciones:
+  - sandman
+ediciones:
+  - editorial: ECC
+    titulo: "Sandman: La saga completa"
+    anio: 2022
+    formato: 3 tomos en cartoné
+    formatoEn: 3 hardcover volumes
+  - editorial: ECC
+    titulo: "Sandman: Edición Deluxe"
+    anio: 2017
+    formato: Tomos en cartoné
+    formatoEn: Hardcover volumes

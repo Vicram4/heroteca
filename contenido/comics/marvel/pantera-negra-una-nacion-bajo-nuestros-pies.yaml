@@ -1,0 +1,29 @@
+titulo: "Black Panther: A Nation Under Our Feet"
+tituloEs: "Pantera Negra: Una nación bajo nuestros pies"
+universo: marvel
+tipo: saga
+anio: 2016
+anioFin: 2017
+numeros: "Black Panther (vol. 6) #1-12"
+guion:
+  - Ta-Nehisi Coates
+dibujo:
+  - Brian Stelfreeze
+  - Chris Sprouse
+sinopsis: Wakanda se rebela contra su rey. T’Challa tiene que enfrentarse a revolucionarios, a hechiceros y a sus propias dudas sobre si un país puede gobernarse con un monarca.
+sinopsisEn: Wakanda rises against its king. T’Challa must face revolutionaries, sorcerers and his own doubts about whether a country can be ruled by a monarch.
+destacado: Un Pantera Negra político que convirtió Wakanda en un país con historia propia.
+destacadoEn: A political Black Panther that turned Wakanda into a country with its own history.
+personajes:
+  - black-panther
+  - shuri
+wiki:
+  - wakanda
+  - dora-milaje
+  - vibranium
+ediciones:
+  - editorial: Panini
+    titulo: Pantera Negra (vol. 2, grapa)
+    anio: 2016
+    formato: Grapa mensual
+    formatoEn: Monthly issues

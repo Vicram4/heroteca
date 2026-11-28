@@ -1,0 +1,32 @@
+titulo: Kingdom Come
+tituloEs: Kingdom Come
+universo: dc
+tipo: miniserie
+anio: 1996
+numeros: "Kingdom Come #1-4"
+guion:
+  - Mark Waid
+dibujo:
+  - Alex Ross
+sinopsis: En un futuro cercano, una nueva generación de superhumanos violentos ha desplazado a los héroes clásicos. Superman sale de su retiro y la Liga de la Justicia vuelve, pero el choque amenaza con acabar con todo.
+sinopsisEn: In the near future, a new generation of violent superhumans has pushed aside the classic heroes. Superman comes out of retirement and the Justice League returns, but the clash threatens to end everything.
+destacado: Una epopeya pintada sobre qué significa ser un héroe.
+destacadoEn: A painted epic about what being a hero means.
+personajes:
+  - superman
+  - batman
+  - wonder-woman
+  - shazam
+wiki:
+  - liga-de-la-justicia
+ediciones:
+  - editorial: ECC
+    titulo: "Kingdom Come: La saga completa"
+    anio: 2024
+    formato: Cartoné, con sus continuaciones
+    formatoEn: Hardcover, with its sequels
+  - editorial: ECC
+    titulo: Kingdom Come
+    anio: 2017
+    formato: Cartoné, con extras
+    formatoEn: Hardcover, with extras

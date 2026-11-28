@@ -1,0 +1,37 @@
+---
+/** Bloque «Cómics» de las páginas de personaje y de grupo de la Wiki: sus cómics clave, con filtros si son muchos. */
+import EstanteriaComics from './EstanteriaComics.astro';
+import type { Comic } from '../lib/comics';
+import { textos } from '../i18n';
+
+interface Props {
+  comics: Comic[];
+  etiqueta: string;
+  /** En la página de un grupo también se filtra por personaje */
+  conPersonajes?: boolean;
+}
+const { comics, etiqueta, conPersonajes = false } = Astro.props;
+const tx = textos(Astro.url);
+---
+
+{
+  comics.length > 0 && (
+    <section class="comics-rel" aria-label={etiqueta}>
+      <h2>
+        {tx.comics.enPersonaje} <span class="n">{comics.length}</span>
+      </h2>
+      <EstanteriaComics comics={comics} filtros={conPersonajes ? ['tipo', 'decada', 'personaje'] : ['tipo', 'decada', 'grupo']} etiqueta={etiqueta} minimo={8} />
+    </section>
+  )
+}
+
+<style>
+  .comics-rel {
+    margin-top: 36px;
+  }
+  .n {
+    font-size: 0.6em;
+    color: var(--txt-2);
+    vertical-align: middle;
+  }
+</style>

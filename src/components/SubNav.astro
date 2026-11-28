@@ -15,6 +15,7 @@ interface Props {
 const universo = universoLoc(Astro.props.universo, idiomaDe(Astro.url));
 const { activo } = Astro.props;
 const hayJuegos = (await getCollection('videojuegos')).some((j) => j.data.universo.id === universo.id);
+const hayComics = (await getCollection('comics')).some((c) => c.data.universo.id === universo.id);
 const enlaces = [
   { id: 'inicio', texto: tx.subnav.estanterias, url: `/${universo.id}/` },
   ...universo.data.secciones.map((s) => ({ id: s.id, texto: s.nombre, url: `/${universo.id}/${s.id}/` })),
@@ -22,6 +23,7 @@ const enlaces = [
   { id: 'personajes', texto: tx.subnav.personajes, url: `/${universo.id}/personajes/` },
   { id: 'wiki', texto: tx.subnav.wiki, url: `/${universo.id}/wiki/` },
   ...(guiasDe(universo.id).length ? [{ id: 'guias', texto: tx.subnav.guias, url: `/${universo.id}/guias/` }] : []),
+  ...(hayComics ? [{ id: 'comics', texto: tx.subnav.comics, url: `/${universo.id}/comics/` }] : []),
   ...(hayJuegos ? [{ id: 'videojuegos', texto: tx.subnav.videojuegos, url: `/${universo.id}/videojuegos/` }] : []),
   { id: 'noticias', texto: tx.subnav.noticias, url: `/${universo.id}/noticias/` },
 ];

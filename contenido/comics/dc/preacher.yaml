@@ -1,0 +1,38 @@
+titulo: Preacher
+tituloEs: Predicador
+universo: dc
+tipo: etapa
+anio: 1995
+anioFin: 2000
+numeros: "Preacher #1-66"
+guion:
+  - Garth Ennis
+dibujo:
+  - Steve Dillon
+sinopsis: Jesse Custer, un predicador de Texas, queda poseído por una entidad que le da el poder de hacer que cualquiera obedezca sus palabras. Con su exnovia y un vampiro irlandés, sale a buscar a Dios para pedirle explicaciones.
+sinopsisEn: Jesse Custer, a Texas preacher, is possessed by an entity that gives him the power to make anyone obey his words. With his ex-girlfriend and an Irish vampire, he sets out to find God and demand answers.
+destacado: Irreverente, violento y muy divertido; uno de los grandes títulos de Vertigo.
+destacadoEn: Irreverent, violent and very funny; one of Vertigo’s great titles.
+personajes:
+  - jesse-custer
+adaptaciones:
+  - preacher-t1
+  - preacher-t2
+  - preacher-t3
+  - preacher-t4
+ediciones:
+  - editorial: Panini
+    titulo: Predicador 1
+    anio: 2025
+    formato: Cartoné
+    formatoEn: Hardcover
+  - editorial: ECC
+    titulo: Predicador (edición Deluxe)
+    anio: 2019
+    formato: 6 tomos en cartoné
+    formatoEn: 6 hardcover volumes
+  - editorial: ECC
+    titulo: Predicador
+    anio: 2014
+    formato: 9 tomos
+    formatoEn: 9 volumes

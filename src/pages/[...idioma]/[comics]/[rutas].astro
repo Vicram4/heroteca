@@ -1,0 +1,154 @@
+---
+import { conIdiomas } from '../../../i18n';
+export function getStaticPaths() {
+  return conIdiomas([{ params: { comics: 'comics', rutas: 'rutas-de-lectura' } }], () => ({ comics: 'comics', rutas: 'reading-orders' }));
+}
+/** Rutas de lectura: listas ordenadas de cómics clave (src/config/comics.ts → RUTAS_LECTURA), por universo. */
+import Base from '../../../layouts/Base.astro';
+import { universosActivos } from '../../../lib/datos';
+import { todosLosComics, rutaLoc } from '../../../lib/comics';
+import { RUTAS_LECTURA } from '../../../config/comics';
+import { textos, idiomaDe } from '../../../i18n';
+import { universoLoc } from '../../../i18n/datos';
+const tx = textos(Astro.url);
+const idioma = idiomaDe(Astro.url);
+const v = tx.comics;
+const universos = (await universosActivos()).map((u) => universoLoc(u, idioma));
+const comics = new Map((await todosLosComics(idioma)).map((c) => [c.id, c]));
+const porUniverso = universos
+  .map((u) => ({ u, rutas: RUTAS_LECTURA.filter((r) => r.universo === u.id).map((r) => rutaLoc(r, idioma)) }))
+  .filter((x) => x.rutas.length);
+---
+
+<Base
+  titulo={v.rutasSeo}
+  descripcion={v.rutasDescripcion}
+  migas={[{ nombre: 'Heroteca', url: '/' }, { nombre: v.titulo, url: '/comics/' }, { nombre: v.rutas, url: '/comics/rutas-de-lectura/' }]}
+  datos={{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: v.rutasTitulo }}
+>
+  <div class="contenedor pagina-rutas">
+    <header class="cab">
+      <h1>{v.rutasTitulo}</h1>
+      <p>{v.rutasIntro}</p>
+      <nav aria-label={v.rutas}>
+        <ul class="indice">
+          {porUniverso.flatMap(({ rutas }) => rutas).map((r) => <li><a class="pastilla" href={`#${r.id}`}>{r.nombre}</a></li>)}
+        </ul>
+      </nav>
+    </header>
+    {
+      porUniverso.map(({ u, rutas }) => (
+        <section aria-labelledby={`u-${u.id}`}>
+          <h2 id={`u-${u.id}`}>{u.data.nombre}</h2>
+          {rutas.map((r) => (
+            <article class="ruta" id={r.id} aria-labelledby={`t-${r.id}`}>
+              <h3 id={`t-${r.id}`}>{r.nombre}</h3>
+              <p class="intro">{r.intro}</p>
+              <ol class="pasos">
+                {r.pasos.map((id, i) => {
+                  const c = comics.get(id);
+                  return c ? (
+                    <li data-comic={c.id}>
+                      <span class="n" aria-hidden="true">{i + 1}</span>
+                      <div>
+                        <a href={`/${c.universo}/comics/${c.id}/`}><strong>{c.titulo}</strong></a>
+                        <span class="meta"> · {c.anios} · {c.guion.join(', ')}</span>
+                        <span class="leido" aria-label={v.leido}>✓</span>
+                        <p>{c.destacado}</p>
+                        {c.ediciones[0] && <p class="edicion">{c.ediciones[0].editorial}: <em>{c.ediciones[0].titulo}</em> ({c.ediciones[0].anio})</p>}
+                      </div>
+                    </li>
+                  ) : null;
+                })}
+              </ol>
+            </article>
+          ))}
+        </section>
+      ))
+    }
+    <p class="fuente">{v.fuente}</p>
+  </div>
+</Base>
+
+<script>
+  import { iniciarLeidos } from '../../../lib/leidos';
+  iniciarLeidos();
+</script>
+
+<style>
+  .pagina-rutas {
+    padding-bottom: 48px;
+  }
+  .cab {
+    padding-top: clamp(20px, 4vw, 36px);
+  }
+  .cab > p {
+    max-width: 70ch;
+    color: var(--txt-2);
+  }
+  .indice {
+    list-style: none;
+    margin: 12px 0 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  section {
+    margin-top: 40px;
+  }
+  .ruta {
+    margin-top: 28px;
+    scroll-margin-top: 90px;
+  }
+  .intro {
+    max-width: 70ch;
+    color: var(--txt-2);
+  }
+  .pasos {
+    list-style: none;
+    margin: 14px 0 0;
+    padding: 0;
+    display: grid;
+    gap: 14px;
+    max-width: 78ch;
+  }
+  .pasos li {
+    display: grid;
+    grid-template-columns: 2.2em 1fr;
+    gap: 12px;
+    align-items: start;
+  }
+  .n {
+    display: grid;
+    place-items: center;
+    width: 2.2em;
+    height: 2.2em;
+    border-radius: 50%;
+    background: var(--sup-2);
+    border: 1px solid var(--borde);
+    font-weight: 700;
+  }
+  .pasos p {
+    margin: 4px 0 0;
+  }
+  .meta,
+  .edicion {
+    font-size: 0.88rem;
+    color: var(--txt-2);
+  }
+  .leido {
+    display: none;
+    margin-left: 6px;
+    color: var(--visto-txt);
+    font-weight: 700;
+  }
+  li[data-leido] .leido {
+    display: inline;
+  }
+  .fuente {
+    margin-top: 36px;
+    font-size: 0.82rem;
+    color: var(--txt-2);
+  }
+</style>

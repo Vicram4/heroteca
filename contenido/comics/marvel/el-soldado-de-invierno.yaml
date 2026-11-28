@@ -1,0 +1,39 @@
+titulo: "Captain America: Winter Soldier"
+tituloEs: "Capitán América: El Soldado de Invierno"
+universo: marvel
+tipo: saga
+anio: 2005
+anioFin: 2006
+numeros: "Captain America (vol. 5) #1-14"
+guion:
+  - Ed Brubaker
+dibujo:
+  - Steve Epting
+  - Michael Lark
+sinopsis: "Un asesino soviético que no envejece aparece en varios atentados, y Steve Rogers empieza a sospechar algo imposible: que su compañero Bucky, muerto en la guerra, sigue vivo."
+sinopsisEn: "A Soviet assassin who does not age turns up in several attacks, and Steve Rogers begins to suspect the impossible: that his partner Bucky, killed in the war, is still alive."
+destacado: Devolvió a Bucky a la vida con un thriller de espías; la película de 2014 lo sigue de cerca.
+destacadoEn: It brought Bucky back with a spy thriller; the 2014 film follows it closely.
+personajes:
+  - capitan-america
+  - soldado-de-invierno
+  - red-skull
+  - sharon-carter
+  - nick-fury
+  - falcon
+wiki:
+  - shield
+  - hydra
+adaptaciones:
+  - capitan-america-el-soldado-de-invierno
+ediciones:
+  - editorial: Panini
+    titulo: "Marvel Must-Have. Capitán América: El Soldado de Invierno"
+    anio: 2021
+    formato: Cartoné
+    formatoEn: Hardcover
+  - editorial: Panini
+    titulo: "Marvel Deluxe. Capitán América 2: El Soldado de Invierno"
+    anio: 2009
+    formato: Cartoné
+    formatoEn: Hardcover

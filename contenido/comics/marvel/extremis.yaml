@@ -1,0 +1,33 @@
+titulo: "Iron Man: Extremis"
+tituloEs: "Iron Man: Extremis"
+universo: marvel
+tipo: saga
+anio: 2005
+anioFin: 2006
+numeros: "Iron Man (vol. 4) #1-6"
+guion:
+  - Warren Ellis
+dibujo:
+  - Adi Granov
+sinopsis: Un virus experimental que reescribe el cuerpo humano cae en malas manos, y Tony Stark tiene que replantearse qué es Iron Man, por fuera y por dentro.
+sinopsisEn: An experimental virus that rewrites the human body falls into the wrong hands, and Tony Stark has to rethink what Iron Man is, outside and in.
+destacado: Modernizó a Iron Man y su estética; Iron Man 3 adaptó el virus Extremis.
+destacadoEn: It modernised Iron Man and his look; Iron Man 3 adapted the Extremis virus.
+personajes:
+  - iron-man
+  - pepper-potts
+wiki:
+  - reactor-arc
+adaptaciones:
+  - iron-man-3
+ediciones:
+  - editorial: Panini
+    titulo: "Marvel Essentials 20. Iron Man: Extremis"
+    anio: 2025
+    formato: Rústica
+    formatoEn: Paperback
+  - editorial: Panini
+    titulo: "Marvel Deluxe. Iron Man: Extremis"
+    anio: 2013
+    formato: Cartoné, con extras
+    formatoEn: Hardcover, with extras

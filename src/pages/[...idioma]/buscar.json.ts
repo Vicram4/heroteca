@@ -16,6 +16,7 @@ import { rutaEnIdioma } from '../../i18n/rutas';
 import { seccionLoc, personajeLoc, entradaWikiLoc } from '../../i18n/datos';
 import { entradasWikiDe } from '../../lib/wiki';
 import { todosLosJuegos, imagenIgdb } from '../../lib/videojuegos';
+import { todosLosComics } from '../../lib/comics';
 
 export async function GET({ params }: { params: { idioma?: string } }) {
   const idioma: Idioma = params.idioma === 'en' ? 'en' : 'es';
@@ -120,5 +121,23 @@ export async function GET({ params }: { params: { idioma?: string } }) {
         i: j.portada ? imagenIgdb(j.portada, 'cover_small') : undefined,
       })),
   );
-  return new Response(JSON.stringify([...personajes, ...entradasWiki, ...interpretes, ...items, ...juegos]), { headers: { 'Content-Type': 'application/json; charset=utf-8' } });
+  // Cómics
+  const comics = await Promise.all(
+    (await todosLosComics(idioma))
+      .filter((c) => activos.has(c.universo))
+      .map(async (c) => ({
+        t: c.titulo,
+        o: c.otroTitulo ?? '',
+        a: [],
+        r: c.guion.join(' · '),
+        u: await rutaEnIdioma(`/${c.universo}/comics/${c.id}/`, idioma),
+        y: c.anio,
+        k: idioma === 'en' ? 'Comic' : 'Cómic',
+        c: 'comic',
+        n: '',
+        s: `${activos.get(c.universo)!.data.nombre} · ${tx.comics.titulo}`,
+        i: undefined,
+      })),
+  );
+  return new Response(JSON.stringify([...personajes, ...entradasWiki, ...interpretes, ...items, ...juegos, ...comics]), { headers: { 'Content-Type': 'application/json; charset=utf-8' } });
 }

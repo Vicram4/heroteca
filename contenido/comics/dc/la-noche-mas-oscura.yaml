@@ -1,0 +1,37 @@
+titulo: Blackest Night
+tituloEs: "Green Lantern: La noche más oscura"
+universo: dc
+tipo: evento
+anio: 2009
+anioFin: 2010
+numeros: "Blackest Night #0-8, Green Lantern #43-52"
+guion:
+  - Geoff Johns
+dibujo:
+  - Ivan Reis
+  - Doug Mahnke
+sinopsis: Unos anillos negros resucitan a los héroes y villanos muertos como un ejército de no-muertos. Hal Jordan tiene que unir a todos los cuerpos de linternas del espectro emocional para detenerlos.
+sinopsisEn: Black rings raise dead heroes and villains as an army of the undead. Hal Jordan must unite every lantern corps of the emotional spectrum to stop them.
+destacado: La culminación de la gran etapa de Geoff Johns en Linterna Verde.
+destacadoEn: The culmination of Geoff Johns’s great Green Lantern run.
+personajes:
+  - linterna-verde
+  - sinestro
+  - flash
+wiki:
+  - cuerpo-de-linternas-verdes
+  - anillo-de-poder
+ediciones:
+  - editorial: ECC
+    titulo: "Green Lantern: La noche más oscura (edición Deluxe)"
+    anio: 2018
+    formato: Cartoné
+    formatoEn: Hardcover
+  - editorial: ECC
+    titulo: La noche más oscura XP
+    anio: 2019
+    formato: Tomos con todos los cruces
+    formatoEn: Volumes with every tie-in
+  - editorial: Planeta DeAgostini
+    titulo: "Green Lantern: La noche más oscura"
+    anio: 2010

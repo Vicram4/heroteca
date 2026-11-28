@@ -1,0 +1,47 @@
+titulo: Civil War
+tituloEs: Civil War
+universo: marvel
+tipo: evento
+anio: 2006
+anioFin: 2007
+numeros: "Civil War #1-7"
+guion:
+  - Mark Millar
+dibujo:
+  - Steve McNiven
+sinopsis: Tras una tragedia causada por un combate entre héroes y villanos, el gobierno obliga a los superhumanos a registrarse. Iron Man apoya la ley; el Capitán América se niega, y los héroes acaban luchando entre ellos.
+sinopsisEn: After a tragedy caused by a fight between heroes and villains, the government forces superhumans to register. Iron Man backs the law; Captain America refuses, and the heroes end up fighting each other.
+destacado: "El evento que más se ha discutido en Marvel; Capitán América: Civil War lo adaptó a su manera."
+destacadoEn: "Marvel’s most debated event; Captain America: Civil War adapted it in its own way."
+personajes:
+  - capitan-america
+  - iron-man
+  - spider-man
+  - mr-fantastico
+  - mujer-invisible
+  - falcon
+  - luke-cage
+wiki:
+  - vengadores
+  - shield
+  - acuerdos-de-sokovia
+adaptaciones:
+  - capitan-america-civil-war
+gcd: 17672
+ediciones:
+  - editorial: Panini
+    titulo: Marvel Must-Have. Civil War
+    anio: 2020
+    formato: Cartoné
+    formatoEn: Hardcover
+  - editorial: Panini
+    titulo: Marvel Deluxe. Civil War
+    anio: 2010
+    formato: Cartoné
+    formatoEn: Hardcover
+  - editorial: Panini
+    titulo: Civil War (grapa)
+    anio: 2007
+    formato: 7 números
+    formatoEn: 7 issues
+    gcd: 36333

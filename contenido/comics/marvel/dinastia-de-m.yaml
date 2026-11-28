@@ -1,0 +1,41 @@
+titulo: House of M
+tituloEs: Dinastía de M
+universo: marvel
+tipo: evento
+anio: 2005
+numeros: "House of M #1-8"
+guion:
+  - Brian Michael Bendis
+dibujo:
+  - Olivier Coipel
+sinopsis: "Wanda Maximoff, rota por la pérdida, reescribe la realidad: los mutantes gobiernan el mundo y cada héroe vive la vida que siempre quiso. Solo unos pocos recuerdan cómo era todo antes."
+sinopsisEn: "Wanda Maximoff, broken by loss, rewrites reality: mutants rule the world and every hero lives the life they always wanted. Only a few remember how things were before."
+destacado: Cambió el destino de los mutantes con tres palabras y marcó a la Bruja Escarlata para siempre.
+destacadoEn: It changed the mutants’ fate with three words and marked the Scarlet Witch forever.
+personajes:
+  - bruja-escarlata
+  - magneto
+  - mercurio
+  - lobezno
+  - spider-man
+  - capitan-america
+wiki:
+  - x-men
+  - vengadores
+  - mutantes
+ediciones:
+  - editorial: Panini
+    titulo: Marvel Omnibus. Dinastía de M
+    anio: 2023
+    formato: Ómnibus, con los cruces
+    formatoEn: Omnibus, with tie-ins
+  - editorial: Panini
+    titulo: Marvel Must-Have. Dinastía de M
+    anio: 2021
+    formato: Cartoné
+    formatoEn: Hardcover
+  - editorial: Panini
+    titulo: Marvel Deluxe. Dinastía de M
+    anio: 2009
+    formato: Cartoné
+    formatoEn: Hardcover

@@ -16,9 +16,10 @@ import { actores } from '../lib/actores';
 import { JUEGOS } from '../config/juegos';
 import { todosLosEstrenos } from '../lib/proximamente';
 import { fichasJuego } from '../lib/videojuegos';
+import { fichasComic } from '../lib/comics';
 
 /** Palabras fijas de las direcciones. */
-export const SEGMENTOS = { personajes: 'characters', carpetas: 'folders', guias: 'guides', acerca: 'about', privacidad: 'privacy', proximamente: 'coming-soon', miProgreso: 'my-progress', miAno: 'my-year',recomendaciones: 'recommendations', estadisticas: 'stats', actores: 'actors', noticias: 'news', pasatiempos: 'games', maraton: 'marathon', rankings: 'rankings', poscreditos: 'post-credits', novedades: 'whats-new', wiki: 'wiki', dondeVer: 'where-to-watch', estrenos: 'releases', insertar: 'embed', series: 'series', videojuegos: 'video-games' } as const;
+export const SEGMENTOS = { personajes: 'characters', carpetas: 'folders', guias: 'guides', acerca: 'about', privacidad: 'privacy', proximamente: 'coming-soon', miProgreso: 'my-progress', miAno: 'my-year',recomendaciones: 'recommendations', estadisticas: 'stats', actores: 'actors', noticias: 'news', pasatiempos: 'games', maraton: 'marathon', rankings: 'rankings', poscreditos: 'post-credits', novedades: 'whats-new', wiki: 'wiki', dondeVer: 'where-to-watch', estrenos: 'releases', insertar: 'embed', series: 'series', videojuegos: 'video-games', comics: 'comics', rutasLectura: 'reading-orders' } as const;
 export type Segmento = keyof typeof SEGMENTOS;
 export const segmento = (s: Segmento, idioma: 'es' | 'en') => (idioma === 'en' ? SEGMENTOS[s] : s);
 
@@ -46,6 +47,8 @@ interface Tablas {
   series: Map<string, string>;
   /** Id del videojuego → slug inglés */
   juegos: Map<string, string>;
+  /** Id del cómic → slug inglés */
+  comics: Map<string, string>;
   /** Dirección española completa → inglesa, y al revés */
   aIngles: Map<string, string>;
   aEspanol: Map<string, string>;
@@ -121,6 +124,15 @@ async function calcular(): Promise<Tablas> {
     const base = slug(j.data.tituloEn ?? j.data.titulo);
     juegos.set(j.id, libre(usadosJ.get(U)!, [base || j.id, `${base}-${j.data.anio ?? ''}`, j.id]));
   }
+  // Cómics: título original (en inglés) dentro de cada universo
+  const comics = new Map<string, string>();
+  const usadosC = new Map<string, Set<string>>();
+  for (const c of (await fichasComic()).sort((a, b) => a.id.localeCompare(b.id))) {
+    const U = c.data.universo.id;
+    if (!usadosC.has(U)) usadosC.set(U, new Set());
+    const base = slug(c.data.titulo);
+    comics.set(c.id, libre(usadosC.get(U)!, [base || c.id, `${base}-${c.data.anio}`, c.id]));
+  }
   const guias = new Map(GUIAS.map((g) => [g.id, g.idEn ?? g.id]));
   // Series con varias temporadas (/<universo>/series/<serie>/): título inglés de su primera temporada
   const series = new Map<string, string>();
@@ -154,6 +166,8 @@ async function calcular(): Promise<Tablas> {
     ['/novedades/', `/en/${SEGMENTOS.novedades}/`],
     ['/donde-ver/', `/en/${SEGMENTOS.dondeVer}/`],
     ['/videojuegos/', `/en/${SEGMENTOS.videojuegos}/`],
+    ['/comics/', `/en/${SEGMENTOS.comics}/`],
+    ['/comics/rutas-de-lectura/', `/en/${SEGMENTOS.comics}/${SEGMENTOS.rutasLectura}/`],
   ]);
   for (const m of mesesConEstrenos()) aIngles.set(`/estrenos/${rutaMes(m, 'es')}/`, `/en/${SEGMENTOS.estrenos}/${rutaMes(m, 'en')}/`);
   for (const a of await aniosConEstrenos()) aIngles.set(`/estrenos/${a}/`, `/en/${SEGMENTOS.estrenos}/${a}/`);
@@ -172,6 +186,7 @@ async function calcular(): Promise<Tablas> {
     aIngles.set(`/${U}/guias/`, `/en/${U}/${SEGMENTOS.guias}/`);
     aIngles.set(`/${U}/wiki/`, `/en/${U}/${SEGMENTOS.wiki}/`);
     aIngles.set(`/${U}/videojuegos/`, `/en/${U}/${SEGMENTOS.videojuegos}/`);
+    aIngles.set(`/${U}/comics/`, `/en/${U}/${SEGMENTOS.comics}/`);
     for (const s of u.data.secciones) for (const c of s.carpetas) aIngles.set(`/${U}/carpetas/${c.numero}/`, `/en/${U}/${SEGMENTOS.carpetas}/${c.numero}/`);
   }
   for (const p of await getCollection('personajes')) {
@@ -189,9 +204,13 @@ async function calcular(): Promise<Tablas> {
     const U = j.data.universo.id;
     if (activos.has(U)) aIngles.set(`/${U}/videojuegos/${j.id}/`, `/en/${U}/${SEGMENTOS.videojuegos}/${juegos.get(j.id)}/`);
   }
+  for (const c of await fichasComic()) {
+    const U = c.data.universo.id;
+    if (activos.has(U)) aIngles.set(`/${U}/comics/${c.id}/`, `/en/${U}/${SEGMENTOS.comics}/${comics.get(c.id)}/`);
+  }
   for (const g of GUIAS) aIngles.set(`/${g.universo}/guias/${g.id}/`, `/en/${g.universo}/${SEGMENTOS.guias}/${guias.get(g.id)}/`);
   const aEspanol = new Map([...aIngles].map(([es, en]) => [en, es]));
-  return { fichas, secciones, personajes, wiki, sagas, guias, series, juegos, aIngles, aEspanol };
+  return { fichas, secciones, personajes, wiki, sagas, guias, series, juegos, comics, aIngles, aEspanol };
 }
 
 /** Dirección inglesa de una dirección española (si no está en las tablas, se le pone /en delante). */

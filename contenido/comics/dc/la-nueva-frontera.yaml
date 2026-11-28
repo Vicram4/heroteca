@@ -1,0 +1,41 @@
+titulo: "DC: The New Frontier"
+tituloEs: "JLA: La nueva frontera"
+universo: dc
+tipo: miniserie
+anio: 2004
+numeros: "DC: The New Frontier #1-6"
+guion:
+  - Darwyn Cooke
+dibujo:
+  - Darwyn Cooke
+sinopsis: En los años cincuenta, con la caza de brujas y la carrera espacial de fondo, los héroes de DC están prohibidos o escondidos. Una amenaza antigua obliga a una nueva generación a unirse por primera vez.
+sinopsisEn: In the 1950s, against the backdrop of the witch hunts and the space race, DC’s heroes are banned or in hiding. An ancient threat forces a new generation to unite for the first time.
+destacado: Una carta de amor a la Edad de Plata, con un dibujo inolvidable; adaptada en película de animación.
+destacadoEn: A love letter to the Silver Age, with unforgettable art; adapted as an animated film.
+personajes:
+  - linterna-verde
+  - martian-manhunter
+  - flash
+  - superman
+  - batman
+  - wonder-woman
+wiki:
+  - liga-de-la-justicia
+adaptaciones:
+  - la-liga-de-la-justicia-la-nueva-frontera
+ediciones:
+  - editorial: ECC
+    titulo: "Grandes Novelas Gráficas de DC 15. JLA: La nueva frontera"
+    anio: 2024
+    formato: Cartoné
+    formatoEn: Hardcover
+  - editorial: ECC
+    titulo: "JLA: La nueva frontera"
+    anio: 2016
+    formato: Cartoné
+    formatoEn: Hardcover
+  - editorial: Planeta DeAgostini
+    titulo: The New Frontier
+    anio: 2005
+    formato: 2 tomos
+    formatoEn: 2 volumes

@@ -1,0 +1,32 @@
+titulo: Demon in a Bottle
+tituloEs: El demonio en una botella
+universo: marvel
+tipo: saga
+anio: 1979
+numeros: "Iron Man #120-128"
+guion:
+  - David Michelinie
+  - Bob Layton
+dibujo:
+  - John Romita Jr.
+  - Bob Layton
+sinopsis: Mientras un rival le arrebata el control de su armadura y de su empresa, Tony Stark se refugia cada vez más en la bebida, hasta que el peor enemigo de Iron Man es él mismo.
+sinopsisEn: As a rival takes control of his armour and his company, Tony Stark leans more and more on drink, until Iron Man’s worst enemy is himself.
+destacado: Una de las primeras historias de superhéroes sobre el alcoholismo, contada sin moralina.
+destacadoEn: One of the first superhero stories about alcoholism, told without preaching.
+personajes:
+  - iron-man
+  - maquina-de-guerra
+wiki:
+  - shield
+adaptaciones:
+  - iron-man-2
+ediciones:
+  - editorial: Panini
+    titulo: "Marvel Gold. Iron Man 2: El demonio en una botella"
+    anio: 2010
+    formato: Rústica
+    formatoEn: Paperback
+  - editorial: Surco
+    titulo: "Hombre de Hierro 1: El demonio en la botella"
+    anio: 1983

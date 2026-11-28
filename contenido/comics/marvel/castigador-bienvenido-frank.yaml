@@ -1,0 +1,26 @@
+titulo: "The Punisher: Welcome Back, Frank"
+tituloEs: "El Castigador: Bienvenido a casa, Frank"
+universo: marvel
+tipo: saga
+anio: 2000
+anioFin: 2001
+numeros: "The Punisher (vol. 5) #1-12"
+guion:
+  - Garth Ennis
+dibujo:
+  - Steve Dillon
+sinopsis: Frank Castle vuelve a Nueva York para acabar con la familia Gnucci, mientras la policía, sus vecinos y un puñado de imitadores torpes complican la guerra con humor muy negro.
+sinopsisEn: Frank Castle returns to New York to take down the Gnucci crime family, while the police, his neighbours and a handful of clumsy copycats complicate the war with pitch-black humour.
+destacado: Rescató al Castigador y le dio el tono que inspiró la película de 2004.
+destacadoEn: It rescued the Punisher and gave him the tone that inspired the 2004 film.
+personajes:
+  - punisher
+  - daredevil
+adaptaciones:
+  - the-punisher-2004
+ediciones:
+  - editorial: Panini
+    titulo: Marvel Saga. El Castigador de Ennis y Dillon 1
+    anio: 2024
+    formato: Cartoné
+    formatoEn: Hardcover

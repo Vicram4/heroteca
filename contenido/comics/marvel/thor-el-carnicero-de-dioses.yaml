@@ -1,0 +1,33 @@
+titulo: "Thor: God of Thunder – The God Butcher"
+tituloEs: "Thor: El carnicero de dioses"
+universo: marvel
+tipo: saga
+anio: 2012
+anioFin: 2013
+numeros: "Thor: God of Thunder #1-11"
+guion:
+  - Jason Aaron
+dibujo:
+  - Esad Ribić
+sinopsis: Tres Thor de tres épocas distintas —el joven, el vengador y el viejo rey— se enfrentan a Gorr, un ser que ha jurado matar a todos los dioses del universo.
+sinopsisEn: Three Thors from three eras —the young one, the Avenger and the old king— face Gorr, a being who has sworn to kill every god in the universe.
+destacado: "Arranque de la gran etapa de Jason Aaron; Thor: Love and Thunder tomó a Gorr de aquí."
+destacadoEn: "The start of Jason Aaron’s great run; Thor: Love and Thunder took Gorr from here."
+personajes:
+  - thor
+wiki:
+  - asgard
+  - mjolnir
+adaptaciones:
+  - thor-love-and-thunder
+ediciones:
+  - editorial: Panini
+    titulo: "Thor de Jason Aaron 1: El carnicero de dioses"
+    anio: 2018
+    formato: "Cartoné, God of Thunder #1-12"
+    formatoEn: "Hardcover, God of Thunder #1-12"
+  - editorial: Panini
+    titulo: Thor (vol. 5, grapa)
+    anio: 2013
+    formato: Grapa mensual
+    formatoEn: Monthly issues

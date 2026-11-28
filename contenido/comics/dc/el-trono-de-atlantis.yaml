@@ -1,0 +1,38 @@
+titulo: Throne of Atlantis
+tituloEs: "Liga de la Justicia: El trono de Atlantis"
+universo: dc
+tipo: saga
+anio: 2012
+anioFin: 2013
+numeros: "Justice League (vol. 2) #15-17, Aquaman (vol. 7) #15-16"
+guion:
+  - Geoff Johns
+dibujo:
+  - Ivan Reis
+  - Paul Pelletier
+sinopsis: Un ataque contra Atlantis desata la guerra entre el reino submarino y la superficie. Aquaman queda dividido entre la Liga de la Justicia y su hermano Orm, el nuevo rey.
+sinopsisEn: An attack on Atlantis sparks war between the undersea kingdom and the surface. Aquaman is torn between the Justice League and his brother Orm, the new king.
+destacado: Consolidó al Aquaman moderno; adaptado en película de animación y fuente de Aquaman (2018).
+destacadoEn: It cemented the modern Aquaman; adapted as an animated film and a source for Aquaman (2018).
+personajes:
+  - aquaman
+  - mera
+  - batman
+  - superman
+wiki:
+  - atlantida
+  - liga-de-la-justicia
+adaptaciones:
+  - la-liga-de-la-justicia-el-trono-de-atlantis
+  - aquaman
+ediciones:
+  - editorial: ECC
+    titulo: Liga de la Justicia de Geoff Johns 3
+    anio: 2016
+    formato: Cartoné
+    formatoEn: Hardcover
+  - editorial: ECC
+    titulo: "Liga de la Justicia: El trono de Atlantis"
+    anio: 2014
+    formato: Rústica
+    formatoEn: Paperback

@@ -1,0 +1,29 @@
+titulo: Marvels
+tituloEs: Marvels
+universo: marvel
+tipo: miniserie
+anio: 1994
+numeros: "Marvels #0-4"
+guion:
+  - Kurt Busiek
+dibujo:
+  - Alex Ross
+sinopsis: "Un fotógrafo de prensa, Phil Sheldon, cuenta desde la calle cómo fue vivir la llegada de los superhéroes: de la Antorcha Humana original a la muerte de Gwen Stacy."
+sinopsisEn: "A press photographer, Phil Sheldon, tells from street level what it was like to live through the arrival of superheroes: from the original Human Torch to the death of Gwen Stacy."
+destacado: "La historia de Marvel vista por la gente corriente, pintada a mano por Alex Ross: la mejor puerta de entrada a los clásicos."
+destacadoEn: "Marvel history seen by ordinary people, hand-painted by Alex Ross: the best way into the classics."
+personajes:
+  - capitan-america
+  - spider-man
+  - gwen-stacy
+  - silver-surfer
+wiki:
+  - vengadores
+  - cuatro-fantasticos
+  - x-men
+ediciones:
+  - editorial: Panini
+    titulo: Marvel Must-Have. Marvels
+    anio: 2021
+    formato: Cartoné
+    formatoEn: Hardcover

@@ -1,0 +1,38 @@
+titulo: "Batman: Hush"
+tituloEs: "Batman: Silencio"
+universo: dc
+tipo: saga
+anio: 2002
+anioFin: 2003
+numeros: "Batman #608-619"
+guion:
+  - Jeph Loeb
+dibujo:
+  - Jim Lee
+sinopsis: Alguien manipula a los enemigos de Batman para atacarle uno detrás de otro. Detrás está Silencio, un villano vendado que parece conocer todos los secretos de Bruce Wayne.
+sinopsisEn: Someone is manipulating Batman’s enemies to attack him one after another. Behind it is Hush, a bandaged villain who seems to know all of Bruce Wayne’s secrets.
+destacado: Un desfile de villanos dibujado por Jim Lee; adaptado en película de animación.
+destacadoEn: A parade of villains drawn by Jim Lee; adapted as an animated film.
+personajes:
+  - batman
+  - catwoman
+  - superman
+  - joker
+  - hiedra-venenosa
+  - killer-croc
+wiki:
+  - gotham
+adaptaciones:
+  - batman-hush
+ediciones:
+  - editorial: ECC
+    titulo: "Batman: Silencio (edición Deluxe)"
+    anio: 2019
+    formato: Cartoné
+    formatoEn: Hardcover
+  - editorial: ECC
+    titulo: "Batman Legends: Silencio"
+    anio: 2021
+  - editorial: Planeta DeAgostini
+    titulo: "Batman: Silencio"
+    anio: 2011

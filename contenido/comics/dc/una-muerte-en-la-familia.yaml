@@ -1,0 +1,34 @@
+titulo: A Death in the Family
+tituloEs: "Batman: Una muerte en la familia"
+universo: dc
+tipo: saga
+anio: 1988
+anioFin: 1989
+numeros: "Batman #426-429"
+guion:
+  - Jim Starlin
+dibujo:
+  - Jim Aparo
+sinopsis: Jason Todd, el segundo Robin, busca a su madre biológica por Oriente Medio. El viaje le lleva directamente a las manos del Joker.
+sinopsisEn: Jason Todd, the second Robin, searches the Middle East for his birth mother. The trip leads him straight into the Joker’s hands.
+destacado: "Los lectores votaron por teléfono el destino de Robin; Batman: Capucha Roja parte de aquí."
+destacadoEn: "Readers voted by phone on Robin’s fate; Batman: Under the Red Hood starts from here."
+personajes:
+  - batman
+  - robin
+  - joker
+wiki:
+  - gotham
+adaptaciones:
+  - batman-capucha-roja
+ediciones:
+  - editorial: ECC
+    titulo: "Batman: Una muerte en la familia"
+    anio: 2017
+    formato: Cartoné, con Batman Annual 25
+    formatoEn: Hardcover, with Batman Annual 25
+  - editorial: ECC
+    titulo: "DC Pocket 88. Batman: Una muerte en la familia"
+    anio: 2024
+    formato: Bolsillo
+    formatoEn: Pocket format

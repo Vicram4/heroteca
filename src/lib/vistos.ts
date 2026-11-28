@@ -11,6 +11,7 @@
  * Al cambiar algo se lanza el evento «heroteca:vistos» en window (también si cambia en otra pestaña).
  */
 import { leerJugados, guardarJugados } from './jugados';
+import { leerLeidos, guardarLeidos } from './leidos';
 
 const CLAVE = 'heroteca:vistos';
 const CLAVE_FECHAS = 'heroteca:vistos-fechas';
@@ -70,7 +71,7 @@ function hoy() {
 
 /** Datos de la copia de seguridad. Los lectores de la versión 1 solo miran «vistos», que no cambia. */
 export function copiaDeVistos() {
-  return { app: 'heroteca', version: 2, fecha: new Date().toISOString(), vistos: [...leerVistos()].sort(), fechas: Object.fromEntries(leerFechas()), jugados: [...leerJugados()].sort() };
+  return { app: 'heroteca', version: 2, fecha: new Date().toISOString(), vistos: [...leerVistos()].sort(), fechas: Object.fromEntries(leerFechas()), jugados: [...leerJugados()].sort(), leidos: [...leerLeidos()].sort() };
 }
 
 /**
@@ -94,6 +95,12 @@ export function importarVistos(datos: any) {
     const jugados = leerJugados();
     datos.jugados.filter((x: unknown) => typeof x === 'string').forEach((x: string) => jugados.add(x));
     guardarJugados(jugados);
+  }
+  // Cómics leídos (copias desde que existen)
+  if (Array.isArray(datos?.leidos)) {
+    const leidos = leerLeidos();
+    datos.leidos.filter((x: unknown) => typeof x === 'string').forEach((x: string) => leidos.add(x));
+    guardarLeidos(leidos);
   }
   return vistos.size;
 }

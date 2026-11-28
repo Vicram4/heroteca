@@ -1,0 +1,29 @@
+titulo: "Amazing Fantasy #15"
+tituloEs: "Amazing Fantasy 15: el origen de Spider-Man"
+universo: marvel
+tipo: numero
+anio: 1962
+numeros: "Amazing Fantasy #15"
+guion:
+  - Stan Lee
+dibujo:
+  - Steve Ditko
+sinopsis: Peter Parker, un estudiante tímido y brillante, recibe la picadura de una araña radiactiva y gana sus poderes. Los usa primero para hacerse famoso, hasta que una decisión egoísta le cuesta lo que más quiere.
+sinopsisEn: Peter Parker, a shy and brilliant student, is bitten by a radioactive spider and gains its powers. He first uses them to get famous, until one selfish choice costs him what he loves most.
+destacado: Once páginas que crearon al héroe más popular de Marvel y la idea de que un gran poder conlleva una gran responsabilidad.
+destacadoEn: Eleven pages that created Marvel’s most popular hero and the idea that with great power comes great responsibility.
+personajes:
+  - spider-man
+  - tia-may
+adaptaciones:
+  - spider-man-2002
+  - the-amazing-spider-man
+ediciones:
+  - editorial: Panini
+    titulo: Biblioteca Marvel. El Asombroso Spiderman 1
+    anio: 2023
+    formato: "Rústica, con Amazing Spider-Man #1-4"
+    formatoEn: "Paperback, with Amazing Spider-Man #1-4"
+  - editorial: Panini
+    titulo: Spiderman de Stan Lee y Steve Ditko 1
+    anio: 2006

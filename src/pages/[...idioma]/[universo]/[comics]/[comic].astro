@@ -1,0 +1,382 @@
+---
+import { tablasEn } from '../../../../i18n/rutas';
+import { conIdiomas } from '../../../../i18n';
+/**
+ * Ficha de un cómic: de qué va, por qué importa, autores, ediciones en España (la más reciente primero),
+ * películas y series que inspiró, rutas de lectura en las que está (anterior y siguiente), personajes y Wiki.
+ */
+import { getEntry } from 'astro:content';
+import Base from '../../../../layouts/Base.astro';
+import SubNav from '../../../../components/SubNav.astro';
+import BotonVolver from '../../../../components/BotonVolver.astro';
+import TarjetaComic from '../../../../components/TarjetaComic.astro';
+import Caratula from '../../../../components/Caratula.astro';
+import { universosActivos, todosLosTitulos } from '../../../../lib/datos';
+import { comicLoc, comicsDe, fichasComic, rutasDeComic } from '../../../../lib/comics';
+import { GCD } from '../../../../config/comics';
+
+export async function getStaticPaths() {
+  const en = await tablasEn();
+  const universos = new Map((await universosActivos()).map((u) => [u.id, u]));
+  const rutas = (await fichasComic())
+    .filter((f) => universos.has(f.data.universo.id))
+    .map((f) => ({ params: { universo: f.data.universo.id, comics: 'comics', comic: f.id }, props: { universo: universos.get(f.data.universo.id)!, ficha: f } }));
+  return conIdiomas(rutas, (r) => ({ comics: 'comics', comic: en.comics.get(r.params.comic) }));
+}
+import { textos, idiomaDe, LOCALE } from '../../../../i18n';
+import { universoLoc, personajeLoc, entradaWikiLoc } from '../../../../i18n/datos';
+const tx = textos(Astro.url);
+const idioma = idiomaDe(Astro.url);
+const universo = universoLoc(Astro.props.universo, idioma);
+const c = comicLoc(Astro.props.ficha, idioma);
+const v = tx.comics;
+const lista = (xs: string[]) => new Intl.ListFormat(LOCALE[idioma], { type: 'conjunction' }).format(xs);
+
+const personajes = (await Promise.all(c.personajes.map((id) => getEntry('personajes', id)))).filter((p) => !!p).map((p) => personajeLoc(p, idioma));
+const wiki = (await Promise.all(c.wiki.map((id) => getEntry('wiki', id)))).filter((e) => !!e).map((e) => entradaWikiLoc(e, idioma));
+const adaptaciones = (await todosLosTitulos(idioma)).filter((t) => c.adaptaciones.includes(t.id)).sort((a, b) => a.d.anio - b.d.anio);
+const delUniverso = await comicsDe(universo.id, idioma);
+const porId = new Map(delUniverso.map((x) => [x.id, x]));
+const rutas = rutasDeComic(c.id, idioma);
+// Más cómics: los que comparten personaje, o los más cercanos en el tiempo
+const comparten = delUniverso.filter((x) => x.id !== c.id && x.personajes.some((p) => c.personajes.includes(p)));
+const otros = (comparten.length >= 3 ? comparten : delUniverso.filter((x) => x.id !== c.id))
+  .sort((a, b) => Math.abs(a.anio - c.anio) - Math.abs(b.anio - c.anio))
+  .slice(0, 6)
+  .sort((a, b) => a.anio - b.anio);
+const [reciente, ...anteriores] = c.ediciones;
+
+const autores = [...new Set([...c.guion, ...c.dibujo])];
+const datosSeo = {
+  '@context': 'https://schema.org',
+  '@type': 'ComicSeries',
+  name: c.titulo,
+  ...(c.otroTitulo ? { alternateName: c.otroTitulo } : {}),
+  description: c.sinopsis,
+  startDate: String(c.anio),
+  ...(c.anioFin ? { endDate: String(c.anioFin) } : {}),
+  author: c.guion.map((n) => ({ '@type': 'Person', name: n })),
+  artist: c.dibujo.map((n) => ({ '@type': 'Person', name: n })),
+  publisher: { '@type': 'Organization', name: universo.data.nombre === 'DC' ? 'DC Comics' : 'Marvel Comics' },
+};
+---
+
+<Base
+  titulo={v.fichaSeo(c.titulo, c.anios)}
+  descripcion={`${c.sinopsis} ${v.fichaDescripcion(c.titulo, universo.data.nombre)}`}
+  universo={universo}
+  datos={datosSeo}
+  migas={[
+    { nombre: 'Heroteca', url: '/' },
+    { nombre: universo.data.nombre, url: `/${universo.id}/` },
+    { nombre: v.titulo, url: `/${universo.id}/comics/` },
+    { nombre: c.titulo, url: `/${universo.id}/comics/${c.id}/` },
+  ]}
+>
+  <SubNav slot="subnav" universo={universo} activo="comics" />
+  <article class="contenedor ficha-comic">
+    <BotonVolver href={`/${universo.id}/comics/`}>
+      <nav class="miga" aria-label={tx.general.estasEn}><a href={`/${universo.id}/comics/`}>{v.titulo}</a></nav>
+    </BotonVolver>
+
+    <header class="cab">
+      <p class="tipo">{c.tipoNombre} · {c.anios}</p>
+      <h1>{c.titulo}</h1>
+      {c.otroTitulo && <p class="sub">{v.original}: <em>{c.otroTitulo}</em></p>}
+      <p class="sub">{lista(autores)}</p>
+      <button type="button" class="pastilla leido" data-alternar-leido={c.id} aria-pressed="false">
+        <span class="si">✓ {v.leido}</span>
+        <span class="no">{v.marcarLeido}</span>
+      </button>
+    </header>
+
+    <section aria-labelledby="t-sinopsis">
+      <h2 id="t-sinopsis">{v.sinopsis}</h2>
+      <p class="texto">{c.sinopsis}</p>
+      <p class="destacado"><strong>{v.porQue}:</strong> {c.destacado}</p>
+      {c.notas && <p class="texto">{c.notas}</p>}
+    </section>
+
+    <section aria-labelledby="t-ediciones" class="ediciones">
+      <h2 id="t-ediciones">{v.ediciones}</h2>
+      {
+        reciente && (
+          <div class="reciente">
+            <p class="etiqueta">{v.edicionReciente}</p>
+            <p class="ed-titulo">{reciente.titulo}</p>
+            <p class="ed-meta">
+              {[reciente.editorial, reciente.anio, reciente.formato].filter(Boolean).join(' · ')}
+              {reciente.gcdUrl && <> · <a href={reciente.gcdUrl} rel="noopener" target="_blank">{v.verGcd}</a></>}
+            </p>
+            <p class="nota">{v.edicionesNota}{c.universo === 'dc' && <> {v.edicionesNotaDc}</>}</p>
+          </div>
+        )
+      }
+      {
+        anteriores.length > 0 && (
+          <>
+            <h3>{v.edicionesAnteriores}</h3>
+            <ul class="anteriores">
+              {anteriores.map((e) => (
+                <li>
+                  <em>{e.titulo}</em> — {[e.editorial, e.anio, e.formato].filter(Boolean).join(' · ')}
+                  {e.gcdUrl && <> · <a href={e.gcdUrl} rel="noopener" target="_blank">{v.verGcd}</a></>}
+                </li>
+              ))}
+            </ul>
+          </>
+        )
+      }
+    </section>
+
+    <section aria-labelledby="t-datos">
+      <h2 id="t-datos">{v.datos}</h2>
+      <dl class="datos">
+        <div><dt>{v.tipoTexto}</dt><dd>{c.tipoNombre}</dd></div>
+        <div><dt>{v.publicacion}</dt><dd>{c.anios}</dd></div>
+        <div><dt>{v.numeros}</dt><dd>{c.numeros}</dd></div>
+        <div><dt>{v.guion}</dt><dd>{lista(c.guion)}</dd></div>
+        <div><dt>{v.dibujo}</dt><dd>{lista(c.dibujo)}</dd></div>
+      </dl>
+    </section>
+
+    {
+      rutas.length > 0 && (
+        <section aria-labelledby="t-rutas">
+          <h2 id="t-rutas">{v.rutas}</h2>
+          <ul class="rutas">
+            {rutas.map((r) => {
+              const ant = r.anterior ? porId.get(r.anterior) : undefined;
+              const sig = r.siguiente ? porId.get(r.siguiente) : undefined;
+              return (
+                <li>
+                  <p class="ruta-nombre">
+                    <a href={`/comics/rutas-de-lectura/#${r.ruta.id}`}>{v.enRuta(r.ruta.nombre, r.posicion, r.total)}</a>
+                  </p>
+                  <p class="ant-sig">
+                    {ant && <a href={`/${ant.universo}/comics/${ant.id}/`}>← {v.anterior}: {ant.titulo}</a>}
+                    {sig && <a href={`/${sig.universo}/comics/${sig.id}/`}>{v.siguiente}: {sig.titulo} →</a>}
+                  </p>
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+      )
+    }
+
+    {
+      adaptaciones.length > 0 && (
+        <section aria-labelledby="t-adapt">
+          <h2 id="t-adapt">{v.adaptaciones}</h2>
+          <ul class="rel">
+            {adaptaciones.map((t) => (
+              <li>
+                <a href={t.url}>
+                  <Caratula t={t} ancho={110} alt="" />
+                  <strong>{t.corto}</strong>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )
+    }
+
+    {
+      (personajes.length > 0 || wiki.length > 0) && (
+        <section aria-labelledby="t-personajes">
+          <h2 id="t-personajes">{v.personajes}</h2>
+          {personajes.length > 0 && (
+            <ul class="chips">
+              {personajes.map((p) => (
+                <li><a class="chip t-personaje" href={`/${universo.id}/personajes/${p.id}/`}>{p.data.nombre}</a></li>
+              ))}
+            </ul>
+          )}
+          {wiki.length > 0 && (
+            <>
+              <h3>{v.wiki}</h3>
+              <ul class="chips">
+                {wiki.map((e) => (
+                  <li><a class="chip" href={`/${universo.id}/wiki/${e.id}/`}>{e.data.nombre}</a></li>
+                ))}
+              </ul>
+            </>
+          )}
+        </section>
+      )
+    }
+
+    {
+      otros.length > 0 && (
+        <section aria-labelledby="t-mas">
+          <h2 id="t-mas">{v.masUniverso(universo.data.nombre)}</h2>
+          <ol class="rejilla">{otros.map((x) => <TarjetaComic c={x} />)}</ol>
+          <p><a href={`/${universo.id}/comics/`}>{v.todosComics} →</a></p>
+        </section>
+      )
+    }
+
+    <p class="fuente">
+      {v.fuente}
+      {c.gcdUrl && <> <a href={c.gcdUrl} rel="noopener" target="_blank">{GCD.nombre}</a> · <a href={GCD.licenciaUrl} rel="license noopener" target="_blank">{GCD.licencia}</a></>}
+    </p>
+  </article>
+</Base>
+
+<script>
+  import { iniciarLeidos } from '../../../../lib/leidos';
+  iniciarLeidos();
+</script>
+
+<style>
+  .ficha-comic {
+    padding-bottom: 48px;
+  }
+  .cab {
+    margin: 18px 0 8px;
+  }
+  .tipo {
+    margin: 0 0 4px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--acento-txt);
+  }
+  h1 {
+    margin: 0 0 6px;
+  }
+  .sub {
+    color: var(--txt-2);
+    margin: 0 0 10px;
+  }
+  .leido .si,
+  .leido[aria-pressed='true'] .no {
+    display: none;
+  }
+  .leido[aria-pressed='true'] .si {
+    display: inline;
+    color: var(--visto-txt);
+  }
+  section {
+    margin-top: 32px;
+  }
+  .texto,
+  .destacado {
+    max-width: 70ch;
+  }
+  .destacado {
+    padding: 12px 16px;
+    border-left: 4px solid var(--acento);
+    background: var(--sup);
+    border-radius: 0 var(--radio-s) var(--radio-s) 0;
+  }
+  .reciente {
+    max-width: 70ch;
+    padding: 14px 18px;
+    border: 1px solid var(--borde);
+    border-radius: var(--radio);
+    background: var(--sup);
+  }
+  .reciente p {
+    margin: 0;
+  }
+  .etiqueta {
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--txt-2);
+  }
+  .ed-titulo {
+    margin: 4px 0 !important;
+    font-family: var(--f-titulo);
+    font-size: 1.25rem;
+  }
+  .ed-meta {
+    color: var(--txt-2);
+  }
+  .nota {
+    margin-top: 8px !important;
+    font-size: 0.85rem;
+    color: var(--txt-2);
+  }
+  .anteriores {
+    max-width: 78ch;
+    padding-left: 1.2em;
+  }
+  .anteriores li {
+    margin: 4px 0;
+  }
+  .datos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 12px 24px;
+    margin: 0;
+  }
+  .datos dt {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--txt-2);
+  }
+  .datos dd {
+    margin: 2px 0 0;
+  }
+  .rutas {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 12px;
+  }
+  .rutas p {
+    margin: 0;
+  }
+  .ruta-nombre {
+    font-weight: 700;
+  }
+  .ant-sig {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 24px;
+    font-size: 0.92rem;
+  }
+  .chips {
+    list-style: none;
+    margin: 0 0 12px;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .rel {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+    gap: 18px 14px;
+  }
+  .rel a {
+    display: grid;
+    gap: 6px;
+    text-decoration: none;
+    color: var(--txt);
+    font-size: 0.88rem;
+  }
+  .rejilla {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 26px 18px;
+  }
+  .fuente {
+    margin-top: 36px;
+    font-size: 0.82rem;
+    color: var(--txt-2);
+  }
+</style>

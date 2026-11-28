@@ -1,0 +1,36 @@
+titulo: "Superman: Red Son"
+tituloEs: "Superman: Hijo Rojo"
+universo: dc
+tipo: miniserie
+anio: 2003
+numeros: "Superman: Red Son #1-3"
+guion:
+  - Mark Millar
+dibujo:
+  - Dave Johnson
+  - Kilian Plunkett
+sinopsis: ¿Y si la nave de Superman hubiera caído en una granja de Ucrania en lugar de en Kansas? El hombre de acero crece en la Unión Soviética y acaba al frente del bloque comunista en plena Guerra Fría.
+sinopsisEn: What if Superman’s ship had landed on a farm in Ukraine instead of Kansas? The man of steel grows up in the Soviet Union and ends up leading the communist bloc at the height of the Cold War.
+destacado: El «¿y si…?» más famoso de DC; adaptado en película de animación.
+destacadoEn: DC’s most famous what-if; adapted as an animated film.
+personajes:
+  - superman
+  - lex-luthor
+  - batman
+  - wonder-woman
+adaptaciones:
+  - superman-hijo-rojo
+ediciones:
+  - editorial: ECC
+    titulo: "Superman: Hijo Rojo (edición Deluxe)"
+    anio: 2024
+    formato: Cartoné
+    formatoEn: Hardcover
+  - editorial: ECC
+    titulo: "Superman: Hijo Rojo"
+    anio: 2013
+    formato: Rústica
+    formatoEn: Paperback
+  - editorial: Planeta DeAgostini
+    titulo: "Superman: Hijo Rojo"
+    anio: 2009

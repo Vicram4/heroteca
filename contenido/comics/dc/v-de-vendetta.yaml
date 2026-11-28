@@ -1,0 +1,38 @@
+titulo: V for Vendetta
+tituloEs: V de Vendetta
+universo: dc
+tipo: novela-grafica
+anio: 1982
+anioFin: 1989
+numeros: "V for Vendetta #1-10"
+guion:
+  - Alan Moore
+dibujo:
+  - David Lloyd
+sinopsis: En una Inglaterra fascista, un enmascarado con careta de Guy Fawkes empieza una campaña de atentados contra el régimen y rescata a una joven, Evey, que acabará siendo parte de su plan.
+sinopsisEn: In a fascist England, a man in a Guy Fawkes mask begins a bombing campaign against the regime and rescues a young woman, Evey, who will become part of his plan.
+destacado: Un clásico político cuya máscara se convirtió en símbolo de protesta en todo el mundo.
+destacadoEn: A political classic whose mask became a symbol of protest worldwide.
+personajes:
+  - v
+adaptaciones:
+  - v-de-vendetta
+ediciones:
+  - editorial: ECC
+    titulo: V de Vendetta
+    anio: 2013
+    formato: Rústica, reeditada varias veces
+    formatoEn: Paperback, reprinted several times
+  - editorial: ECC
+    titulo: V de Vendetta (edición en blanco y negro)
+    anio: 2019
+    formato: Cartoné, edición limitada
+    formatoEn: Hardcover, limited edition
+  - editorial: Planeta DeAgostini
+    titulo: V de Vendetta (Absolute)
+    anio: 2010
+  - editorial: Zinco
+    titulo: V de Vendetta (grapa)
+    anio: 1989
+    formato: 10 números
+    formatoEn: 10 issues

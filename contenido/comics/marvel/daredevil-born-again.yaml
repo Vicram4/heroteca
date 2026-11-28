@@ -1,0 +1,44 @@
+titulo: "Daredevil: Born Again"
+tituloEs: "Daredevil: Born Again"
+universo: marvel
+tipo: saga
+anio: 1986
+numeros: "Daredevil #227-233"
+guion:
+  - Frank Miller
+dibujo:
+  - David Mazzucchelli
+sinopsis: "Karen Page vende la identidad secreta de Daredevil, y el dato llega a Kingpin. Lo que sigue es una caída metódica: Matt Murdock pierde su trabajo, su casa y casi la cordura antes de poder levantarse."
+sinopsisEn: "Karen Page sells Daredevil’s secret identity, and it reaches the Kingpin. What follows is a methodical fall: Matt Murdock loses his job, his home and nearly his mind before he can rise again."
+destacado: "Una obra maestra sobre la caída y la redención; da título a Daredevil: Born Again."
+destacadoEn: "A masterpiece about falling and redemption; it gives its title to Daredevil: Born Again."
+personajes:
+  - daredevil
+  - kingpin
+  - karen-page
+  - foggy-nelson
+  - capitan-america
+wiki:
+  - hells-kitchen
+adaptaciones:
+  - daredevil-t3
+  - daredevil-born-again-t1
+ediciones:
+  - editorial: Panini
+    titulo: "Marvel Essentials 8. Daredevil: Born Again"
+    anio: 2024
+    formato: Rústica
+    formatoEn: Paperback
+  - editorial: Panini
+    titulo: "Marvel Must-Have. Daredevil: Born Again"
+    anio: 2021
+    formato: Cartoné
+    formatoEn: Hardcover
+  - editorial: Panini
+    titulo: "Marvel Deluxe. Daredevil: Born Again"
+    anio: 2010
+    formato: Cartoné
+    formatoEn: Hardcover
+  - editorial: Planeta DeAgostini
+    titulo: "Obras Maestras 1. Daredevil: Born Again"
+    anio: 1991

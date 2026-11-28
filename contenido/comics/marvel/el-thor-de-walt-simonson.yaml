@@ -1,0 +1,35 @@
+titulo: Thor by Walter Simonson
+tituloEs: El Thor de Walter Simonson
+universo: marvel
+tipo: etapa
+anio: 1983
+anioFin: 1987
+numeros: "Thor #337-382"
+guion:
+  - Walter Simonson
+dibujo:
+  - Walter Simonson
+  - Sal Buscema
+sinopsis: "Un alienígena con cara de caballo consigue levantar el martillo de Thor, y es solo el principio: Surtur se prepara para incendiar los Nueve Reinos y Thor tendrá que defender Asgard como nunca."
+sinopsisEn: "A horse-faced alien manages to lift Thor’s hammer, and that is only the beginning: Surtur prepares to set the Nine Realms ablaze and Thor must defend Asgard as never before."
+destacado: "Para muchos, la mejor etapa de Thor: creó a Bill Rayos Beta y su Surtur y su Ragnarok acabaron en Thor: Ragnarok."
+destacadoEn: "For many, the best Thor run: it created Beta Ray Bill, and its Surtur and Ragnarok ended up in Thor: Ragnarok."
+personajes:
+  - thor
+  - loki
+wiki:
+  - asgard
+  - mjolnir
+adaptaciones:
+  - thor-ragnarok
+ediciones:
+  - editorial: Panini
+    titulo: Marvel Limited Artist Edition. Thor de Walter Simonson
+    anio: 2024
+    formato: Edición de artista
+    formatoEn: Artist’s edition
+  - editorial: Fórum
+    titulo: Thor (grapa)
+    anio: 1983
+    formato: Grapa mensual
+    formatoEn: Monthly issues

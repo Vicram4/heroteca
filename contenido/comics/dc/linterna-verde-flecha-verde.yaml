@@ -1,0 +1,28 @@
+titulo: Green Lantern/Green Arrow
+tituloEs: Green Lantern/Green Arrow de O’Neil y Adams
+universo: dc
+tipo: etapa
+anio: 1970
+anioFin: 1972
+numeros: "Green Lantern (vol. 2) #76-87 y #89"
+guion:
+  - Dennis O’Neil
+dibujo:
+  - Neal Adams
+sinopsis: "Linterna Verde y Flecha Verde recorren Estados Unidos en una furgoneta para descubrir los problemas reales del país: racismo, pobreza, contaminación y drogas."
+sinopsisEn: "Green Lantern and Green Arrow travel across the United States in a pickup truck to discover the country’s real problems: racism, poverty, pollution and drugs."
+destacado: Llevó la actualidad a los cómics de superhéroes; incluye la famosa historia sobre la adicción de Speedy.
+destacadoEn: It brought current affairs into superhero comics; it includes the famous story about Speedy’s addiction.
+personajes:
+  - linterna-verde
+  - flecha-verde
+  - black-canary
+wiki:
+  - cuerpo-de-linternas-verdes
+  - anillo-de-poder
+ediciones:
+  - editorial: ECC
+    titulo: Green Lantern/Green Arrow
+    anio: 2017
+    formato: Cartoné
+    formatoEn: Hardcover

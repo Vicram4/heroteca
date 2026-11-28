@@ -1,0 +1,39 @@
+titulo: "Justice League: Origin"
+tituloEs: "Liga de la Justicia: Origen"
+universo: dc
+tipo: saga
+anio: 2011
+anioFin: 2012
+numeros: "Justice League (vol. 2) #1-6"
+guion:
+  - Geoff Johns
+dibujo:
+  - Jim Lee
+sinopsis: Hace cinco años, los superhéroes eran una leyenda urbana. Una invasión de Darkseid obliga a Batman, Superman, Wonder Woman y compañía a unirse cuando aún no se fían unos de otros.
+sinopsisEn: Five years ago, superheroes were an urban legend. An invasion by Darkseid forces Batman, Superman, Wonder Woman and company to team up when they still do not trust each other.
+destacado: "El nacimiento de la Liga en los Nuevos 52; base de La Liga de la Justicia: Guerra."
+destacadoEn: "The League’s birth in the New 52; the basis for Justice League: War."
+personajes:
+  - batman
+  - superman
+  - wonder-woman
+  - flash
+  - aquaman
+  - cyborg
+  - linterna-verde
+  - darkseid
+wiki:
+  - liga-de-la-justicia
+  - apokolips
+  - cajas-madre
+adaptaciones:
+  - la-liga-de-la-justicia-guerra
+ediciones:
+  - editorial: ECC
+    titulo: "Liga de la Justicia: Origen (edición Deluxe)"
+    anio: 2022
+    formato: Cartoné, números 0-12
+    formatoEn: Hardcover, issues 0-12
+  - editorial: ECC
+    titulo: "Liga de la Justicia: Nuevo Universo 1. Origen"
+    anio: 2021

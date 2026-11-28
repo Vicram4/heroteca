@@ -1,0 +1,38 @@
+titulo: The Night Gwen Stacy Died
+tituloEs: La noche que murió Gwen Stacy
+universo: marvel
+tipo: saga
+anio: 1973
+numeros: "The Amazing Spider-Man #121-122"
+guion:
+  - Gerry Conway
+dibujo:
+  - Gil Kane
+  - John Romita Sr.
+sinopsis: "El Duende Verde descubre quién es Spider-Man y golpea donde más le duele: secuestra a Gwen Stacy y la lleva a lo alto de un puente de Nueva York."
+sinopsisEn: "The Green Goblin learns who Spider-Man is and strikes where it hurts most: he kidnaps Gwen Stacy and takes her to the top of a New York bridge."
+destacado: "Acabó con la inocencia de los cómics de superhéroes: el héroe no siempre llega a tiempo."
+destacadoEn: "It ended the innocence of superhero comics: the hero does not always make it in time."
+personajes:
+  - spider-man
+  - gwen-stacy
+  - duende-verde
+  - mary-jane
+adaptaciones:
+  - the-amazing-spider-man-2-el-poder-de-electro
+ediciones:
+  - editorial: Panini
+    titulo: Spiderman 60 Aniversario 2
+    anio: 2022
+    formato: "Cartoné, con Amazing Spider-Man #96-98 y #121-123"
+    formatoEn: "Hardcover, with Amazing Spider-Man #96-98 and #121-123"
+  - editorial: Panini
+    titulo: "Marvel Gold. El Asombroso Spiderman 6: La muerte de Gwen Stacy"
+    anio: 2015
+    formato: "Omnigold, Amazing Spider-Man #100-123"
+    formatoEn: "Omnigold, Amazing Spider-Man #100-123"
+  - editorial: Panini
+    titulo: "Marvel Héroes 16. Spiderman: La muerte de los Stacy"
+    anio: 2011
+    formato: Cartoné
+    formatoEn: Hardcover

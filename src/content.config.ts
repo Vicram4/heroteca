@@ -10,6 +10,7 @@
  *   contenido/wiki/<universo>/<id>.md           → Wiki: equipos, lugares, objetos y conceptos
  *   contenido/en/{personajes,wiki}/<universo>/<id>.md → versión inglesa de los textos de la Wiki
  *   contenido/videojuegos/<universo>/<id>.yaml   → un videojuego (lo demás lo trae scripts/sincronizar_videojuegos.mjs de IGDB)
+ *   contenido/comics/<universo>/<id>.yaml        → un cómic clave (saga, etapa o novela gráfica) con sus ediciones en España
  *
  * El identificador de cada entrada es el nombre del archivo, o el de la carpeta
  * si el archivo se llama `index.md` (p. ej. `iron-man`). También es el final de su URL.
@@ -22,6 +23,7 @@ import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 import { CALIDADES, CLAVES_TIPO, ORDENES_SECCION, PAPELES, TIPOS_SAGA, TIPOS_WIKI } from './config/tipos';
 import { IDS_SAGA_JUEGO } from './config/videojuegos';
+import { TIPOS_COMIC } from './config/comics';
 
 /** El id es el nombre del archivo (o de su carpeta si es index.md), sin extensión. */
 const idPorNombreDeArchivo = ({ entry }: { entry: string }) => {
@@ -436,4 +438,57 @@ const videojuegos = defineCollection({
   }),
 });
 
-export const collections = { universos, sagas, personajes, wiki, textosEn, titulos, visionados, videojuegos };
+
+/* ------------------------------------------------------------------ */
+/* Cómics                                                              */
+/* ------------------------------------------------------------------ */
+/** Una edición española de un cómic (Panini, ECC, Forum, Planeta…). */
+const edicionComic = z.object({
+  editorial: z.string(),
+  /** Título del tomo tal como se publicó (con la colección delante si la lleva: «Marvel Gold. …»). */
+  titulo: z.string(),
+  /** Año de la edición (el primero si salió en varios tomos o números). */
+  anio: z.number().int().min(1940).max(2100),
+  /** Tomo, cartoné, rústica, grapa, 7 números… */
+  formato: z.string().optional(),
+  formatoEn: z.string().optional(),
+  /** Id de la serie en el Grand Comics Database (comics.org/series/<id>/): para el enlace y comprobar los datos. */
+  gcd: z.number().int().optional(),
+});
+
+const comics = defineCollection({
+  loader: glob({ pattern: '**/*.{yaml,yml}', base: './contenido/comics', generateId: idPorNombreDeArchivo }),
+  schema: z.object({
+    /** Título original (en inglés). */
+    titulo: z.string(),
+    /** Título con el que se ha publicado en España, si es distinto. */
+    tituloEs: z.string().optional(),
+    universo: reference('universos'),
+    tipo: z.enum(TIPOS_COMIC),
+    /** Años de publicación original. */
+    anio: z.number().int().min(1930).max(2100),
+    anioFin: z.number().int().min(1930).max(2100).optional(),
+    /** Números originales que comprende («Civil War #1-7»). */
+    numeros: z.string(),
+    guion: z.array(z.string()).min(1),
+    dibujo: z.array(z.string()).min(1),
+    /** Sinopsis propia, sin spoilers gordos, en español e inglés. */
+    sinopsis: z.string(),
+    sinopsisEn: z.string(),
+    /** Por qué es importante (una frase). */
+    destacado: z.string(),
+    destacadoEn: z.string(),
+    personajes: z.array(reference('personajes')).default([]),
+    wiki: z.array(reference('wiki')).default([]),
+    /** Películas y series de la colección basadas (del todo o en parte) en este cómic: salen en su ficha como «Basada en el cómic». */
+    adaptaciones: z.array(reference('titulos')).default([]),
+    /** Id de la serie original en el Grand Comics Database (para el enlace y los datos de la serie). */
+    gcd: z.number().int().optional(),
+    /** Ediciones en España: la primera es la recomendada (completa y reciente); después, las anteriores. */
+    ediciones: z.array(edicionComic).min(1),
+    notas: z.string().optional(),
+    notasEn: z.string().optional(),
+  }),
+});
+
+export const collections = { universos, sagas, personajes, wiki, textosEn, titulos, visionados, videojuegos, comics };

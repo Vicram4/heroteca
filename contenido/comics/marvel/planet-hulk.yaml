@@ -1,0 +1,29 @@
+titulo: Planet Hulk
+tituloEs: Planeta Hulk
+universo: marvel
+tipo: saga
+anio: 2006
+anioFin: 2007
+numeros: "The Incredible Hulk (vol. 2) #92-105"
+guion:
+  - Greg Pak
+dibujo:
+  - Carlo Pagulayan
+  - Aaron Lopresti
+sinopsis: Los Illuminati destierran a Hulk al espacio para siempre, pero su nave acaba en Sakaar, un planeta de gladiadores donde el monstruo se convierte en esclavo, rebelde y quizá rey.
+sinopsisEn: The Illuminati exile the Hulk into space forever, but his ship lands on Sakaar, a planet of gladiators where the monster becomes a slave, a rebel and perhaps a king.
+destacado: "Hulk como héroe épico; la arena de Sakaar de Thor: Ragnarok sale de aquí."
+destacadoEn: "The Hulk as an epic hero; the Sakaar arena in Thor: Ragnarok comes from here."
+personajes:
+  - hulk
+wiki:
+  - sakaar
+adaptaciones:
+  - planet-hulk
+  - thor-ragnarok
+ediciones:
+  - editorial: Panini
+    titulo: Marvel Must-Have. Planeta Hulk
+    anio: 2021
+    formato: Cartoné
+    formatoEn: Hardcover

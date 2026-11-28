@@ -1,0 +1,126 @@
+---
+/**
+ * Un cómic en la estantería. Sin portada (los derechos son de las editoriales): un lomo tipográfico con el color
+ * del universo, el título, los años y los autores. Lleva los datos para los filtros.
+ */
+import type { Comic } from '../lib/comics';
+
+interface Props {
+  c: Comic;
+  /** Grupos (entradas de la Wiki de tipo equipo) para el filtro */
+  grupos?: string[];
+}
+const { c, grupos = [] } = Astro.props;
+const url = `/${c.universo}/comics/${c.id}/`;
+const autores = [...new Set([...c.guion, ...c.dibujo])].slice(0, 2).join(' · ');
+---
+
+<li
+  class="comic"
+  data-comic={c.id}
+  data-universo={c.universo}
+  data-tipo={c.tipo}
+  data-decada={Math.floor(c.anio / 10) * 10}
+  data-personajes={c.personajes.join(' ')}
+  data-grupos={grupos.join(' ')}
+  data-adaptado={c.adaptaciones.length ? 'si' : ''}
+  data-orden={c.anio}
+  data-titulo-orden={c.titulo.toLowerCase().replace(/^(the|el|la|los|las)\s+/i, '')}
+>
+  <a href={url}>
+    <span class:list={['lomo', `u-${c.universo}`]}>
+      <span class="tipo">{c.tipoNombre}</span>
+      <span class="t">{c.titulo}</span>
+      <span class="autores">{autores}</span>
+      <span class="marca-leido" aria-hidden="true">✓</span>
+    </span>
+    <span class="meta">{c.anios} · {c.numeros}</span>
+  </a>
+</li>
+
+<style>
+  .comic a {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    text-decoration: none;
+    color: var(--txt);
+  }
+  .lomo {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    aspect-ratio: 2 / 3;
+    padding: 14px 12px;
+    border-radius: var(--radio-s);
+    overflow: hidden;
+    color: #fff;
+    box-shadow: var(--sombra);
+    transition: transform var(--transicion);
+    background: linear-gradient(160deg, #3a3a44, #15151a);
+  }
+  .u-marvel {
+    background: linear-gradient(160deg, #d2232a 0%, #8c0f14 70%, #4a070a 100%);
+  }
+  .u-dc {
+    background: linear-gradient(160deg, #1f7ae0 0%, #0b3d8c 70%, #071f47 100%);
+  }
+  .lomo::after {
+    /* Trama de puntos, como la impresión de los cómics antiguos */
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(rgb(255 255 255 / 0.12) 1px, transparent 1.4px);
+    background-size: 7px 7px;
+    pointer-events: none;
+  }
+  .comic a:hover .lomo,
+  .comic a:focus-visible .lomo {
+    transform: translateY(-3px);
+  }
+  .tipo {
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    opacity: 0.85;
+  }
+  .t {
+    font-family: var(--f-titulo);
+    font-size: clamp(1.05rem, 2.6vw, 1.3rem);
+    line-height: 1.12;
+    overflow-wrap: anywhere;
+  }
+  .autores {
+    margin-top: auto;
+    font-size: 0.75rem;
+    opacity: 0.9;
+  }
+  .marca-leido {
+    display: none;
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    z-index: 1;
+    width: 1.7em;
+    height: 1.7em;
+    border-radius: 50%;
+    background: var(--visto-txt);
+    color: #fff;
+    font-weight: 700;
+    place-items: center;
+  }
+  .comic[data-leido] .marca-leido {
+    display: grid;
+  }
+  .meta {
+    font-size: 0.82rem;
+    color: var(--txt-2);
+  }
+</style>
+
+<script>
+  import { iniciarLeidos } from '../lib/leidos';
+  iniciarLeidos();
+</script>

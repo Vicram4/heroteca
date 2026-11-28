@@ -1,0 +1,37 @@
+titulo: The Ultimates
+tituloEs: Los Ultimates
+universo: marvel
+tipo: etapa
+anio: 2002
+anioFin: 2004
+numeros: "The Ultimates #1-13"
+guion:
+  - Mark Millar
+dibujo:
+  - Bryan Hitch
+sinopsis: "Nick Fury reúne a un equipo de superhumanos al servicio del gobierno: un soldado de la Segunda Guerra Mundial recién descongelado, un millonario con armadura, un dios nórdico… y un científico que no controla su lado verde."
+sinopsisEn: "Nick Fury assembles a team of superhumans in the government’s service: a freshly thawed World War II soldier, a millionaire in armour, a Norse god… and a scientist who cannot control his green side."
+destacado: "El cómic que más influyó en el UMC: de aquí salieron su Nick Fury y su forma de reunir a los Vengadores."
+destacadoEn: "The comic that most shaped the MCU: its Nick Fury and its way of assembling the Avengers came from here."
+personajes:
+  - capitan-america
+  - iron-man
+  - thor
+  - hulk
+  - viuda-negra
+  - ojo-de-halcon
+  - nick-fury
+  - avispa
+  - hank-pym
+wiki:
+  - vengadores
+  - shield
+adaptaciones:
+  - los-vengadores
+  - ultimate-avengers
+ediciones:
+  - editorial: Panini
+    titulo: Marvel Integral 12. The Ultimates
+    anio: 2018
+    formato: Cartoné, números 1-13
+    formatoEn: Hardcover, issues 1-13

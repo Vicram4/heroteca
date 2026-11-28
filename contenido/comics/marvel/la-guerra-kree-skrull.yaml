@@ -1,0 +1,42 @@
+titulo: The Kree-Skrull War
+tituloEs: La guerra Kree-Skrull
+universo: marvel
+tipo: saga
+anio: 1971
+anioFin: 1972
+numeros: "Avengers #89-97"
+guion:
+  - Roy Thomas
+dibujo:
+  - Sal Buscema
+  - Neal Adams
+  - John Buscema
+sinopsis: Los Vengadores quedan atrapados en la guerra entre dos imperios alienígenas, los Kree y los Skrull, que lleva siglos librándose a escondidas y ahora usa la Tierra como campo de batalla.
+sinopsisEn: The Avengers are caught in the war between two alien empires, the Kree and the Skrulls, which has been fought in secret for centuries and now uses Earth as its battlefield.
+destacado: "El primer gran evento de los Vengadores: mezcló espionaje, política y ciencia ficción en nueve números."
+destacadoEn: "The Avengers’ first great epic: it mixed espionage, politics and science fiction across nine issues."
+personajes:
+  - capitan-america
+  - iron-man
+  - thor
+  - vision
+  - bruja-escarlata
+  - mercurio
+  - nick-fury
+wiki:
+  - vengadores
+  - kree
+  - skrulls
+adaptaciones:
+  - capitana-marvel
+ediciones:
+  - editorial: Panini
+    titulo: "Marvel Premiere. Los Vengadores: La guerra Kree-Skrull"
+    anio: 2020
+    formato: Cartoné
+    formatoEn: Hardcover
+  - editorial: Panini
+    titulo: "Marvel Gold. Los Vengadores: La guerra Kree-Skrull"
+    anio: 2009
+    formato: Rústica
+    formatoEn: Paperback

@@ -1,0 +1,41 @@
+titulo: The Infinity Gauntlet
+tituloEs: El Guantelete del Infinito
+universo: marvel
+tipo: evento
+anio: 1991
+numeros: "The Infinity Gauntlet #1-6"
+guion:
+  - Jim Starlin
+dibujo:
+  - George Pérez
+  - Ron Lim
+sinopsis: Thanos reúne las seis gemas del infinito y, con un chasquido, borra a la mitad de los seres vivos del universo para impresionar a la Muerte. Los héroes que quedan intentan lo imposible.
+sinopsisEn: Thanos gathers the six Infinity Gems and, with a snap, wipes out half of all living beings in the universe to impress Death. The surviving heroes attempt the impossible.
+destacado: "La base de Vengadores: Infinity War y Endgame, con el chasquido incluido."
+destacadoEn: "The basis for Avengers: Infinity War and Endgame, snap included."
+personajes:
+  - thanos
+  - nebula
+  - silver-surfer
+  - doctor-strange
+  - capitan-america
+  - iron-man
+  - thor
+wiki:
+  - gemas-del-infinito
+  - chasquido
+  - vengadores
+adaptaciones:
+  - vengadores-infinity-war
+  - vengadores-endgame
+ediciones:
+  - editorial: Panini
+    titulo: Marvel Must-Have. El Guantelete del Infinito
+    anio: 2020
+    formato: Cartoné
+    formatoEn: Hardcover
+  - editorial: Planeta DeAgostini
+    titulo: El Guantelete del Infinito (grapa)
+    anio: 1992
+    formato: 6 números
+    formatoEn: 6 issues

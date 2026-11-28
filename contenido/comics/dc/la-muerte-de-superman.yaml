@@ -1,0 +1,43 @@
+titulo: The Death of Superman
+tituloEs: La muerte de Superman
+universo: dc
+tipo: evento
+anio: 1992
+anioFin: 1993
+numeros: "Superman: The Man of Steel #17-19, Superman #73-75, Adventures of Superman #496-497, Action Comics #683-684, Justice League America #69"
+guion:
+  - Dan Jurgens
+  - Louise Simonson
+  - Roger Stern
+  - Jerry Ordway
+dibujo:
+  - Dan Jurgens
+  - Jon Bogdanove
+  - Tom Grummett
+  - Jackson Guice
+sinopsis: Una criatura imparable, Doomsday, arrasa todo a su paso camino de Metrópolis. La Liga de la Justicia cae, y Superman se enfrenta a él sabiendo que quizá no salga vivo.
+sinopsisEn: An unstoppable creature, Doomsday, flattens everything in its path on the way to Metropolis. The Justice League falls, and Superman faces it knowing he may not survive.
+destacado: Un fenómeno mediático en su día; inspiró películas de animación y Batman v Superman.
+destacadoEn: A media phenomenon in its day; it inspired animated films and Batman v Superman.
+personajes:
+  - superman
+  - doomsday
+  - lois-lane
+wiki:
+  - metropolis
+  - liga-de-la-justicia
+adaptaciones:
+  - superman-doomsday
+  - la-muerte-de-superman
+  - batman-vs-superman-el-amanecer-de-la-justicia
+ediciones:
+  - editorial: ECC
+    titulo: "La muerte de Superman: La saga completa"
+    anio: 2022
+    formato: Cartoné, con el regreso
+    formatoEn: Hardcover, with the return
+  - editorial: ECC
+    titulo: La muerte de Superman (edición Deluxe)
+    anio: 2019
+    formato: Cartoné
+    formatoEn: Hardcover

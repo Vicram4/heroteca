@@ -21,6 +21,8 @@ import { antesDespues } from '../lib/antesDespues';
 import { esNueva } from '../lib/novedades';
 import TarjetaJuego from './TarjetaJuego.astro';
 import { juegosDeTitulo } from '../lib/videojuegos';
+import { comicsDeTitulo } from '../lib/comics';
+import TarjetaComic from './TarjetaComic.astro';
 import { textos, idiomaDe, nombreTipo, LOCALE } from '../i18n';
 
 interface Props {
@@ -97,6 +99,7 @@ for (const s of misSagas.filter((s) => s.data.tipo === 'trilogia')) {
 }
 const refs = (lista: { id: string }[]) => lista.map((r) => buscarTitulo(r.id)).filter((x): x is Titulo => Boolean(x));
 const juegos = await juegosDeTitulo(t.id, idioma);
+const comics = await comicsDeTitulo(t.id, idioma);
 const enWiki = (await entradasDeTitulo(t.id, idioma)).map((e) => entradaWikiLoc(e, idioma));
 const verAntes = refs(d.conexiones.verAntes);
 const verDespues = refs(d.conexiones.verDespues);
@@ -445,6 +448,16 @@ const acentoTipo = d.tipo === 'pelicula' ? 'oro' : d.tipo === 'serie' ? 'plata' 
       }
 
       {
+        comics.length > 0 && (
+          <section class="panel" aria-labelledby="titulo-comics">
+            <h2 class="h-panel" id="titulo-comics">{tx.comics.basadaEn}</h2>
+            <p class="nota-comics">{tx.comics.basadaEnNota}</p>
+            <ol class="juegos">{comics.map((c) => <TarjetaComic c={c} />)}</ol>
+          </section>
+        )
+      }
+
+      {
         juegos.length > 0 && (
           <section class="panel" aria-labelledby="titulo-juegos">
             <h2 class="h-panel" id="titulo-juegos">{tx.videojuegos.enFicha}</h2>
@@ -521,6 +534,11 @@ const acentoTipo = d.tipo === 'pelicula' ? 'oro' : d.tipo === 'serie' ? 'plata' 
 
 
 <style>
+  .nota-comics {
+    margin: -4px 0 12px;
+    font-size: 0.85rem;
+    color: var(--txt-2);
+  }
   .juegos {
     list-style: none;
     margin: 0;

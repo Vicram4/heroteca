@@ -1,0 +1,33 @@
+titulo: "Action Comics #1"
+tituloEs: "Action Comics 1: la llegada de Superman"
+universo: dc
+tipo: numero
+anio: 1938
+numeros: "Action Comics #1"
+guion:
+  - Jerry Siegel
+dibujo:
+  - Joe Shuster
+sinopsis: Un bebé enviado desde un planeta que muere crece en la Tierra con una fuerza increíble y decide usarla para defender a los indefensos, bajo la identidad de un reportero tímido llamado Clark Kent.
+sinopsisEn: A baby sent from a dying planet grows up on Earth with incredible strength and decides to use it to defend the helpless, behind the identity of a shy reporter named Clark Kent.
+destacado: "El primer superhéroe: el número que creó el género."
+destacadoEn: "The first superhero: the issue that created the genre."
+personajes:
+  - superman
+  - lois-lane
+wiki:
+  - krypton
+  - metropolis
+adaptaciones:
+  - superman
+ediciones:
+  - editorial: Panini
+    titulo: DC Edición Facsímil 1. Action Comics 1
+    anio: 2025
+    formato: Facsímil grapado
+    formatoEn: Stapled facsimile
+  - editorial: ECC
+    titulo: "Superman: Action Comics 80 años"
+    anio: 2018
+    formato: Antología en cartoné
+    formatoEn: Hardcover anthology

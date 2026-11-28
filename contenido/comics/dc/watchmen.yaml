@@ -1,0 +1,34 @@
+titulo: Watchmen
+tituloEs: Watchmen
+universo: dc
+tipo: miniserie
+anio: 1986
+anioFin: 1987
+numeros: "Watchmen #1-12"
+guion:
+  - Alan Moore
+dibujo:
+  - Dave Gibbons
+sinopsis: En un 1985 alternativo, con los justicieros enmascarados prohibidos, alguien asesina al Comediante. Rorschach investiga y destapa una conspiración que puede decidir el destino del mundo.
+sinopsisEn: In an alternate 1985 where masked vigilantes are outlawed, someone murders the Comedian. Rorschach investigates and uncovers a conspiracy that may decide the fate of the world.
+destacado: La novela gráfica de superhéroes más influyente de la historia.
+destacadoEn: The most influential superhero graphic novel ever.
+personajes:
+  - rorschach
+  - doctor-manhattan
+wiki:
+  - minutemen
+adaptaciones:
+  - watchmen
+  - watchmen-2019
+ediciones:
+  - editorial: ECC
+    titulo: Watchmen (edición 30 aniversario)
+    anio: 2016
+    formato: Cartoné
+    formatoEn: Hardcover
+  - editorial: ECC
+    titulo: Watchmen (edición Vintage)
+    anio: 2017
+    formato: 12 números en caja
+    formatoEn: 12 issues in a box set

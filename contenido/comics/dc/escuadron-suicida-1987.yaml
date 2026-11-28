@@ -1,0 +1,33 @@
+titulo: Suicide Squad (1987)
+tituloEs: Escuadrón Suicida de John Ostrander
+universo: dc
+tipo: etapa
+anio: 1987
+anioFin: 1992
+numeros: "Suicide Squad #1-66"
+guion:
+  - John Ostrander
+dibujo:
+  - Luke McDonnell
+sinopsis: Amanda Waller ofrece a supervillanos encarcelados reducir su condena a cambio de misiones casi suicidas. Si desobedecen, la bomba de su muñeca decide por ellos.
+sinopsisEn: Amanda Waller offers jailed supervillains a reduced sentence in exchange for near-suicidal missions. If they disobey, the bomb on their wrist decides for them.
+destacado: Inventó el Escuadrón Suicida moderno y convirtió a Amanda Waller en un personaje clave de DC.
+destacadoEn: It invented the modern Suicide Squad and made Amanda Waller a key DC character.
+personajes:
+  - amanda-waller
+  - deadshot
+wiki:
+  - escuadron-suicida
+  - argus
+adaptaciones:
+  - escuadron-suicida
+  - el-escuadron-suicida
+ediciones:
+  - editorial: ECC
+    titulo: "Escuadrón Suicida de John Ostrander 1: Prueba de fuego"
+    anio: 2018
+    formato: Cartoné
+    formatoEn: Hardcover
+  - editorial: Zinco
+    titulo: Escuadrón Suicida (grapa)
+    anio: 1989

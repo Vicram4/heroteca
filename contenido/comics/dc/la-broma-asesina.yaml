@@ -1,0 +1,38 @@
+titulo: "Batman: The Killing Joke"
+tituloEs: "Batman: La broma asesina"
+universo: dc
+tipo: novela-grafica
+anio: 1988
+numeros: "Batman: The Killing Joke"
+guion:
+  - Alan Moore
+dibujo:
+  - Brian Bolland
+sinopsis: El Joker escapa de Arkham y quiere demostrar que basta un mal día para volver loco a cualquiera. Su víctima elegida es el comisario Gordon, y su método, cruel.
+sinopsisEn: The Joker escapes Arkham and wants to prove that one bad day is all it takes to drive anyone mad. His chosen victim is Commissioner Gordon, and his method is cruel.
+destacado: Propone un posible origen del Joker y marcó para siempre a Barbara Gordon.
+destacadoEn: It offers a possible origin for the Joker and marked Barbara Gordon forever.
+personajes:
+  - joker
+  - batman
+  - james-gordon
+  - batgirl
+wiki:
+  - arkham
+  - gotham
+adaptaciones:
+  - batman-la-broma-asesina
+ediciones:
+  - editorial: ECC
+    titulo: "Batman: La broma asesina (edición Deluxe extendida)"
+    anio: 2018
+    formato: Cartoné, con el guion original
+    formatoEn: Hardcover, with the original script
+  - editorial: ECC
+    titulo: "DC Pocket 71. Batman: La broma asesina"
+    anio: 2024
+    formato: Bolsillo
+    formatoEn: Pocket format
+  - editorial: Planeta DeAgostini
+    titulo: "Batman: La broma asesina (Absolute)"
+    anio: 2009

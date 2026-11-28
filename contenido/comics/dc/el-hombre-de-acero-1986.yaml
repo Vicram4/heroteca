@@ -1,0 +1,39 @@
+titulo: The Man of Steel
+tituloEs: "Superman: El Hombre de Acero de John Byrne"
+universo: dc
+tipo: miniserie
+anio: 1986
+numeros: "The Man of Steel #1-6"
+guion:
+  - John Byrne
+dibujo:
+  - John Byrne
+sinopsis: "Tras la Crisis, DC vuelve a contar el origen de Superman desde cero: el último hijo de Krypton crece en Smallville, llega a Metrópolis, conoce a Lois y choca por primera vez con Lex Luthor y con Batman."
+sinopsisEn: "After the Crisis, DC retells Superman’s origin from scratch: Krypton’s last son grows up in Smallville, arrives in Metropolis, meets Lois and clashes for the first time with Lex Luthor and Batman."
+destacado: El origen moderno de Superman, base de casi todas las versiones posteriores.
+destacadoEn: Superman’s modern origin, the basis for nearly every later version.
+personajes:
+  - superman
+  - lois-lane
+  - lex-luthor
+  - batman
+wiki:
+  - krypton
+  - smallville
+  - metropolis
+adaptaciones:
+  - el-hombre-de-acero
+ediciones:
+  - editorial: ECC
+    titulo: "Superman Legends: El Hombre de Acero 1"
+    anio: 2021
+    formato: Cartoné, con el inicio de la etapa de Byrne
+    formatoEn: Hardcover, with the start of Byrne’s run
+  - editorial: ECC
+    titulo: "DC Pocket 65. Superman: El Hombre de Acero"
+    anio: 2024
+    formato: Bolsillo
+    formatoEn: Pocket format
+  - editorial: Zinco
+    titulo: "Superman: El Hombre de Acero (grapa)"
+    anio: 1987

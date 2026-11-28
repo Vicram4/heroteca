@@ -13,11 +13,14 @@ import Progreso from '../../components/Progreso.astro';
 import { universosActivos, titulosDe, huecosDeSeccion, huecosPorCarpetas, estiloUniverso, localizar, type Titulo } from '../../lib/datos';
 import { seccionLoc } from '../../i18n/datos';
 import { todosLosJuegos } from '../../lib/videojuegos';
+import { todosLosComics } from '../../lib/comics';
 
 const tx = textos(Astro.url);
 const idioma = idiomaDe(Astro.url);
 const juegos = (await todosLosJuegos(idioma)).filter((j) => !j.proximamente);
 const plantillaJugados = `${tx.videojuegos.titulo}: ${tx.videojuegos.jugados(-1, -2).replace(/^./, (c) => c.toLowerCase())}`.replace('-1', '{n}').replace('-2', '{total}');
+const comics = await todosLosComics(idioma);
+const plantillaLeidos = `${tx.comics.titulo}: ${tx.comics.leidos(-1, -2).replace(/^./, (c) => c.toLowerCase())}`.replace('-1', '{n}').replace('-2', '{total}');
 const universos = await Promise.all(
   (await universosActivos()).map(async (u) => {
     const titulos = await titulosDe(u.id);
@@ -55,6 +58,7 @@ const universos = await Promise.all(
             <Progreso ids={secciones.flatMap((x) => x.orden.map((t) => t.id))} />
           </div>
           <p class="jugados" hidden data-jugados data-plantilla={plantillaJugados} data-ids={juegos.filter((j) => j.universo === u.id).map((j) => j.id).join(' ')}></p>
+          <p class="jugados" hidden data-leidos data-plantilla={plantillaLeidos} data-ids={comics.filter((c) => c.universo === u.id).map((c) => c.id).join(' ')}></p>
           <ul class="secciones">
             {secciones.map(({ s, orden }) => (
               <li class="seccion panel" data-seccion>
@@ -99,6 +103,8 @@ const universos = await Promise.all(
 <script>
   import { iniciarJugados } from '../../lib/jugados';
   iniciarJugados();
+  import { iniciarLeidos } from '../../lib/leidos';
+  iniciarLeidos();
   import { leerVistos, guardarVistos, copiaDeVistos, importarVistos, EVENTO } from '../../lib/vistos';
 
   const raiz = document.querySelector<HTMLElement>('[data-mi-progreso]')!;

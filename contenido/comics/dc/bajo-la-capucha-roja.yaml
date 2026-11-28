@@ -1,0 +1,33 @@
+titulo: "Batman: Under the Hood"
+tituloEs: "Batman: Bajo la capucha"
+universo: dc
+tipo: saga
+anio: 2005
+anioFin: 2006
+numeros: "Batman #635-650, Batman Annual #25"
+guion:
+  - Judd Winick
+dibujo:
+  - Doug Mahnke
+sinopsis: Un nuevo jefe del crimen, Capucha Roja, se hace con los bajos fondos de Gotham con métodos brutales. Batman descubre que conoce muy bien a quien hay bajo la máscara.
+sinopsisEn: A new crime boss, the Red Hood, takes over Gotham’s underworld with brutal methods. Batman discovers he knows the person under the mask all too well.
+destacado: "El regreso de Jason Todd; Batman: Capucha Roja es una de las mejores películas animadas de DC."
+destacadoEn: "Jason Todd’s return; Batman: Under the Red Hood is one of DC’s best animated films."
+personajes:
+  - batman
+  - robin
+  - joker
+wiki:
+  - gotham
+  - pozo-de-lazaro
+adaptaciones:
+  - batman-capucha-roja
+ediciones:
+  - editorial: ECC
+    titulo: "Batman: Bajo la capucha"
+    anio: 2014
+    formato: 3 tomos
+    formatoEn: 3 volumes
+  - editorial: Salvat
+    titulo: "Batman: La leyenda 51"
+    anio: 2021

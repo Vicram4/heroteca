@@ -37,6 +37,7 @@ contenido/
   personajes/<universo>/<id>.md
   titulos/<universo>/<id>/index.md  una ficha (película, temporada, One-Shot…) con sus imágenes al lado
   videojuegos/<universo>/<id>.yaml  un videojuego (ver «Videojuegos»)
+  comics/<universo>/<id>.yaml       un cómic clave (ver «Cómics»)
 ```
 
 - El **id** de cada ficha es el **nombre de su carpeta** (`capitan-america-el-primer-vengador`).
@@ -809,6 +810,63 @@ ejecuta si esos tres secretos están en Settings → Secrets and variables → A
 y la ficha muestra el aviso de afiliados. **Antes de activarlo**: la web pasa a ser comercial, y Vercel Hobby no lo permite
 (Cloudflare Pages o Vercel Pro); las API gratuitas (TMDB, IGDB) son para uso no comercial; hace falta una página que lo explique
 y declarar los ingresos.
+
+## Cómics
+
+Página general con Marvel y DC juntos (`/comics/`, en inglés `/en/comics/`, enlazada en el pie), pestaña «Cómics» de cada
+universo (`/marvel/comics/`), una ficha por cómic (`/marvel/comics/<id>/`) y las **rutas de lectura**
+(`/comics/rutas-de-lectura/`, en inglés `/en/comics/reading-orders/`). La pestaña solo sale si el universo tiene cómics.
+
+- Filtros: universo, tipo (número histórico, saga, etapa, evento, miniserie, novela gráfica), década, personaje, grupo y
+  «Con película o serie»; orden por año, más recientes o título. Quedan en la dirección: `/comics/?universo=dc&tipo=saga`.
+- **Sin portadas**: las del GCD no tienen licencia libre y los derechos son de las editoriales. Las tarjetas son un lomo
+  tipográfico con el color del universo.
+- **Ficha**: de qué va, por qué importa, ediciones en España, datos (tipo, años, números, guion, dibujo), rutas de lectura
+  en las que está (con anterior y siguiente), películas y series que inspiró, personajes, Wiki y más cómics del universo.
+- **Basada en el cómic**: las fichas de películas y series muestran los cómics que las citan en `adaptaciones`.
+- Los cómics salen también en el buscador y en la página de cada personaje y de cada entrada de la Wiki que nombran.
+- **Leído**: botón en cada ficha; se guarda en el navegador (`heroteca:leidos`), se ve en las estanterías, en las rutas y en
+  Mi progreso, y entra en la copia de seguridad (campo `leidos`).
+
+**Cada cómic** es un archivo `contenido/comics/<universo>/<id>.yaml`:
+
+```yaml
+titulo: Civil War                 # título original
+tituloEs: Civil War               # título en España, si es distinto (se muestra en español)
+universo: marvel
+tipo: evento                      # numero, saga, etapa, evento, miniserie o novela-grafica
+anio: 2006
+anioFin: 2007                     # opcional
+numeros: "Civil War #1-7"         # números originales que comprende
+guion: [Mark Millar]
+dibujo: [Steve McNiven]
+sinopsis: …                       # propia, sin spoilers gordos (y sinopsisEn)
+destacado: …                      # por qué importa, una frase (y destacadoEn)
+personajes: [capitan-america, iron-man]
+wiki: [vengadores, shield]
+adaptaciones: [capitan-america-civil-war]   # películas y series basadas en él (ids de ficha)
+gcd: 17672                        # opcional: id de la serie original en comics.org
+ediciones:                        # la PRIMERA es la recomendada; luego las anteriores
+  - editorial: Panini
+    titulo: Marvel Must-Have. Civil War
+    anio: 2020
+    formato: Cartoné              # opcional (y formatoEn)
+    gcd: 36333                    # opcional: id de la serie española en comics.org
+```
+
+**Ediciones**: cada una se comprobó en [Tebeosfera](https://www.tebeosfera.com) (el 28-XI-2026). La recomendada es una edición
+completa y reciente, no necesariamente la última. Desde 2025 DC la publica Panini en España (ECC quebró); la ficha de DC lo
+avisa. Panini y Whakoom no dejan leer su catálogo de forma automática, así que las ediciones nuevas se añaden a mano.
+
+**Rutas de lectura**: `RUTAS_LECTURA` en `src/config/comics.ts` (id, id inglés, universo, nombre, introducción y `pasos`
+con los ids de los cómics en orden). Un cómic puede estar en varias rutas.
+
+**Datos del GCD** (Grand Comics Database, licencia CC BY-SA 4.0): `node scripts/sincronizar_comics.mjs` trae los datos de las
+series citadas en `gcd` (la original y las ediciones) a `datos/comics.json`. Solo pide las que faltan (`--todo` para todas).
+La API no pide clave, pero limita mucho: con un 429 pide esperar más de media hora. El script va despacio, guarda lo que lleva
+y termina sin error si le cortan; basta con volver a lanzarlo. No está en la tarea semanal, porque estos datos casi no cambian.
+La licencia obliga a citar la fuente con enlace (pie de cada ficha, página «Acerca de» y README) y a compartir con la misma
+licencia los datos tomados de allí; las sinopsis son nuestras.
 
 ## Mi progreso (vistos)
 

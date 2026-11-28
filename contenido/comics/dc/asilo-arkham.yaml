@@ -1,0 +1,32 @@
+titulo: "Arkham Asylum: A Serious House on Serious Earth"
+tituloEs: "Batman: Asilo Arkham"
+universo: dc
+tipo: novela-grafica
+anio: 1989
+numeros: "Arkham Asylum: A Serious House on Serious Earth"
+guion:
+  - Grant Morrison
+dibujo:
+  - Dave McKean
+sinopsis: Los internos toman el manicomio de Arkham y exigen que Batman entre solo. Dentro, entre pesadillas, descubre la historia del fundador del asilo y se pregunta si su sitio no está también allí.
+sinopsisEn: The inmates take over Arkham Asylum and demand that Batman come in alone. Inside, among nightmares, he learns the story of the asylum’s founder and wonders whether he belongs there too.
+destacado: Una pesadilla pictórica única; dio nombre y ambiente a los videojuegos Arkham.
+destacadoEn: A one-of-a-kind painted nightmare; it gave its name and mood to the Arkham video games.
+personajes:
+  - batman
+  - joker
+  - dos-caras
+  - killer-croc
+wiki:
+  - arkham
+ediciones:
+  - editorial: ECC
+    titulo: "Batman: Asilo Arkham (edición Deluxe)"
+    anio: 2018
+    formato: Cartoné, reeditado en 2024
+    formatoEn: Hardcover, reprinted in 2024
+  - editorial: ECC
+    titulo: "Batman: Asilo Arkham"
+    anio: 2014
+    formato: Cartoné, con el guion anotado
+    formatoEn: Hardcover, with the annotated script

@@ -1,0 +1,27 @@
+titulo: "Ms. Marvel: No Normal"
+tituloEs: "Ms. Marvel: Nada normal"
+universo: marvel
+tipo: saga
+anio: 2014
+numeros: "Ms. Marvel (vol. 3) #1-5"
+guion:
+  - G. Willow Wilson
+dibujo:
+  - Adrian Alphona
+sinopsis: Kamala Khan, una adolescente de Jersey City de familia pakistaní, gana poderes de forma inesperada y descubre que ser heroína se parece poco a lo que escribía en sus fanfics.
+sinopsisEn: Kamala Khan, a Jersey City teenager from a Pakistani family, unexpectedly gains powers and finds that being a hero is nothing like what she wrote in her fan fiction.
+destacado: Creó a una de las heroínas más queridas de Marvel; la serie Ms. Marvel parte de aquí.
+destacadoEn: It created one of Marvel’s best-loved heroines; the Ms. Marvel series starts from here.
+personajes:
+  - ms-marvel
+  - capitana-marvel
+wiki:
+  - inhumanos
+adaptaciones:
+  - ms-marvel-t1
+ediciones:
+  - editorial: Panini
+    titulo: Marvel Must-Have. Ms. Marvel
+    anio: 2020
+    formato: Cartoné
+    formatoEn: Hardcover

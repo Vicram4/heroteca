@@ -1,0 +1,31 @@
+titulo: Spider-Verse
+tituloEs: Spiderverso
+universo: marvel
+tipo: evento
+anio: 2014
+anioFin: 2015
+numeros: "Edge of Spider-Verse #1-5, The Amazing Spider-Man (vol. 3) #7-15, Spider-Verse #1-2"
+guion:
+  - Dan Slott
+dibujo:
+  - Olivier Coipel
+  - Giuseppe Camuncoli
+sinopsis: Una familia de cazadores de otra dimensión está matando a los Spider-Man de todos los universos. Peter Parker reúne un ejército de arañas —con Spider-Gwen, Miles Morales y Spider-Man Noir— para sobrevivir.
+sinopsisEn: A family of hunters from another dimension is killing the Spider-Men of every universe. Peter Parker gathers an army of spiders —with Spider-Gwen, Miles Morales and Spider-Man Noir— to survive.
+destacado: Presentó a Spider-Gwen y la idea del multiverso arácnido de las películas de animación.
+destacadoEn: It introduced Spider-Gwen and the spider-multiverse behind the animated films.
+personajes:
+  - spider-man
+  - miles-morales
+  - gwen-stacy
+wiki:
+  - multiverso
+adaptaciones:
+  - spider-man-un-nuevo-universo
+  - spider-man-cruzando-el-multiverso
+ediciones:
+  - editorial: Panini
+    titulo: "Spiderman: Universo. La saga completa"
+    anio: 2022
+    formato: Cartoné, con todos los cruces
+    formatoEn: Hardcover, with all tie-ins

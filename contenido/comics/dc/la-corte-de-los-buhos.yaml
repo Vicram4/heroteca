@@ -1,0 +1,38 @@
+titulo: "Batman: The Court of Owls"
+tituloEs: "Batman: El Tribunal de los Búhos"
+universo: dc
+tipo: saga
+anio: 2011
+anioFin: 2012
+numeros: "Batman (vol. 2) #1-11"
+guion:
+  - Scott Snyder
+dibujo:
+  - Greg Capullo
+sinopsis: Una sociedad secreta que lleva siglos gobernando Gotham desde las sombras sale a la luz, y Batman descubre que no conocía su ciudad tan bien como creía.
+sinopsisEn: A secret society that has ruled Gotham from the shadows for centuries comes to light, and Batman discovers he did not know his city as well as he thought.
+destacado: El arranque de la etapa Snyder-Capullo, la más popular de Batman en los últimos años.
+destacadoEn: The start of the Snyder-Capullo run, Batman’s most popular in recent years.
+personajes:
+  - batman
+  - robin
+  - alfred
+wiki:
+  - corte-de-los-buhos
+  - gotham
+adaptaciones:
+  - batman-contra-robin
+ediciones:
+  - editorial: Panini
+    titulo: Batman de Scott Snyder 1
+    anio: 2025
+  - editorial: ECC
+    titulo: "Batman: El Tribunal de los Búhos. La saga completa 1"
+    anio: 2024
+    formato: Cartoné
+    formatoEn: Hardcover
+  - editorial: ECC
+    titulo: "Batman: El Tribunal de los Búhos"
+    anio: 2018
+    formato: Cartoné
+    formatoEn: Hardcover

@@ -1,0 +1,40 @@
+titulo: Guardians of the Galaxy (2008)
+tituloEs: Guardianes de la Galaxia de Abnett y Lanning
+universo: marvel
+tipo: etapa
+anio: 2008
+anioFin: 2010
+numeros: "Guardians of the Galaxy (vol. 2) #1-25"
+guion:
+  - Dan Abnett
+  - Andy Lanning
+dibujo:
+  - Paul Pelletier
+  - Brad Walker
+sinopsis: Después de varias guerras cósmicas, Star-Lord reúne a un grupo de inadaptados —un mapache con armas, un árbol que solo dice una frase, una asesina y un guerrero vengativo— para proteger la galaxia antes de que estalle la siguiente.
+sinopsisEn: After several cosmic wars, Star-Lord gathers a band of misfits —a gun-toting raccoon, a tree who says one sentence, an assassin and a vengeful warrior— to protect the galaxy before the next one breaks out.
+destacado: Creó la alineación de los Guardianes que James Gunn llevó al cine en 2014.
+destacadoEn: It created the Guardians line-up that James Gunn brought to the screen in 2014.
+personajes:
+  - star-lord
+  - gamora
+  - drax
+  - rocket
+  - groot
+  - mantis
+wiki:
+  - guardianes-de-la-galaxia
+  - knowhere
+adaptaciones:
+  - guardianes-de-la-galaxia-2014
+ediciones:
+  - editorial: Panini
+    titulo: Marvel Must-Have. Guardianes de la Galaxia
+    anio: 2023
+    formato: Cartoné
+    formatoEn: Hardcover
+  - editorial: Panini
+    titulo: Guardianes de la Galaxia (tomos)
+    anio: 2009
+    formato: 4 tomos
+    formatoEn: 4 volumes

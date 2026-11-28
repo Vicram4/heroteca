@@ -1,0 +1,44 @@
+titulo: Crisis on Infinite Earths
+tituloEs: Crisis en Tierras Infinitas
+universo: dc
+tipo: evento
+anio: 1985
+anioFin: 1986
+numeros: "Crisis on Infinite Earths #1-12"
+guion:
+  - Marv Wolfman
+dibujo:
+  - George Pérez
+sinopsis: Una ola de antimateria está borrando universos enteros. El Monitor reúne a héroes de todas las Tierras para resistir, sabiendo que no todos sobrevivirán y que el multiverso no volverá a ser el mismo.
+sinopsisEn: A wave of antimatter is erasing entire universes. The Monitor gathers heroes from every Earth to resist, knowing not all will survive and that the multiverse will never be the same.
+destacado: El evento que reinició el Universo DC; el Arrowverso lo adaptó en un cruce de cinco series.
+destacadoEn: The event that rebooted the DC Universe; the Arrowverse adapted it in a five-series crossover.
+personajes:
+  - flash
+  - supergirl
+  - superman
+  - batman
+  - wonder-woman
+wiki:
+  - crisis-en-tierras-infinitas
+  - multiverso-dc
+adaptaciones:
+  - supergirl-t5
+  - batwoman-t1
+  - the-flash-t6
+  - arrow-t8
+  - dc-s-legends-of-tomorrow-t5
+ediciones:
+  - editorial: Panini
+    titulo: Archivos DC 2. Crisis en Tierras Infinitas
+    anio: 2025
+    formato: Rústica, números 1-12
+    formatoEn: Paperback, issues 1-12
+  - editorial: ECC
+    titulo: Crisis en Tierras Infinitas
+    anio: 2014
+    formato: Cartoné
+    formatoEn: Hardcover
+  - editorial: Norma
+    titulo: Clásicos DC 2. Crisis en Tierras Infinitas
+    anio: 2004

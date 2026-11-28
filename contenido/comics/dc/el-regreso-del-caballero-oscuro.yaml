@@ -1,0 +1,41 @@
+titulo: The Dark Knight Returns
+tituloEs: El regreso del Caballero Oscuro
+universo: dc
+tipo: miniserie
+anio: 1986
+numeros: "The Dark Knight Returns #1-4"
+guion:
+  - Frank Miller
+dibujo:
+  - Frank Miller
+  - Klaus Janson
+sinopsis: Bruce Wayne lleva diez años retirado y Gotham se ha hundido. A los 55 años vuelve a ponerse la capa, y su regreso enfrenta a Batman con una banda juvenil, con el Joker y con el propio Superman.
+sinopsisEn: Bruce Wayne has been retired for ten years and Gotham has sunk. At 55 he puts the cape back on, and his return pits Batman against a youth gang, the Joker and Superman himself.
+destacado: La obra que redefinió a Batman como figura oscura y adulta; Batman v Superman tomó de ella su duelo.
+destacadoEn: The work that redefined Batman as a dark, adult figure; Batman v Superman took its duel from it.
+personajes:
+  - batman
+  - joker
+  - superman
+  - robin
+  - alfred
+  - james-gordon
+wiki:
+  - gotham
+adaptaciones:
+  - batman-el-regreso-del-caballero-oscuro
+  - batman-vs-superman-el-amanecer-de-la-justicia
+ediciones:
+  - editorial: ECC
+    titulo: "Batman: El regreso del Caballero Oscuro. Saga completa"
+    anio: 2020
+    formato: Cartoné, con sus continuaciones
+    formatoEn: Hardcover, with its sequels
+  - editorial: ECC
+    titulo: "Batman: El regreso del Caballero Oscuro"
+    anio: 2012
+    formato: Cartoné
+    formatoEn: Hardcover
+  - editorial: Planeta DeAgostini
+    titulo: "Batman: El regreso del Caballero Oscuro"
+    anio: 2006

@@ -1,0 +1,43 @@
+titulo: The Dark Phoenix Saga
+tituloEs: La saga de Fénix Oscura
+universo: marvel
+tipo: saga
+anio: 1980
+numeros: "X-Men #129-137"
+guion:
+  - Chris Claremont
+dibujo:
+  - John Byrne
+sinopsis: Jean Grey es cada vez más poderosa, y alguien se está aprovechando para manipularla. Cuando la Fuerza Fénix se desata del todo, la Patrulla-X tiene que decidir si puede salvar a su compañera o si debe detenerla.
+sinopsisEn: Jean Grey grows ever more powerful, and someone is using that to manipulate her. When the Phoenix Force is fully unleashed, the X-Men must decide whether they can save their friend or must stop her.
+destacado: "La cumbre de la etapa Claremont-Byrne y la saga mutante más adaptada: dos películas y la serie de animación."
+destacadoEn: "The peak of the Claremont-Byrne run and the most adapted mutant saga: two films and the animated series."
+personajes:
+  - jean-grey
+  - ciclope
+  - lobezno
+  - tormenta
+  - profesor-x
+  - bestia
+wiki:
+  - x-men
+  - fuerza-fenix
+  - mutantes
+adaptaciones:
+  - x-men-la-serie-animada
+  - x-men-la-decision-final
+  - x-men-fenix-oscura
+ediciones:
+  - editorial: Panini
+    titulo: "Marvel Must-Have. La Patrulla-X: La saga de Fénix Oscura"
+    anio: 2021
+    formato: Cartoné
+    formatoEn: Hardcover
+  - editorial: Panini
+    titulo: "La Imposible Patrulla-X: La saga de Fénix Oscura"
+    anio: 2018
+    formato: Cartoné
+    formatoEn: Hardcover
+  - editorial: Panini
+    titulo: "Marvel Héroes 4. La Patrulla-X: La saga de Fénix Oscura"
+    anio: 2010

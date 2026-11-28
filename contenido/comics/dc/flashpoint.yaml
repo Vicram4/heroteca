@@ -1,0 +1,37 @@
+titulo: Flashpoint
+tituloEs: Flashpoint
+universo: dc
+tipo: evento
+anio: 2011
+numeros: "Flashpoint #1-5"
+guion:
+  - Geoff Johns
+dibujo:
+  - Andy Kubert
+sinopsis: Barry Allen despierta en un mundo donde su madre está viva, no tiene poderes y el Batman es Thomas Wayne. Mientras Aquaman y Wonder Woman llevan el planeta a la guerra, Barry tiene que entender qué ha cambiado.
+sinopsisEn: Barry Allen wakes up in a world where his mother is alive, he has no powers and Batman is Thomas Wayne. As Aquaman and Wonder Woman drag the planet into war, Barry must work out what has changed.
+destacado: Reinició el Universo DC; inspiró The Flash (2023) y una película de animación.
+destacadoEn: It rebooted the DC Universe; it inspired The Flash (2023) and an animated film.
+personajes:
+  - flash
+  - batman
+  - flash-reverso
+  - aquaman
+  - wonder-woman
+wiki:
+  - flashpoint
+  - fuerza-de-la-velocidad
+adaptaciones:
+  - la-liga-de-la-justicia-la-paradoja-del-tiempo
+  - flash
+ediciones:
+  - editorial: ECC
+    titulo: "Flashpoint: La saga completa"
+    anio: 2023
+    formato: Cartoné, con los cruces
+    formatoEn: Hardcover, with tie-ins
+  - editorial: ECC
+    titulo: Flashpoint XP
+    anio: 2019
+    formato: 4 tomos
+    formatoEn: 4 volumes

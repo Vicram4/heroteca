@@ -1,0 +1,37 @@
+titulo: Kraven’s Last Hunt
+tituloEs: La última cacería de Kraven
+universo: marvel
+tipo: saga
+anio: 1987
+numeros: "Web of Spider-Man #31-32, The Amazing Spider-Man #293-294, The Spectacular Spider-Man #131-132"
+guion:
+  - J. M. DeMatteis
+dibujo:
+  - Mike Zeck
+sinopsis: "Kraven el Cazador, envejecido y obsesionado, decide demostrar que es superior a Spider-Man de la única forma que conoce: dándole caza, enterrándolo y ocupando su lugar."
+sinopsisEn: "Kraven the Hunter, ageing and obsessed, decides to prove he is better than Spider-Man the only way he knows: hunting him down, burying him and taking his place."
+destacado: La historia más oscura de Spider-Man y el retrato definitivo de Kraven.
+destacadoEn: Spider-Man’s darkest story and the definitive portrait of Kraven.
+personajes:
+  - spider-man
+  - kraven
+  - mary-jane
+adaptaciones:
+  - kraven-the-hunter
+ediciones:
+  - editorial: Panini
+    titulo: Marvel Essentials 42. La última cacería de Kraven
+    anio: 2026
+    formato: Rústica
+    formatoEn: Paperback
+  - editorial: Panini
+    titulo: "Marvel Must-Have. Spiderman: La última cacería de Kraven"
+    anio: 2021
+    formato: Cartoné
+    formatoEn: Hardcover
+  - editorial: Panini
+    titulo: "100% Marvel HC. Spiderman: La última cacería de Kraven"
+    anio: 2017
+    formato: Cartoné
+    formatoEn: Hardcover
+    gcd: 122645

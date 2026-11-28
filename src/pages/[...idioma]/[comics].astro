@@ -1,0 +1,57 @@
+---
+import { conIdiomas } from '../../i18n';
+export function getStaticPaths() {
+  return conIdiomas([{ params: { comics: 'comics' } }], () => ({ comics: 'comics' }));
+}
+/** Todos los cómics clave de Marvel y DC juntos, con filtros, y enlace a las rutas de lectura. */
+import Base from '../../layouts/Base.astro';
+import EstanteriaComics from '../../components/EstanteriaComics.astro';
+import { universosActivos } from '../../lib/datos';
+import { todosLosComics } from '../../lib/comics';
+import { textos, idiomaDe } from '../../i18n';
+const tx = textos(Astro.url);
+const idioma = idiomaDe(Astro.url);
+const v = tx.comics;
+const activos = new Set((await universosActivos()).map((u) => u.id));
+const comics = (await todosLosComics(idioma)).filter((c) => activos.has(c.universo));
+---
+
+<Base
+  titulo={v.tituloSeoGeneral}
+  descripcion={v.descripcionGeneral(comics.length)}
+  migas={[{ nombre: 'Heroteca', url: '/' }, { nombre: v.titulo, url: '/comics/' }]}
+  datos={{ '@context': 'https://schema.org', '@type': 'ItemList', name: v.tituloGeneral, numberOfItems: comics.length }}
+>
+  <div class="contenedor pagina-comics">
+    <header class="cab">
+      <h1>{v.tituloGeneral}</h1>
+      <p>{v.introGeneral(comics.length)}</p>
+      <p><a class="pastilla" href="/comics/rutas-de-lectura/">{v.rutas} →</a></p>
+      <p class="leidos" data-leidos data-ids={comics.map((c) => c.id).join(' ')} data-plantilla={v.leidos(-1, -2).replace('-1', '{n}').replace('-2', '{total}')} hidden></p>
+    </header>
+    <EstanteriaComics comics={comics} filtros={['universo', 'tipo', 'decada', 'personaje', 'grupo', 'adaptado']} etiqueta={v.tituloGeneral} />
+    <p class="fuente">{v.fuente} {v.sinPortada}</p>
+  </div>
+</Base>
+
+<style>
+  .pagina-comics {
+    padding-bottom: 48px;
+  }
+  .cab {
+    padding-top: clamp(20px, 4vw, 36px);
+  }
+  .cab p {
+    max-width: 70ch;
+    color: var(--txt-2);
+  }
+  .leidos {
+    font-weight: 700;
+    color: var(--visto-txt) !important;
+  }
+  .fuente {
+    margin-top: 36px;
+    font-size: 0.82rem;
+    color: var(--txt-2);
+  }
+</style>

@@ -1,0 +1,36 @@
+titulo: The Galactus Trilogy
+tituloEs: La trilogía de Galactus
+universo: marvel
+tipo: saga
+anio: 1966
+numeros: "Fantastic Four #48-50"
+guion:
+  - Stan Lee
+dibujo:
+  - Jack Kirby
+sinopsis: "Un heraldo plateado llega a la Tierra para anunciar a su amo: Galactus, un ser que devora planetas. Los Cuatro Fantásticos tienen que enfrentarse a algo que no se puede vencer a puñetazos."
+sinopsisEn: "A silver herald arrives on Earth to announce his master: Galactus, a being who devours planets. The Fantastic Four must face something that cannot be beaten with fists."
+destacado: Presentó a Galactus y a Silver Surfer y llevó los cómics de superhéroes a una escala cósmica nunca vista.
+destacadoEn: It introduced Galactus and the Silver Surfer and took superhero comics to a cosmic scale never seen before.
+personajes:
+  - mr-fantastico
+  - mujer-invisible
+  - antorcha-humana
+  - la-cosa
+  - silver-surfer
+wiki:
+  - cuatro-fantasticos
+adaptaciones:
+  - los-4-fantasticos-y-silver-surfer
+  - los-cuatro-fantasticos-primeros-pasos
+ediciones:
+  - editorial: Panini
+    titulo: King-Size Kirby
+    anio: 2017
+    formato: "Antología de Jack Kirby (incluye Fantastic Four #48-51)"
+    formatoEn: "Jack Kirby anthology (includes Fantastic Four #48-51)"
+  - editorial: Panini
+    titulo: "Marvel 75 años: La era clásica"
+    anio: 2015
+    formato: Antología
+    formatoEn: Anthology

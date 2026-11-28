@@ -1,0 +1,45 @@
+titulo: "Batman: Year One"
+tituloEs: "Batman: Año uno"
+universo: dc
+tipo: saga
+anio: 1987
+numeros: "Batman #404-407"
+guion:
+  - Frank Miller
+dibujo:
+  - David Mazzucchelli
+sinopsis: Bruce Wayne vuelve a Gotham tras años de entrenamiento y James Gordon llega a una policía podrida. Durante un año, los dos aprenden por separado a luchar contra la corrupción de la ciudad.
+sinopsisEn: Bruce Wayne returns to Gotham after years of training and James Gordon joins a rotten police force. Over one year, both learn separately how to fight the city’s corruption.
+destacado: El origen definitivo de Batman; Batman Begins le debe mucho.
+destacadoEn: Batman’s definitive origin; Batman Begins owes it a great deal.
+personajes:
+  - batman
+  - james-gordon
+  - catwoman
+  - alfred
+wiki:
+  - gotham
+adaptaciones:
+  - batman-ano-uno
+  - batman-begins
+ediciones:
+  - editorial: ECC
+    titulo: "Batman: Año uno (edición Deluxe)"
+    anio: 2017
+    formato: Cartoné, con extras
+    formatoEn: Hardcover, with extras
+  - editorial: ECC
+    titulo: "Batman: Trienio"
+    anio: 2024
+    formato: Cartoné, con Año dos y Año tres
+    formatoEn: Hardcover, with Year Two and Year Three
+  - editorial: ECC
+    titulo: "DC Black Label Pocket 1. Batman: Año uno"
+    anio: 2020
+    formato: Bolsillo
+    formatoEn: Pocket format
+  - editorial: ECC
+    titulo: "Batman: Año uno"
+    anio: 2012
+    formato: Cartoné
+    formatoEn: Hardcover

@@ -1,0 +1,37 @@
+titulo: "Batman: Knightfall"
+tituloEs: "Batman: La caída del caballero oscuro (Knightfall)"
+universo: dc
+tipo: evento
+anio: 1993
+numeros: "Batman #491-497, Detective Comics #659-663 y cruces"
+guion:
+  - Doug Moench
+  - Chuck Dixon
+  - Alan Grant
+dibujo:
+  - Jim Aparo
+  - Graham Nolan
+  - Norm Breyfogle
+sinopsis: Bane libera a los internos de Arkham y deja que Batman se agote persiguiéndolos uno a uno. Cuando está al límite, Bane entra en la mansión Wayne para acabar con él.
+sinopsisEn: Bane frees Arkham’s inmates and lets Batman wear himself out chasing them one by one. When he is at his limit, Bane walks into Wayne Manor to finish him.
+destacado: "Presentó a Bane y su golpe más famoso; El caballero oscuro: La leyenda renace lo tomó como base."
+destacadoEn: It introduced Bane and his most famous blow; The Dark Knight Rises used it as a basis.
+personajes:
+  - batman
+  - bane
+  - robin
+  - alfred
+wiki:
+  - arkham
+  - gotham
+adaptaciones:
+  - el-caballero-oscuro-la-leyenda-renace
+ediciones:
+  - editorial: ECC
+    titulo: "Batman: La caída del caballero oscuro"
+    anio: 2017
+    formato: Tomos
+    formatoEn: Volumes
+  - editorial: Zinco
+    titulo: "Batman: La caída del murciélago"
+    anio: 1993

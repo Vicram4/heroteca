@@ -13,6 +13,8 @@ import { universosActivos, sagasDe, huecosDeSeccion, titulosDe, localizar } from
 import { entradasWikiDe, textoWikiDe } from '../../../../lib/wiki';
 import JuegosRelacionados from '../../../../components/JuegosRelacionados.astro';
 import { juegosDeWiki } from '../../../../lib/videojuegos';
+import ComicsRelacionados from '../../../../components/ComicsRelacionados.astro';
+import { comicsDeWiki } from '../../../../lib/comics';
 
 export async function getStaticPaths() {
   const en = await tablasEn();
@@ -39,6 +41,7 @@ const huecos = huecosDeSeccion(titulos, { id: e.id, nombre: e.data.nombre, orden
 const idsP = new Set(e.data.personajes.map((p) => p.id));
 const personajes = (await getCollection('personajes', (p) => idsP.has(p.id))).map((p) => personajeLoc(p, idioma)).sort((a, b) => a.data.nombre.localeCompare(b.data.nombre, idioma));
 const juegos = await juegosDeWiki(e.id, idioma);
+const comics = await comicsDeWiki(e.id, idioma);
 const idsW = new Set(e.data.relacionadas.map((r) => r.id));
 const relacionadas = (await entradasWikiDe(universo.id, idioma)).filter((x) => idsW.has(x.id)).map((x) => entradaWikiLoc(x, idioma));
 ---
@@ -96,6 +99,7 @@ const relacionadas = (await entradasWikiDe(universo.id, idioma)).filter((x) => i
       )
     }
 
+    <ComicsRelacionados comics={comics} etiqueta={tx.comics.enPersonajeTexto(e.data.nombre)} conPersonajes />
     <JuegosRelacionados juegos={juegos} etiqueta={tx.videojuegos.enPersonajeTexto(e.data.nombre)} conPersonajes />
     <FuentesWiki fuentes={e.data.fuentes} />
   </div>

@@ -1,0 +1,93 @@
+---
+import { conIdiomas } from '../../../../i18n';
+/** Cómics clave de un universo: filtros por tipo, década, personaje y grupo, y sus rutas de lectura. */
+import Base from '../../../../layouts/Base.astro';
+import SubNav from '../../../../components/SubNav.astro';
+import EstanteriaComics from '../../../../components/EstanteriaComics.astro';
+import { universosActivos } from '../../../../lib/datos';
+import { comicsDe, rutaLoc } from '../../../../lib/comics';
+import { RUTAS_LECTURA } from '../../../../config/comics';
+
+export async function getStaticPaths() {
+  const rutas = [];
+  for (const universo of await universosActivos()) {
+    if ((await comicsDe(universo.id, 'es')).length) rutas.push({ params: { universo: universo.id, comics: 'comics' }, props: { universo } });
+  }
+  return conIdiomas(rutas, () => ({ comics: 'comics' }));
+}
+import { textos, idiomaDe } from '../../../../i18n';
+import { universoLoc } from '../../../../i18n/datos';
+const tx = textos(Astro.url);
+const idioma = idiomaDe(Astro.url);
+const v = tx.comics;
+const universo = universoLoc(Astro.props.universo, idioma);
+const comics = await comicsDe(universo.id, idioma);
+const rutas = RUTAS_LECTURA.filter((r) => r.universo === universo.id).map((r) => rutaLoc(r, idioma));
+---
+
+<Base
+  titulo={v.tituloSeoUniverso(universo.data.nombre)}
+  descripcion={v.descripcionUniverso(universo.data.nombre, comics.length)}
+  universo={universo}
+  migas={[{ nombre: 'Heroteca', url: '/' }, { nombre: universo.data.nombre, url: `/${universo.id}/` }, { nombre: v.titulo, url: `/${universo.id}/comics/` }]}
+  datos={{ '@context': 'https://schema.org', '@type': 'ItemList', name: v.tituloUniverso(universo.data.nombre), numberOfItems: comics.length }}
+>
+  <SubNav slot="subnav" universo={universo} activo="comics" />
+  <div class="contenedor pagina-comics">
+    <header class="cab">
+      <h1>{v.tituloUniverso(universo.data.nombre)}</h1>
+      <p>{v.intro(comics.length)} <a href="/comics/">{v.verGeneral} →</a></p>
+      <p class="leidos" data-leidos data-ids={comics.map((c) => c.id).join(' ')} data-plantilla={v.leidos(-1, -2).replace('-1', '{n}').replace('-2', '{total}')} hidden></p>
+    </header>
+    {
+      rutas.length > 0 && (
+        <nav class="rutas" aria-label={v.rutas}>
+          <h2>{v.rutas}</h2>
+          <ul>
+            {rutas.map((r) => (
+              <li>
+                <a class="pastilla" href={`/comics/rutas-de-lectura/#${r.id}`}>{r.nombre}</a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      )
+    }
+    <EstanteriaComics comics={comics} etiqueta={v.tituloUniverso(universo.data.nombre)} />
+    <p class="fuente">{v.fuente} {v.sinPortada}</p>
+  </div>
+</Base>
+
+<style>
+  .pagina-comics {
+    padding-bottom: 48px;
+  }
+  .cab {
+    padding-top: clamp(20px, 4vw, 36px);
+  }
+  .cab p {
+    max-width: 70ch;
+    color: var(--txt-2);
+  }
+  .leidos {
+    font-weight: 700;
+    color: var(--visto-txt) !important;
+  }
+  .rutas h2 {
+    font-size: 1.1rem;
+    margin: 8px 0 10px;
+  }
+  .rutas ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .fuente {
+    margin-top: 36px;
+    font-size: 0.82rem;
+    color: var(--txt-2);
+  }
+</style>

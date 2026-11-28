@@ -1,0 +1,25 @@
+titulo: "Detective Comics #27"
+tituloEs: "Detective Comics 27: la llegada de Batman"
+universo: dc
+tipo: numero
+anio: 1939
+numeros: "Detective Comics #27"
+guion:
+  - Bill Finger
+dibujo:
+  - Bob Kane
+sinopsis: Un químico aparece muerto y sus socios caen uno tras otro. El caso lo resuelve un misterioso justiciero vestido de murciélago, que resulta ser el aburrido millonario Bruce Wayne.
+sinopsisEn: A chemist turns up dead and his partners fall one after another. The case is solved by a mysterious vigilante dressed as a bat, who turns out to be the bored millionaire Bruce Wayne.
+destacado: La primera aparición de Batman, en un caso de detectives de seis páginas.
+destacadoEn: Batman’s first appearance, in a six-page detective case.
+personajes:
+  - batman
+  - james-gordon
+wiki:
+  - gotham
+ediciones:
+  - editorial: Panini
+    titulo: DC Edición Facsímil 2. Detective Comics 27
+    anio: 2026
+    formato: Facsímil grapado
+    formatoEn: Stapled facsimile

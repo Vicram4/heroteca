@@ -1,0 +1,38 @@
+titulo: All-Star Superman
+tituloEs: All-Star Superman
+universo: dc
+tipo: miniserie
+anio: 2005
+anioFin: 2008
+numeros: "All-Star Superman #1-12"
+guion:
+  - Grant Morrison
+dibujo:
+  - Frank Quitely
+sinopsis: "Superman sabe que va a morir: una sobredosis de radiación solar le ha dado más poder que nunca, pero también una fecha de caducidad. Decide usar el tiempo que le queda en doce hazañas."
+sinopsisEn: "Superman knows he is going to die: an overdose of solar radiation has made him more powerful than ever, but also given him an expiry date. He decides to spend his remaining time on twelve feats."
+destacado: Para muchos, la mejor historia de Superman; James Gunn la cita como inspiración de Superman (2025).
+destacadoEn: For many, the best Superman story; James Gunn cites it as an inspiration for Superman (2025).
+personajes:
+  - superman
+  - lois-lane
+  - lex-luthor
+  - jimmy-olsen
+wiki:
+  - metropolis
+adaptaciones:
+  - superman-2025
+ediciones:
+  - editorial: ECC
+    titulo: "Superman: All-Star (edición Deluxe)"
+    anio: 2019
+    formato: Cartoné, con extras
+    formatoEn: Hardcover, with extras
+  - editorial: ECC
+    titulo: DC Pocket 9. All-Star Superman
+    anio: 2021
+    formato: Bolsillo
+    formatoEn: Pocket format
+  - editorial: Planeta DeAgostini
+    titulo: All Star Superman
+    anio: 2009

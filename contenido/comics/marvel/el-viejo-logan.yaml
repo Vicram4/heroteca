@@ -1,0 +1,37 @@
+titulo: Old Man Logan
+tituloEs: El viejo Logan
+universo: marvel
+tipo: saga
+anio: 2008
+anioFin: 2009
+numeros: "Wolverine (vol. 3) #66-72, Wolverine: Old Man Logan Giant-Size"
+guion:
+  - Mark Millar
+dibujo:
+  - Steve McNiven
+sinopsis: Cincuenta años después de que los villanos ganaran, un Logan viejo y pacifista acepta un último viaje por unos Estados Unidos en ruinas junto a un Ojo de Halcón ciego.
+sinopsisEn: Fifty years after the villains won, an old, pacifist Logan agrees to one last journey across a ruined United States alongside a blind Hawkeye.
+destacado: Un wéstern postapocalíptico que inspiró el tono y el título de Logan.
+destacadoEn: A post-apocalyptic western that inspired the tone and title of Logan.
+personajes:
+  - lobezno
+  - ojo-de-halcon
+  - hulk
+adaptaciones:
+  - logan
+ediciones:
+  - editorial: Panini
+    titulo: Marvel Essentials 6. El viejo Logan
+    anio: 2024
+    formato: Rústica
+    formatoEn: Paperback
+  - editorial: Panini
+    titulo: "Marvel Must-Have. Lobezno: El viejo Logan"
+    anio: 2020
+    formato: Cartoné
+    formatoEn: Hardcover
+  - editorial: Panini
+    titulo: "Marvel Gold. Lobezno: El viejo Logan"
+    anio: 2013
+    formato: Cartoné
+    formatoEn: Hardcover

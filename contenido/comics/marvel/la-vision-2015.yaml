@@ -1,0 +1,37 @@
+titulo: The Vision
+tituloEs: La Visión
+universo: marvel
+tipo: miniserie
+anio: 2015
+anioFin: 2016
+numeros: "The Vision (vol. 2) #1-12"
+guion:
+  - Tom King
+dibujo:
+  - Gabriel Hernández Walta
+sinopsis: La Visión se construye una familia sintética y se muda a un barrio residencial de Virginia para vivir como una persona normal. Los vecinos desconfían, y la perfección empieza a resquebrajarse.
+sinopsisEn: The Vision builds himself a synthetic family and moves to a Virginia suburb to live like a normal person. The neighbours are suspicious, and the perfection starts to crack.
+destacado: Una tragedia doméstica inquietante, entre lo mejor de la década; inspiró el tono de WandaVision.
+destacadoEn: An unsettling domestic tragedy, among the decade’s best; it inspired the tone of WandaVision.
+personajes:
+  - vision
+wiki:
+  - vengadores
+adaptaciones:
+  - wandavision-t1
+ediciones:
+  - editorial: Panini
+    titulo: Marvel Must-Have. La Visión
+    anio: 2024
+    formato: Cartoné
+    formatoEn: Hardcover
+  - editorial: Panini
+    titulo: Marvel Integral 14. La Visión
+    anio: 2018
+    formato: Cartoné
+    formatoEn: Hardcover
+  - editorial: Panini
+    titulo: "La Visión 1: Visiones del futuro"
+    anio: 2016
+    formato: Rústica
+    formatoEn: Paperback

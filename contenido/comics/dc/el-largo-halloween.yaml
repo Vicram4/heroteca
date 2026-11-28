@@ -1,0 +1,39 @@
+titulo: "Batman: The Long Halloween"
+tituloEs: "Batman: El largo Halloween"
+universo: dc
+tipo: miniserie
+anio: 1996
+anioFin: 1997
+numeros: "Batman: The Long Halloween #1-13"
+guion:
+  - Jeph Loeb
+dibujo:
+  - Tim Sale
+sinopsis: Un asesino mata a un miembro de la mafia de Gotham en cada día festivo. Batman, Gordon y el fiscal Harvey Dent forman una alianza para atraparlo durante un año que cambiará a los tres.
+sinopsisEn: A killer murders a member of Gotham’s mob on every holiday. Batman, Gordon and District Attorney Harvey Dent form an alliance to catch him over a year that will change all three.
+destacado: Novela negra de Batman con el origen de Dos Caras; muy presente en The Batman.
+destacadoEn: A Batman crime noir with Two-Face’s origin; a strong presence in The Batman.
+personajes:
+  - batman
+  - dos-caras
+  - james-gordon
+  - catwoman
+  - joker
+wiki:
+  - gotham
+adaptaciones:
+  - the-batman
+ediciones:
+  - editorial: ECC
+    titulo: "DC Pocket Max 1. Batman: El largo Halloween"
+    anio: 2023
+    formato: Bolsillo
+    formatoEn: Pocket format
+  - editorial: ECC
+    titulo: "Batman: El largo Halloween"
+    anio: 2012
+    formato: Cartoné
+    formatoEn: Hardcover
+  - editorial: Norma
+    titulo: "Batman: El largo Halloween"
+    anio: 2001

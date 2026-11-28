@@ -1,0 +1,37 @@
+titulo: "Wonder Woman: Gods and Mortals"
+tituloEs: "Wonder Woman de George Pérez: La mujer maravilla"
+universo: dc
+tipo: etapa
+anio: 1987
+anioFin: 1988
+numeros: "Wonder Woman (vol. 2) #1-24"
+guion:
+  - George Pérez
+  - Greg Potter
+  - Len Wein
+dibujo:
+  - George Pérez
+sinopsis: Diana sale de la isla de las amazonas como embajadora de paz y se encuentra con un mundo que no la entiende, mientras Ares, el dios de la guerra, empuja a la humanidad hacia el desastre.
+sinopsisEn: Diana leaves the Amazons’ island as an ambassador of peace and finds a world that does not understand her, while Ares, the god of war, pushes humanity towards disaster.
+destacado: La Wonder Woman mitológica moderna; la película de 2017 sigue su planteamiento.
+destacadoEn: The modern mythological Wonder Woman; the 2017 film follows its approach.
+personajes:
+  - wonder-woman
+  - cheetah
+wiki:
+  - temiscira
+  - lazo-de-la-verdad
+adaptaciones:
+  - wonder-woman-2017
+ediciones:
+  - editorial: ECC
+    titulo: "Wonder Woman de George Pérez: La mujer maravilla"
+    anio: 2021
+    formato: Cartoné, números 1-24
+    formatoEn: Hardcover, issues 1-24
+  - editorial: ECC
+    titulo: "Grandes autores de Wonder Woman: George Pérez 1"
+    anio: 2017
+  - editorial: Planeta DeAgostini
+    titulo: Wonder Woman de George Pérez
+    anio: 2011

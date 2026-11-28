@@ -1,0 +1,38 @@
+titulo: Days of Future Past
+tituloEs: Días del futuro pasado
+universo: marvel
+tipo: saga
+anio: 1981
+numeros: "Uncanny X-Men #141-142"
+guion:
+  - Chris Claremont
+dibujo:
+  - John Byrne
+sinopsis: En un futuro donde los centinelas cazan a los mutantes, Kitty Pryde envía su mente al pasado para impedir el asesinato que lo desencadenó todo.
+sinopsisEn: In a future where Sentinels hunt down mutants, Kitty Pryde sends her mind back in time to prevent the assassination that started it all.
+destacado: Dos números que inventaron el futuro distópico mutante y dieron pie a la película de 2014.
+destacadoEn: Two issues that invented the dystopian mutant future and led to the 2014 film.
+personajes:
+  - lobezno
+  - tormenta
+  - magneto
+  - mistica
+  - ciclope
+wiki:
+  - x-men
+  - mutantes
+  - hermandad-de-mutantes
+adaptaciones:
+  - x-men-dias-del-futuro-pasado
+  - x-men-la-serie-animada
+ediciones:
+  - editorial: Panini
+    titulo: Biblioteca Marvel Omnibus. La Imposible Patrulla-X 2
+    anio: 2024
+    formato: "Ómnibus, X-Men #129-144"
+    formatoEn: "Omnibus, X-Men #129-144"
+  - editorial: Panini
+    titulo: "Marvel Gold. La Imposible Patrulla-X 2: Días del futuro pasado"
+    anio: 2011
+    formato: Omnigold
+    formatoEn: Omnigold
