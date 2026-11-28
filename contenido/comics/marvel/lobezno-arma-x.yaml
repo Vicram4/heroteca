@@ -1,0 +1,48 @@
+titulo: Weapon X
+tituloEs: "Lobezno: Arma X"
+universo: marvel
+tipo: saga
+anio: 1991
+numeros: "Marvel Comics Presents #72-84"
+guion:
+  - Barry Windsor-Smith
+dibujo:
+  - Barry Windsor-Smith
+sinopsis: Logan es secuestrado por un programa secreto que le recubre el esqueleto de adamantium y le borra la memoria para convertirlo en un arma. Pero el animal que quieren domesticar no se deja.
+sinopsisEn: Logan is abducted by a secret programme that coats his skeleton in adamantium and wipes his memory to turn him into a weapon. But the animal they want to tame will not be broken.
+destacado: "El origen del esqueleto de adamantium, dibujado con un detalle obsesivo; inspiró X-Men orígenes: Lobezno."
+destacadoEn: "The origin of the adamantium skeleton, drawn in obsessive detail; it inspired X-Men Origins: Wolverine."
+personajes:
+  - lobezno
+wiki:
+  - arma-x
+  - adamantium
+adaptaciones:
+  - x-men-origenes-lobezno
+gcdBuscar:
+  consulta:
+    - Arma X
+  nombres:
+    - "Lobezno: Arma X"
+ediciones:
+  - editorial: Panini
+    titulo: "Marvel Gallery Edition 1. Lobezno: Arma X"
+    anio: 2023
+    formato: Cartoné, restaurada a partir de los originales
+    formatoEn: Hardcover, restored from the original art
+  - editorial: Panini
+    titulo: "100% Marvel HC. Lobezno: Arma X"
+    anio: 2017
+    formato: Cartoné
+    formatoEn: Hardcover
+    gcd: 112403
+  - editorial: Panini
+    titulo: "Best of Marvel Essentials. Lobezno: Arma X"
+    anio: 2008
+    formato: Cartoné
+    formatoEn: Hardcover
+  - editorial: Planeta DeAgostini
+    titulo: Arma X
+    anio: 1992
+    formato: 5 números
+    formatoEn: 5 issues

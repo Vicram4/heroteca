@@ -26,6 +26,17 @@ wiki:
   - gotham
 adaptaciones:
   - el-caballero-oscuro-la-leyenda-renace
+gcdBuscar:
+  consulta:
+    - Caída del Murciélago
+    - Caída del Caballero Oscuro
+    - Knightfall
+  nombres:
+    - "Batman: La Caída del Murciélago"
+    - La Caída del Murciélago
+    - "Batman: La Caída del Caballero Oscuro"
+    - "Batman: Knightfall"
+    - Knightfall
 ediciones:
   - editorial: ECC
     titulo: "Batman: La caída del caballero oscuro"

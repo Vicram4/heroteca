@@ -26,6 +26,11 @@ wiki:
   - hydra
 adaptaciones:
   - capitan-america-el-soldado-de-invierno
+gcdBuscar:
+  consulta:
+    - Soldado de Invierno
+  nombres:
+    - "Capitán América: El Soldado de Invierno"
 ediciones:
   - editorial: Panini
     titulo: "Marvel Must-Have. Capitán América: El Soldado de Invierno"

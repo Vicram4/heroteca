@@ -1,5 +1,5 @@
 titulo: "Ms. Marvel: No Normal"
-tituloEs: "Ms. Marvel: Nada normal"
+tituloEs: "Ms. Marvel: Fuera de lo normal"
 universo: marvel
 tipo: saga
 anio: 2014
@@ -19,9 +19,19 @@ wiki:
   - inhumanos
 adaptaciones:
   - ms-marvel-t1
+gcdBuscar:
+  consulta:
+    - Fuera de lo Normal
+  nombres:
+    - "Ms. Marvel: Fuera de lo Normal"
 ediciones:
   - editorial: Panini
-    titulo: Marvel Must-Have. Ms. Marvel
-    anio: 2020
-    formato: Cartoné
-    formatoEn: Hardcover
+    titulo: "Ms. Marvel 1: Fuera de lo normal"
+    anio: 2019
+    formato: Reedición
+    formatoEn: Reprint
+  - editorial: Panini
+    titulo: "Ms. Marvel 1: Fuera de lo normal"
+    anio: 2015
+    formato: Primera edición española
+    formatoEn: First Spanish edition

@@ -25,6 +25,12 @@ wiki:
 adaptaciones:
   - batman-el-regreso-del-caballero-oscuro
   - batman-vs-superman-el-amanecer-de-la-justicia
+gcdBuscar:
+  consulta:
+    - Regreso del Caballero Oscuro
+  nombres:
+    - "Batman: El Regreso del Caballero Oscuro"
+    - El Regreso del Caballero Oscuro
 ediciones:
   - editorial: ECC
     titulo: "Batman: El regreso del Caballero Oscuro. Saga completa"

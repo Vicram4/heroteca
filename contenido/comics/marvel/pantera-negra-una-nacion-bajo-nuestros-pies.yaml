@@ -1,5 +1,5 @@
 titulo: "Black Panther: A Nation Under Our Feet"
-tituloEs: "Pantera Negra: Una nación bajo nuestros pies"
+tituloEs: Pantera Negra de Ta-Nehisi Coates
 universo: marvel
 tipo: saga
 anio: 2016
@@ -21,7 +21,17 @@ wiki:
   - wakanda
   - dora-milaje
   - vibranium
+gcdBuscar:
+  consulta:
+    - Coates
+  nombres:
+    - Pantera Negra de Ta-Nehisi Coates
 ediciones:
+  - editorial: Panini
+    titulo: 100% Marvel HC. Pantera Negra 1 y 2
+    anio: 2019
+    formato: Dos tomos; el 2 es «El significado de mi nombre» (números 7-12)
+    formatoEn: Two volumes; vol. 2 is «El significado de mi nombre» (issues 7-12)
   - editorial: Panini
     titulo: Pantera Negra (vol. 2, grapa)
     anio: 2016

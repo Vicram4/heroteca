@@ -23,6 +23,12 @@ wiki:
   - gotham
 adaptaciones:
   - the-batman
+gcdBuscar:
+  consulta:
+    - Largo Halloween
+  nombres:
+    - "Batman: El Largo Halloween"
+    - El Largo Halloween
 ediciones:
   - editorial: ECC
     titulo: "DC Pocket Max 1. Batman: El largo Halloween"

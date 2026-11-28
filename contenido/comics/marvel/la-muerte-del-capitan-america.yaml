@@ -1,0 +1,38 @@
+titulo: The Death of Captain America
+tituloEs: La muerte del Capitán América
+universo: marvel
+tipo: saga
+anio: 2007
+anioFin: 2008
+numeros: "Captain America (vol. 5) #25-42"
+guion:
+  - Ed Brubaker
+dibujo:
+  - Steve Epting
+  - Mike Perkins
+sinopsis: Al terminar la Civil War, Steve Rogers es detenido y, en las escaleras del juzgado, cae asesinado. Bucky, Sharon Carter y Falcon intentan descubrir quién está detrás mientras alguien tiene que decidir si recoge el escudo.
+sinopsisEn: After the Civil War, Steve Rogers is arrested and, on the courthouse steps, he is assassinated. Bucky, Sharon Carter and Falcon try to find out who is behind it while someone has to decide whether to pick up the shield.
+destacado: Continuación de El Soldado de Invierno y una de las mejores etapas del Capitán América.
+destacadoEn: A follow-up to Winter Soldier and one of Captain America’s best runs.
+personajes:
+  - capitan-america
+  - soldado-de-invierno
+  - sharon-carter
+  - falcon
+  - red-skull
+  - iron-man
+wiki:
+  - shield
+  - escudo-capitan-america
+gcdBuscar:
+  consulta:
+    - Muerte del Capitán América
+  nombres:
+    - La Muerte del Capitán América
+    - "Capitán América: La Muerte del Capitán América"
+ediciones:
+  - editorial: Panini
+    titulo: Marvel Must-Have. La muerte del Capitán América
+    anio: 2021
+    formato: Cartoné
+    formatoEn: Hardcover

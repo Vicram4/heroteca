@@ -1,0 +1,42 @@
+titulo: "The Batman Adventures: Mad Love"
+tituloEs: "Batman: Amor loco"
+universo: dc
+tipo: novela-grafica
+anio: 1994
+numeros: "The Batman Adventures: Mad Love"
+guion:
+  - Paul Dini
+  - Bruce Timm
+dibujo:
+  - Bruce Timm
+sinopsis: Harley Quinn está harta de que el Joker la ignore por culpa de Batman, así que decide demostrarle su amor capturando al murciélago ella sola. Por el camino se cuenta cómo una psiquiatra de Arkham se convirtió en Harley.
+sinopsisEn: Harley Quinn is fed up with the Joker ignoring her because of Batman, so she decides to prove her love by capturing the Bat on her own. Along the way we learn how an Arkham psychiatrist became Harley.
+destacado: El origen de Harley Quinn en cómic, ganador de los premios Eisner y Harvey; adaptado como episodio de animación.
+destacadoEn: Harley Quinn’s comic book origin, winner of the Eisner and Harvey awards; adapted as an animated episode.
+personajes:
+  - harley-quinn
+  - joker
+  - batman
+wiki:
+  - arkham
+  - gotham
+adaptaciones:
+  - las-nuevas-aventuras-de-batman-1997
+gcdBuscar:
+  consulta:
+    - Amor Loco
+  nombres:
+    - "Batman: Amor Loco"
+    - Amor Loco
+    - "Batman: Amor Loco y Otras Historias"
+ediciones:
+  - editorial: ECC
+    titulo: "Batman: Amor loco (edición Deluxe)"
+    anio: 2018
+    formato: Cartoné
+    formatoEn: Hardcover
+  - editorial: ECC
+    titulo: "Batman: Amor loco y otras historias"
+    anio: 2014
+    formato: Reeditado en 2021
+    formatoEn: Reprinted in 2021

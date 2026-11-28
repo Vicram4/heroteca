@@ -30,6 +30,11 @@ adaptaciones:
   - superman-doomsday
   - la-muerte-de-superman
   - batman-vs-superman-el-amanecer-de-la-justicia
+gcdBuscar:
+  consulta:
+    - Muerte de Superman
+  nombres:
+    - La Muerte de Superman
 ediciones:
   - editorial: ECC
     titulo: "La muerte de Superman: La saga completa"

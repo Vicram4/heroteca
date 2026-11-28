@@ -1,0 +1,46 @@
+titulo: The Boys
+tituloEs: The Boys
+universo: dc
+tipo: etapa
+anio: 2006
+anioFin: 2012
+numeros: "The Boys #1-72"
+guion:
+  - Garth Ennis
+dibujo:
+  - Darick Robertson
+sinopsis: En un mundo donde los superhéroes son estrellas mediáticas al servicio de una gran empresa, un grupo de la CIA, los Boys, se encarga de vigilarlos y, cuando hace falta, de acabar con ellos.
+sinopsisEn: In a world where superheroes are media stars working for a huge corporation, a CIA team, the Boys, keeps an eye on them and, when needed, takes them out.
+destacado: Sátira salvaje de los superhéroes; empezó en el sello Wildstorm de DC y acabó en Dynamite. Base de la serie The Boys.
+destacadoEn: A savage superhero satire; it began at DC’s Wildstorm imprint and ended at Dynamite. The basis for The Boys series.
+personajes:
+  - billy-butcher
+  - patriota
+wiki:
+  - the-boys
+  - vought
+adaptaciones:
+  - the-boys-t1
+  - the-boys-t2
+  - the-boys-t3
+  - the-boys-t4
+  - the-boys-t5
+gcdBuscar:
+  consulta:
+    - The Boys
+  nombres:
+    - The Boys
+ediciones:
+  - editorial: Norma
+    titulo: "The Boys: Edición integral"
+    anio: 2023
+  - editorial: Norma
+    titulo: "The Boys: Integral"
+    anio: 2013
+    formato: 3 tomos
+    formatoEn: 3 volumes
+  - editorial: Norma
+    titulo: The Boys
+    anio: 2007
+    formato: 12 tomos
+    formatoEn: 12 volumes

@@ -24,6 +24,11 @@ wiki:
 adaptaciones:
   - la-liga-de-la-justicia-la-paradoja-del-tiempo
   - flash
+gcdBuscar:
+  consulta:
+    - Flashpoint
+  nombres:
+    - Flashpoint
 ediciones:
   - editorial: ECC
     titulo: "Flashpoint: La saga completa"

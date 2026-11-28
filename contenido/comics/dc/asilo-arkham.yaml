@@ -19,6 +19,12 @@ personajes:
   - killer-croc
 wiki:
   - arkham
+gcdBuscar:
+  consulta:
+    - Asilo Arkham
+  nombres:
+    - "Batman: Asilo Arkham"
+    - Asilo Arkham
 ediciones:
   - editorial: ECC
     titulo: "Batman: Asilo Arkham (edición Deluxe)"

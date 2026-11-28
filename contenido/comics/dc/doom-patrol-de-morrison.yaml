@@ -1,0 +1,42 @@
+titulo: Doom Patrol (1989)
+tituloEs: Doom Patrol de Grant Morrison
+universo: dc
+tipo: etapa
+anio: 1989
+anioFin: 1993
+numeros: "Doom Patrol (vol. 2) #19-63"
+guion:
+  - Grant Morrison
+dibujo:
+  - Richard Case
+sinopsis: "Un equipo de inadaptados —un robot con cerebro humano, una mujer con 64 personalidades y un hombre habitado por un ser de energía— se enfrenta a amenazas absurdas: una ciudad sensible, un cuadro que devora París o una calle que tiene vida propia."
+sinopsisEn: "A team of misfits —a robot with a human brain, a woman with 64 personalities and a man inhabited by an energy being— faces absurd threats: a sentient city, a painting that devours Paris or a street with a life of its own."
+destacado: Surrealismo puro dentro del género de superhéroes; la serie Doom Patrol lo adapta.
+destacadoEn: Pure surrealism within the superhero genre; the Doom Patrol series adapts it.
+wiki:
+  - doom-patrol
+adaptaciones:
+  - doom-patrol-t1
+  - doom-patrol-t2
+  - doom-patrol-t3
+  - doom-patrol-t4
+gcdBuscar:
+  consulta:
+    - Patrulla Condenada
+  nombres:
+    - "Doom Patrol: La Patrulla Condenada"
+    - La Patrulla Condenada
+ediciones:
+  - editorial: ECC
+    titulo: "Biblioteca Grant Morrison. Doom Patrol: La Patrulla Condenada 1"
+    anio: 2019
+    formato: Cartoné, 4 tomos
+    formatoEn: Hardcover, 4 volumes
+  - editorial: ECC
+    titulo: "Doom Patrol: La Patrulla Condenada"
+    anio: 2016
+    formato: 4 tomos
+    formatoEn: 4 volumes
+  - editorial: Zinco
+    titulo: "Doom Patrol: La Patrulla Condenada"
+    anio: 1993

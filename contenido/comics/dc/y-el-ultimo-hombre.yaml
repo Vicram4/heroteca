@@ -1,0 +1,37 @@
+titulo: "Y: The Last Man"
+tituloEs: Y, el último hombre
+universo: dc
+tipo: etapa
+anio: 2002
+anioFin: 2008
+numeros: "Y: The Last Man #1-60"
+guion:
+  - Brian K. Vaughan
+dibujo:
+  - Pia Guerra
+sinopsis: "Una plaga misteriosa mata en un instante a todos los mamíferos con cromosoma Y del planeta. Todos menos uno: Yorick Brown, un escapista aficionado, y su mono capuchino."
+sinopsisEn: "A mysterious plague instantly kills every mammal on the planet with a Y chromosome. All but one: Yorick Brown, an amateur escape artist, and his capuchin monkey."
+destacado: Una de las grandes series de Vertigo; adaptada en serie en 2021.
+destacadoEn: One of Vertigo’s great series; adapted for TV in 2021.
+adaptaciones:
+  - y-el-ultimo-hombre
+gcdBuscar:
+  consulta:
+    - Último Hombre
+  nombres:
+    - Y, el Último Hombre
+    - Y el Último Hombre
+ediciones:
+  - editorial: ECC
+    titulo: "Y, el último hombre: Saga completa"
+    anio: 2021
+    formato: Cartoné, un solo tomo (reeditado en 2024)
+    formatoEn: Hardcover, one volume (reprinted in 2024)
+  - editorial: ECC
+    titulo: Y, el último hombre (cartoné)
+    anio: 2018
+    formato: Tomos en cartoné
+    formatoEn: Hardcover volumes
+  - editorial: ECC
+    titulo: Y, el último hombre
+    anio: 2013

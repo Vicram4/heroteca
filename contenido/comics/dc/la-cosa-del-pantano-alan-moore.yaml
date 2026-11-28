@@ -1,0 +1,50 @@
+titulo: The Saga of the Swamp Thing
+tituloEs: La Cosa del Pantano de Alan Moore
+universo: dc
+tipo: etapa
+anio: 1984
+anioFin: 1987
+numeros: "The Saga of the Swamp Thing #20-64, Annual #2"
+guion:
+  - Alan Moore
+dibujo:
+  - Stephen Bissette
+  - John Totleben
+  - Rick Veitch
+sinopsis: La Cosa del Pantano descubre que no es un hombre convertido en planta, sino una planta que cree haber sido un hombre. A partir de ahí, una historia de terror, amor y ecología que recorre los rincones más oscuros de DC.
+sinopsisEn: Swamp Thing discovers he is not a man turned into a plant, but a plant that believes it was a man. From there, a tale of horror, love and ecology that roams the darkest corners of DC.
+destacado: La etapa que llevó a Alan Moore a Estados Unidos, presentó a John Constantine y abrió el camino de Vertigo.
+destacadoEn: The run that brought Alan Moore to the US, introduced John Constantine and paved the way for Vertigo.
+personajes:
+  - swamp-thing
+  - constantine
+wiki:
+  - liga-de-la-justicia-oscura
+adaptaciones:
+  - swamp-thing-t1
+gcdBuscar:
+  consulta:
+    - Cosa del Pantano
+  nombres:
+    - La Cosa del Pantano de Alan Moore
+ediciones:
+  - editorial: Panini
+    titulo: La Cosa del Pantano de Alan Moore 1
+    anio: 2025
+    formato: Cartoné
+    formatoEn: Hardcover
+  - editorial: ECC
+    titulo: "La Cosa del Pantano de Alan Moore: Saga completa"
+    anio: 2022
+    formato: Cartoné, un solo tomo
+    formatoEn: Hardcover, one volume
+  - editorial: ECC
+    titulo: La Cosa del Pantano de Alan Moore (edición Deluxe)
+    anio: 2018
+    formato: 3 tomos
+    formatoEn: 3 volumes
+  - editorial: ECC
+    titulo: La Cosa del Pantano de Alan Moore
+    anio: 2014
+    formato: 6 tomos
+    formatoEn: 6 volumes

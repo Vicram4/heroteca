@@ -20,6 +20,14 @@ personajes:
   - mary-jane
 adaptaciones:
   - the-amazing-spider-man-2-el-poder-de-electro
+gcdBuscar:
+  consulta:
+    - Gwen Stacy
+  nombres:
+    - La Muerte de Gwen Stacy
+    - La Noche que Murió Gwen Stacy
+    - "Spiderman: La Muerte de Gwen Stacy"
+    - "El Asombroso Spiderman: La Muerte de Gwen Stacy"
 ediciones:
   - editorial: Panini
     titulo: Spiderman 60 Aniversario 2

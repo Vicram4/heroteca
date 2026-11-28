@@ -29,6 +29,12 @@ wiki:
   - skrulls
 adaptaciones:
   - capitana-marvel
+gcdBuscar:
+  consulta:
+    - Kree
+  nombres:
+    - La Guerra Kree-Skrull
+    - "Los Vengadores: La Guerra Kree-Skrull"
 ediciones:
   - editorial: Panini
     titulo: "Marvel Premiere. Los Vengadores: La guerra Kree-Skrull"

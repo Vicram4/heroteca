@@ -23,6 +23,11 @@ wiki:
   - x-men
   - vengadores
   - mutantes
+gcdBuscar:
+  consulta:
+    - Dinastía de M
+  nombres:
+    - Dinastía de M
 ediciones:
   - editorial: Panini
     titulo: Marvel Omnibus. Dinastía de M

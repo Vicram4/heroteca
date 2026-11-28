@@ -25,6 +25,12 @@ wiki:
 adaptaciones:
   - la-liga-de-la-justicia-el-trono-de-atlantis
   - aquaman
+gcdBuscar:
+  consulta:
+    - Trono de Atlantis
+  nombres:
+    - "Liga de la Justicia: El Trono de Atlantis"
+    - El Trono de Atlantis
 ediciones:
   - editorial: ECC
     titulo: Liga de la Justicia de Geoff Johns 3

@@ -1,0 +1,33 @@
+titulo: "Captain Marvel: In Pursuit of Flight"
+tituloEs: "Capitana Marvel: Anhelando volar"
+universo: marvel
+tipo: saga
+anio: 2012
+numeros: "Captain Marvel (vol. 7) #1-6"
+guion:
+  - Kelly Sue DeConnick
+dibujo:
+  - Dexter Soy
+  - Emma Ríos
+sinopsis: Carol Danvers adopta por fin el nombre de Capitana Marvel y, en un viaje accidental al pasado, conoce a las pilotos que le abrieron camino y descubre de dónde viene su obsesión por volar.
+sinopsisEn: Carol Danvers finally takes the name Captain Marvel and, on an accidental trip into the past, meets the pilots who paved her way and finds where her obsession with flying comes from.
+destacado: Reinventó a Carol Danvers y su traje; la película Capitana Marvel toma mucho de esta etapa.
+destacadoEn: It reinvented Carol Danvers and her suit; the Captain Marvel film takes a lot from this run.
+personajes:
+  - capitana-marvel
+wiki:
+  - kree
+  - vengadores
+adaptaciones:
+  - capitana-marvel
+gcdBuscar:
+  consulta:
+    - Anhelando Volar
+  nombres:
+    - "Capitana Marvel: Anhelando Volar"
+ediciones:
+  - editorial: Panini
+    titulo: "Capitana Marvel 1: Anhelando volar"
+    anio: 2013
+    formato: Tomo
+    formatoEn: Collected volume

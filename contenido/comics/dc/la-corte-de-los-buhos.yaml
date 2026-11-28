@@ -22,6 +22,13 @@ wiki:
   - gotham
 adaptaciones:
   - batman-contra-robin
+gcdBuscar:
+  consulta:
+    - Búhos
+  nombres:
+    - "Batman: El Tribunal de los Búhos"
+    - El Tribunal de los Búhos
+    - "Batman: La Corte de los Búhos"
 ediciones:
   - editorial: Panini
     titulo: Batman de Scott Snyder 1

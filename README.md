@@ -95,12 +95,13 @@ La web convierte ese archivo en algo navegable y respeta **su propia organizaci�
   tráiler, capturas, personajes enlazados y **dónde jugar hoy**: precios de PC en tiendas oficiales (IsThereAnyDeal, en euros
   o dólares según el idioma) y enlaces a PlayStation Store, Xbox y eShop. Se puede marcar cada juego como «jugado». Los datos
   vienen de IGDB y se actualizan cada semana. El hueco para enlaces de afiliado está preparado, pero apagado.
-- **Cómics**: 63 cómics clave de Marvel y DC (sagas, etapas, eventos y novelas gráficas) en una página general
+- **Cómics**: 80 cómics clave de Marvel y DC (sagas, etapas, eventos y novelas gráficas) en una página general
   (`/comics/`) y en una pestaña de cada universo, con filtros por universo, tipo, década, personaje, grupo y si tienen
   película o serie. Cada ficha tiene sinopsis propia, por qué importa, autores, **ediciones en España** (la recomendada
   primero y las anteriores) y las películas y series que inspiró; esas fichas muestran a su vez «Basada en el cómic».
   Diez **rutas de lectura** ordenadas (`/comics/rutas-de-lectura/`) con anterior y siguiente en cada ficha. Se puede marcar
-  cada cómic como «leído». Sin portadas (sus derechos son de las editoriales).
+  cada cómic como «leído». Sin portadas (sus derechos son de las editoriales). Cada semana se buscan solas en el
+  Grand Comics Database ediciones españolas nuevas de cada cómic, que aparecen en su ficha marcadas «GCD».
 - **Modo claro y oscuro** (sigue al sistema y recuerda la elección), adaptada a móvil; las estanterías recuerdan
   los filtros al volver desde una ficha.
 

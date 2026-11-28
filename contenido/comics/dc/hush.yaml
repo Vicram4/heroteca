@@ -24,6 +24,13 @@ wiki:
   - gotham
 adaptaciones:
   - batman-hush
+gcdBuscar:
+  consulta:
+    - "Batman: Silencio"
+    - "Batman: Hush"
+  nombres:
+    - "Batman: Silencio"
+    - "Batman: Hush"
 ediciones:
   - editorial: ECC
     titulo: "Batman: Silencio (edición Deluxe)"

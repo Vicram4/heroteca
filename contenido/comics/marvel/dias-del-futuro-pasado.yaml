@@ -25,6 +25,15 @@ wiki:
 adaptaciones:
   - x-men-dias-del-futuro-pasado
   - x-men-la-serie-animada
+gcdBuscar:
+  consulta:
+    - Futuro Pasado
+  nombres:
+    - Días del Futuro Pasado
+    - "La Patrulla-X: Días del Futuro Pasado"
+    - "La Patrulla X: Días del Futuro Pasado"
+    - "La Imposible Patrulla-X: Días del Futuro Pasado"
+    - "X-Men: Días del Futuro Pasado"
 ediciones:
   - editorial: Panini
     titulo: Biblioteca Marvel Omnibus. La Imposible Patrulla-X 2

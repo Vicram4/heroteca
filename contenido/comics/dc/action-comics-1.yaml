@@ -20,6 +20,13 @@ wiki:
   - metropolis
 adaptaciones:
   - superman
+gcdBuscar:
+  consulta:
+    - Action Comics 1
+    - "Action Comics #1"
+  nombres:
+    - Action Comics 1
+    - "Action Comics #1"
 ediciones:
   - editorial: Panini
     titulo: DC Edición Facsímil 1. Action Comics 1

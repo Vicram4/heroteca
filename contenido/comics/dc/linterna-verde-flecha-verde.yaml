@@ -20,6 +20,14 @@ personajes:
 wiki:
   - cuerpo-de-linternas-verdes
   - anillo-de-poder
+gcdBuscar:
+  consulta:
+    - Green Arrow
+    - Flecha Verde
+  nombres:
+    - Green Lantern/Green Arrow
+    - Linterna Verde/Flecha Verde
+    - Linterna Verde y Flecha Verde
 ediciones:
   - editorial: ECC
     titulo: Green Lantern/Green Arrow

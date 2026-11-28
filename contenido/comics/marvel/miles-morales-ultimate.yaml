@@ -1,0 +1,41 @@
+titulo: "Ultimate Comics Spider-Man: Miles Morales"
+tituloEs: "Miles Morales: Spider-Man"
+universo: marvel
+tipo: etapa
+anio: 2011
+anioFin: 2013
+numeros: "Ultimate Comics Spider-Man (vol. 2) #1-12, Ultimate Fallout #4"
+guion:
+  - Brian Michael Bendis
+dibujo:
+  - Sara Pichelli
+sinopsis: En el universo Ultimate, Peter Parker acaba de morir. Miles Morales, un chico de Brooklyn al que también ha picado una araña, tiene que decidir si se pone la máscara de un héroe al que no llegó a conocer.
+sinopsisEn: In the Ultimate universe, Peter Parker has just died. Miles Morales, a Brooklyn kid also bitten by a spider, has to decide whether to wear the mask of a hero he never met.
+destacado: "Creó a Miles Morales, protagonista de Spider-Man: Un nuevo universo."
+destacadoEn: "It created Miles Morales, the lead of Spider-Man: Into the Spider-Verse."
+personajes:
+  - miles-morales
+  - spider-man
+  - nick-fury
+wiki:
+  - shield
+adaptaciones:
+  - spider-man-un-nuevo-universo
+  - spider-man-cruzando-el-multiverso
+gcdBuscar:
+  consulta:
+    - Miles Morales
+  nombres:
+    - "Miles Morales: Spider-Man"
+    - "Spiderman: Miles Morales"
+ediciones:
+  - editorial: Panini
+    titulo: "Marvel Must-Have. Miles Morales: Spider-Man"
+    anio: 2020
+    formato: Cartoné
+    formatoEn: Hardcover
+  - editorial: Panini
+    titulo: "Spiderman: Miles Morales 1"
+    anio: 2018
+    formato: Cartoné, números 1-12
+    formatoEn: Hardcover, issues 1-12

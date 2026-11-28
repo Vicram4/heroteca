@@ -21,6 +21,11 @@ wiki:
   - vengadores
   - cuatro-fantasticos
   - x-men
+gcdBuscar:
+  consulta:
+    - Marvels
+  nombres:
+    - Marvels
 ediciones:
   - editorial: Panini
     titulo: Marvel Must-Have. Marvels

@@ -1,0 +1,44 @@
+titulo: Lucifer
+tituloEs: Lucifer de Mike Carey
+universo: dc
+tipo: etapa
+anio: 2000
+anioFin: 2006
+numeros: "Lucifer #1-75, The Sandman Presents: Lucifer #1-3"
+guion:
+  - Mike Carey
+dibujo:
+  - Peter Gross
+  - Ryan Kelly
+sinopsis: "Lucifer ha abandonado el Infierno y regenta un piano bar en Los Ángeles. Pero el ángel caído tiene planes más ambiciosos: crear su propio universo, lejos de la voluntad de Dios."
+sinopsisEn: "Lucifer has left Hell and runs a piano bar in Los Angeles. But the fallen angel has bigger plans: to create his own universe, far from God’s will."
+destacado: La continuación más ambiciosa de Sandman; dio origen a la serie Lucifer.
+destacadoEn: Sandman’s most ambitious spin-off; it led to the Lucifer series.
+personajes:
+  - lucifer
+adaptaciones:
+  - lucifer-t1
+  - lucifer-t2
+  - lucifer-t3
+  - lucifer-t4
+  - lucifer-t5
+  - lucifer-t6
+gcdBuscar:
+  consulta:
+    - Mike Carey
+  nombres:
+    - Lucifer de Mike Carey
+ediciones:
+  - editorial: ECC
+    titulo: Lucifer (edición integral) 1
+    anio: 2017
+    formato: Integral en cartoné
+    formatoEn: Hardcover omnibus
+  - editorial: ECC
+    titulo: Lucifer
+    anio: 2012
+    formato: 7 tomos
+    formatoEn: 7 volumes
+  - editorial: Planeta DeAgostini
+    titulo: Lucifer
+    anio: 2006

@@ -484,6 +484,11 @@ const comics = defineCollection({
     adaptaciones: z.array(reference('titulos')).default([]),
     /** Id de la serie original en el Grand Comics Database (para el enlace y los datos de la serie). */
     gcd: z.number().int().optional(),
+    /**
+     * Detección automática de ediciones españolas en el GCD (scripts/sincronizar_comics.mjs): «consulta» es lo que se busca
+     * en los nombres de las series, y «nombres», cómo termina el nombre de una edición válida (exacto o «Colección. Nombre»).
+     */
+    gcdBuscar: z.object({ consulta: z.array(z.string()).min(1), nombres: z.array(z.string()).min(1) }).optional(),
     /** Ediciones en España: la primera es la recomendada (completa y reciente); después, las anteriores. */
     ediciones: z.array(edicionComic).min(1),
     notas: z.string().optional(),

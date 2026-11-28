@@ -21,6 +21,12 @@ wiki:
   - gotham
 adaptaciones:
   - batman-capucha-roja
+gcdBuscar:
+  consulta:
+    - Muerte en la Familia
+  nombres:
+    - "Batman: Una Muerte en la Familia"
+    - Una Muerte en la Familia
 ediciones:
   - editorial: ECC
     titulo: "Batman: Una muerte en la familia"

@@ -1,0 +1,33 @@
+titulo: Sweet Tooth
+tituloEs: Sweet Tooth
+universo: dc
+tipo: etapa
+anio: 2009
+anioFin: 2013
+numeros: "Sweet Tooth #1-40"
+guion:
+  - Jeff Lemire
+dibujo:
+  - Jeff Lemire
+sinopsis: Tras una pandemia, nacen niños mitad humanos mitad animales. Gus, un niño con astas de ciervo que ha crecido aislado en el bosque, sale al mundo de la mano de un vagabundo violento.
+sinopsisEn: After a pandemic, children are born half human, half animal. Gus, a boy with deer antlers who grew up alone in the woods, ventures into the world with a violent drifter.
+destacado: "Un cuento postapocalíptico tierno y duro a la vez; adaptado en Sweet Tooth: El niño ciervo."
+destacadoEn: A post-apocalyptic tale both tender and harsh; adapted as Sweet Tooth.
+adaptaciones:
+  - sweet-tooth-el-nino-ciervo
+gcdBuscar:
+  consulta:
+    - Sweet Tooth
+  nombres:
+    - Sweet Tooth
+ediciones:
+  - editorial: ECC
+    titulo: "Sweet Tooth: La saga completa"
+    anio: 2022
+    formato: Cartoné, con El regreso
+    formatoEn: Hardcover, with The Return
+  - editorial: ECC
+    titulo: Sweet Tooth
+    anio: 2020
+    formato: 2 tomos
+    formatoEn: 2 volumes

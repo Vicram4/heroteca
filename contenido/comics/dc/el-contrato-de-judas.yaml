@@ -23,6 +23,13 @@ wiki:
   - jovenes-titanes
 adaptaciones:
   - jovenes-titanes-el-contrato-de-judas
+gcdBuscar:
+  consulta:
+    - Contrato de Judas
+  nombres:
+    - El Contrato de Judas
+    - "Los Nuevos Titanes: El Contrato de Judas"
+    - "Nuevos Titanes: El Contrato de Judas"
 ediciones:
   - editorial: ECC
     titulo: "Los Nuevos Titanes 4: El contrato de Judas"

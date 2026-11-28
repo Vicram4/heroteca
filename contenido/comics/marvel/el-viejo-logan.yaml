@@ -19,6 +19,11 @@ personajes:
   - hulk
 adaptaciones:
   - logan
+gcdBuscar:
+  consulta:
+    - Viejo Logan
+  nombres:
+    - "Lobezno: El Viejo Logan"
 ediciones:
   - editorial: Panini
     titulo: Marvel Essentials 6. El viejo Logan

@@ -18,6 +18,11 @@ wiki:
   - la-mano
 adaptaciones:
   - lobezno-inmortal
+gcdBuscar:
+  consulta:
+    - Honor
+  nombres:
+    - "Lobezno: Honor"
 ediciones:
   - editorial: Panini
     titulo: "Marvel Must-Have. Lobezno: Honor"

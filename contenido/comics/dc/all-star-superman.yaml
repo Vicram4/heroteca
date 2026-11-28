@@ -22,6 +22,16 @@ wiki:
   - metropolis
 adaptaciones:
   - superman-2025
+gcdBuscar:
+  consulta:
+    - All Star Superman
+    - All-Star Superman
+    - "Superman: All"
+  nombres:
+    - All Star Superman
+    - All-Star Superman
+    - "Superman: All-Star"
+    - "Superman: All Star"
 ediciones:
   - editorial: ECC
     titulo: "Superman: All-Star (edición Deluxe)"

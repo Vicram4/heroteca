@@ -20,6 +20,11 @@ personajes:
   - wonder-woman
 adaptaciones:
   - superman-hijo-rojo
+gcdBuscar:
+  consulta:
+    - Hijo Rojo
+  nombres:
+    - "Superman: Hijo Rojo"
 ediciones:
   - editorial: ECC
     titulo: "Superman: Hijo Rojo (edición Deluxe)"

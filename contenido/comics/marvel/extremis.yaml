@@ -20,6 +20,12 @@ wiki:
   - reactor-arc
 adaptaciones:
   - iron-man-3
+gcdBuscar:
+  consulta:
+    - Extremis
+  nombres:
+    - "Iron Man: Extremis"
+    - Extremis
 ediciones:
   - editorial: Panini
     titulo: "Marvel Essentials 20. Iron Man: Extremis"

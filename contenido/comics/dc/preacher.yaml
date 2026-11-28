@@ -20,6 +20,13 @@ adaptaciones:
   - preacher-t2
   - preacher-t3
   - preacher-t4
+gcdBuscar:
+  consulta:
+    - Predicador
+    - Preacher
+  nombres:
+    - Predicador
+    - Preacher
 ediciones:
   - editorial: Panini
     titulo: Predicador 1

@@ -1,0 +1,36 @@
+titulo: "Hellblazer: Dangerous Habits"
+tituloEs: "Hellblazer: Hábitos peligrosos"
+universo: dc
+tipo: saga
+anio: 1991
+numeros: "Hellblazer #41-46"
+guion:
+  - Garth Ennis
+dibujo:
+  - William Simpson
+sinopsis: "A John Constantine le diagnostican un cáncer de pulmón terminal. Sin nada que perder, el mago de Liverpool urde el timo más arriesgado de su vida: engañar al mismísimo Diablo."
+sinopsisEn: "John Constantine is diagnosed with terminal lung cancer. With nothing to lose, the Liverpool magician pulls the riskiest con of his life: tricking the Devil himself."
+destacado: La historia más famosa de Constantine; la película de 2005 adapta su argumento.
+destacadoEn: Constantine’s most famous story; the 2005 film adapts its plot.
+personajes:
+  - constantine
+  - lucifer
+adaptaciones:
+  - constantine
+gcdBuscar:
+  consulta:
+    - Hábitos Peligrosos
+  nombres:
+    - "Hellblazer: Hábitos Peligrosos"
+    - Hábitos Peligrosos
+ediciones:
+  - editorial: ECC
+    titulo: Hellblazer 5
+    anio: 2022
+    formato: Cartoné, números 34-46
+    formatoEn: Hardcover, issues 34-46
+  - editorial: Zinco
+    titulo: "Hellblazer: Hábitos peligrosos"
+    anio: 1994
+    formato: 3 tomos
+    formatoEn: 3 volumes

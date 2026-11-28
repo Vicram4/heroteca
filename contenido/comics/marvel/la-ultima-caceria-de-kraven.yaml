@@ -18,6 +18,13 @@ personajes:
   - mary-jane
 adaptaciones:
   - kraven-the-hunter
+gcdBuscar:
+  consulta:
+    - Kraven
+  nombres:
+    - La Última Cacería de Kraven
+    - "Spiderman: La Última Cacería de Kraven"
+    - "Spider-Man: La Última Cacería de Kraven"
 ediciones:
   - editorial: Panini
     titulo: Marvel Essentials 42. La última cacería de Kraven

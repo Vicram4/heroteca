@@ -47,7 +47,7 @@ export const RUTAS_LECTURA: RutaLectura[] = [
     nombreEn: 'Marvel’s big events',
     intro: 'Las guerras cósmicas y los choques entre héroes que inspiraron las sagas del Infinito y del Multiverso.',
     introEn: 'The cosmic wars and hero-versus-hero clashes behind the Infinity and Multiverse Sagas.',
-    pasos: ['la-guerra-kree-skrull', 'las-guerras-secretas-1984', 'el-guantelete-del-infinito', 'dinastia-de-m', 'civil-war', 'invasion-secreta', 'secret-wars-2015'],
+    pasos: ['la-guerra-kree-skrull', 'las-guerras-secretas-1984', 'el-guantelete-del-infinito', 'dinastia-de-m', 'aniquilacion', 'civil-war', 'la-muerte-del-capitan-america', 'invasion-secreta', 'secret-wars-2015'],
   },
   {
     id: 'del-comic-al-umc',
@@ -57,7 +57,7 @@ export const RUTAS_LECTURA: RutaLectura[] = [
     nombreEn: 'From comics to the MCU',
     intro: 'Los cómics modernos de los que más ha bebido el Universo Marvel Cinematográfico, en orden de publicación.',
     introEn: 'The modern comics the Marvel Cinematic Universe has drawn on most, in publication order.',
-    pasos: ['los-ultimates', 'el-soldado-de-invierno', 'extremis', 'planet-hulk', 'guardianes-de-la-galaxia-2008', 'ojo-de-halcon-2012', 'thor-el-carnicero-de-dioses', 'ms-marvel-nada-normal', 'la-vision-2015', 'pantera-negra-una-nacion-bajo-nuestros-pies'],
+    pasos: ['los-ultimates', 'el-soldado-de-invierno', 'extremis', 'planet-hulk', 'guardianes-de-la-galaxia-2008', 'capitana-marvel-deconnick', 'ojo-de-halcon-2012', 'thor-el-carnicero-de-dioses', 'ms-marvel-nada-normal', 'la-vision-2015', 'caballero-luna-lemire', 'pantera-negra-una-nacion-bajo-nuestros-pies'],
   },
   {
     id: 'x-men-y-lobezno',
@@ -65,9 +65,9 @@ export const RUTAS_LECTURA: RutaLectura[] = [
     universo: 'marvel',
     nombre: 'X-Men y Lobezno',
     nombreEn: 'X-Men and Wolverine',
-    intro: 'La etapa de Chris Claremont y el futuro de Lobezno: de lo que salieron casi todas las películas mutantes.',
-    introEn: 'Chris Claremont’s run and Wolverine’s future: the source of almost every mutant film.',
-    pasos: ['la-saga-de-fenix-oscura', 'dias-del-futuro-pasado', 'lobezno-1982', 'el-viejo-logan'],
+    intro: 'La etapa de Chris Claremont y el origen y el futuro de Lobezno: de ahí salieron casi todas las películas mutantes.',
+    introEn: 'Chris Claremont’s run and Wolverine’s origin and future: the source of almost every mutant film.',
+    pasos: ['la-saga-de-fenix-oscura', 'dias-del-futuro-pasado', 'lobezno-1982', 'lobezno-arma-x', 'el-viejo-logan'],
   },
   {
     id: 'spider-man-esencial',
@@ -77,7 +77,7 @@ export const RUTAS_LECTURA: RutaLectura[] = [
     nombreEn: 'Essential Spider-Man',
     intro: 'Del origen en 1962 al multiverso arácnido que llevó a las películas de animación.',
     introEn: 'From the 1962 origin to the spider-multiverse behind the animated films.',
-    pasos: ['amazing-fantasy-15', 'la-noche-que-murio-gwen-stacy', 'la-ultima-caceria-de-kraven', 'spider-verse'],
+    pasos: ['amazing-fantasy-15', 'la-noche-que-murio-gwen-stacy', 'la-ultima-caceria-de-kraven', 'veneno-protector-letal', 'miles-morales-ultimate', 'spider-verse'],
   },
   {
     id: 'batman-esencial',
@@ -87,7 +87,7 @@ export const RUTAS_LECTURA: RutaLectura[] = [
     nombreEn: 'Essential Batman',
     intro: 'La vida de Batman en orden cronológico, de su primer año al último caso del Caballero Oscuro.',
     introEn: 'Batman’s life in story order, from his first year to the Dark Knight’s last case.',
-    pasos: ['detective-comics-27', 'batman-ano-uno', 'el-largo-halloween', 'la-broma-asesina', 'una-muerte-en-la-familia', 'asilo-arkham', 'knightfall', 'hush', 'bajo-la-capucha-roja', 'la-corte-de-los-buhos', 'el-regreso-del-caballero-oscuro'],
+    pasos: ['detective-comics-27', 'batman-ano-uno', 'el-largo-halloween', 'la-broma-asesina', 'una-muerte-en-la-familia', 'asilo-arkham', 'batman-amor-loco', 'knightfall', 'hush', 'bajo-la-capucha-roja', 'la-corte-de-los-buhos', 'el-regreso-del-caballero-oscuro'],
   },
   {
     id: 'superman-esencial',
@@ -115,9 +115,9 @@ export const RUTAS_LECTURA: RutaLectura[] = [
     universo: 'dc',
     nombre: 'La Liga de la Justicia y sus héroes',
     nombreEn: 'The Justice League and its heroes',
-    intro: 'Linterna Verde, los Titanes, Wonder Woman y el Escuadrón Suicida en sus versiones más influyentes.',
-    introEn: 'Green Lantern, the Titans, Wonder Woman and the Suicide Squad at their most influential.',
-    pasos: ['linterna-verde-flecha-verde', 'el-contrato-de-judas', 'wonder-woman-dioses-y-mortales', 'escuadron-suicida-1987', 'la-nueva-frontera', 'kingdom-come'],
+    intro: 'Linterna Verde, los Titanes, Wonder Woman, el Escuadrón Suicida y Shazam en sus versiones más influyentes.',
+    introEn: 'Green Lantern, the Titans, Wonder Woman, the Suicide Squad and Shazam at their most influential.',
+    pasos: ['linterna-verde-flecha-verde', 'el-contrato-de-judas', 'wonder-woman-dioses-y-mortales', 'escuadron-suicida-1987', 'la-nueva-frontera', 'kingdom-come', 'shazam-de-johns'],
   },
   {
     id: 'obras-maestras-adultas',
@@ -125,9 +125,9 @@ export const RUTAS_LECTURA: RutaLectura[] = [
     universo: 'dc',
     nombre: 'Obras maestras para lectores adultos',
     nombreEn: 'Masterpieces for mature readers',
-    intro: 'Los cómics de DC y Vertigo que demostraron que el medio podía contar cualquier cosa.',
-    introEn: 'The DC and Vertigo comics that proved the medium could tell any story.',
-    pasos: ['el-regreso-del-caballero-oscuro', 'watchmen', 'v-de-vendetta', 'the-sandman', 'preacher'],
+    intro: 'Los cómics de DC, Vertigo y Wildstorm que demostraron que el medio podía contar cualquier cosa, por orden de publicación.',
+    introEn: 'The DC, Vertigo and Wildstorm comics that proved the medium could tell any story, in publication order.',
+    pasos: ['la-cosa-del-pantano-alan-moore', 'el-regreso-del-caballero-oscuro', 'watchmen', 'v-de-vendetta', 'doom-patrol-de-morrison', 'the-sandman', 'hellblazer-habitos-peligrosos', 'preacher', 'lucifer-de-mike-carey', 'y-el-ultimo-hombre', 'the-boys', 'sweet-tooth'],
   },
 ];
 

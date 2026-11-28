@@ -119,11 +119,13 @@ const datosSeo = {
             <ul class="anteriores">
               {anteriores.map((e) => (
                 <li>
-                  <em>{e.titulo}</em> — {[e.editorial, e.anio, e.formato].filter(Boolean).join(' · ')}
+                  <em>{e.titulo}</em> — {[e.editorial, e.anio, e.formato, e.numeros ? v.numerosGcd(e.numeros) : ''].filter(Boolean).join(' · ')}
                   {e.gcdUrl && <> · <a href={e.gcdUrl} rel="noopener" target="_blank">{v.verGcd}</a></>}
+                  {e.delGcd && <span class="marca-gcd" title={v.delGcd}>GCD</span>}
                 </li>
               ))}
             </ul>
+            {anteriores.some((e) => e.delGcd) && <p class="nota">{v.delGcd}</p>}
           </>
         )
       }
@@ -309,6 +311,15 @@ const datosSeo = {
   }
   .anteriores li {
     margin: 4px 0;
+  }
+  .marca-gcd {
+    margin-left: 6px;
+    padding: 0 6px;
+    border: 1px solid var(--borde);
+    border-radius: 999px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--txt-2);
   }
   .datos {
     display: grid;

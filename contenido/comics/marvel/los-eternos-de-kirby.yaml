@@ -1,0 +1,36 @@
+titulo: The Eternals
+tituloEs: Los Eternos de Jack Kirby
+universo: marvel
+tipo: etapa
+anio: 1976
+anioFin: 1978
+numeros: "The Eternals #1-19, Annual #1"
+guion:
+  - Jack Kirby
+dibujo:
+  - Jack Kirby
+sinopsis: "Hace un millón de años, los Celestiales experimentaron con los primeros humanos y crearon dos razas: los Eternos, casi inmortales, y los Desviantes, monstruosos. Ahora los gigantes espaciales vuelven a la Tierra para juzgar su obra."
+sinopsisEn: "A million years ago, the Celestials experimented on early humans and created two races: the near-immortal Eternals and the monstrous Deviants. Now the space giants return to Earth to judge their work."
+destacado: La última gran epopeya cósmica de Kirby, con dioses, mitos y astronautas antiguos; base de Eternals.
+destacadoEn: Kirby’s last great cosmic epic, with gods, myths and ancient astronauts; the basis for Eternals.
+wiki:
+  - eternos
+adaptaciones:
+  - eternals
+gcdBuscar:
+  consulta:
+    - Eternos
+  nombres:
+    - Los Eternos de Jack Kirby
+    - Colección Los Eternos
+ediciones:
+  - editorial: Panini
+    titulo: "Colección Los Eternos 1: El día de los dioses"
+    anio: 2021
+    formato: Cartoné, números 1-11
+    formatoEn: Hardcover, issues 1-11
+  - editorial: Panini
+    titulo: Marvel Limited Edition. Los Eternos
+    anio: 2015
+    formato: Cartoné, edición limitada de la etapa completa
+    formatoEn: Hardcover, limited edition of the whole run

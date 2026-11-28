@@ -21,6 +21,12 @@ personajes:
   - lucifer
 adaptaciones:
   - sandman
+gcdBuscar:
+  consulta:
+    - Sandman
+  nombres:
+    - Sandman
+    - The Sandman
 ediciones:
   - editorial: ECC
     titulo: "Sandman: La saga completa"

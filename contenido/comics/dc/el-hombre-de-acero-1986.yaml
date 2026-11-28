@@ -23,6 +23,13 @@ wiki:
   - metropolis
 adaptaciones:
   - el-hombre-de-acero
+gcdBuscar:
+  consulta:
+    - Hombre de Acero
+  nombres:
+    - El Hombre de Acero de John Byrne
+    - Superman de John Byrne
+    - "Superman Legends: El Hombre de Acero"
 ediciones:
   - editorial: ECC
     titulo: "Superman Legends: El Hombre de Acero 1"

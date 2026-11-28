@@ -23,6 +23,15 @@ wiki:
   - liga-de-la-justicia
 adaptaciones:
   - la-liga-de-la-justicia-la-nueva-frontera
+gcdBuscar:
+  consulta:
+    - Nueva Frontera
+    - New Frontier
+  nombres:
+    - "JLA: La Nueva Frontera"
+    - La Nueva Frontera
+    - The New Frontier
+    - "DC: The New Frontier"
 ediciones:
   - editorial: ECC
     titulo: "Grandes Novelas Gráficas de DC 15. JLA: La nueva frontera"

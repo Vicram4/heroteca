@@ -21,6 +21,14 @@ wiki:
 adaptaciones:
   - planet-hulk
   - thor-ragnarok
+gcdBuscar:
+  consulta:
+    - Planeta Hulk
+    - Planet Hulk
+  nombres:
+    - Planeta Hulk
+    - Planet Hulk
+    - "Hulk: Planeta Hulk"
 ediciones:
   - editorial: Panini
     titulo: Marvel Must-Have. Planeta Hulk

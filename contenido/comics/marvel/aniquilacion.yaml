@@ -1,0 +1,40 @@
+titulo: Annihilation
+tituloEs: Aniquilación
+universo: marvel
+tipo: evento
+anio: 2006
+anioFin: 2007
+numeros: "Annihilation #1-6 y miniseries relacionadas"
+guion:
+  - Keith Giffen
+dibujo:
+  - Andrea Di Vito
+sinopsis: Una ola de destrucción llega desde la Zona Negativa y arrasa imperios enteros. Nova, Drax, Gamora, Ronan y Silver Surfer forman una alianza desesperada para frenar a Annihilus.
+sinopsisEn: A wave of destruction pours out of the Negative Zone and wipes out entire empires. Nova, Drax, Gamora, Ronan and the Silver Surfer form a desperate alliance to stop Annihilus.
+destacado: Resucitó el Marvel cósmico y preparó el terreno para los Guardianes de la Galaxia modernos.
+destacadoEn: It revived cosmic Marvel and paved the way for the modern Guardians of the Galaxy.
+personajes:
+  - drax
+  - gamora
+  - silver-surfer
+  - star-lord
+  - thanos
+wiki:
+  - kree
+  - guardianes-de-la-galaxia
+gcdBuscar:
+  consulta:
+    - Aniquilación
+  nombres:
+    - Aniquilación
+ediciones:
+  - editorial: Panini
+    titulo: Marvel Must-Have. Aniquilación
+    anio: 2021
+    formato: Cartoné
+    formatoEn: Hardcover
+  - editorial: Panini
+    titulo: Aniquilación Saga 1
+    anio: 2021
+    formato: Colección con los prólogos y cruces
+    formatoEn: Collection with preludes and tie-ins

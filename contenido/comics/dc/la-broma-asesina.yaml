@@ -22,6 +22,12 @@ wiki:
   - gotham
 adaptaciones:
   - batman-la-broma-asesina
+gcdBuscar:
+  consulta:
+    - Broma Asesina
+  nombres:
+    - "Batman: La Broma Asesina"
+    - La Broma Asesina
 ediciones:
   - editorial: ECC
     titulo: "Batman: La broma asesina (edición Deluxe extendida)"

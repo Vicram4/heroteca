@@ -10,7 +10,17 @@ import type { Idioma } from '../i18n';
 export type FichaComic = CollectionEntry<'comics'>;
 
 interface SerieGcd { nombre: string; pais: string; idioma: string; editorial: string; desde: number | null; hasta: number | null; numeros: number; formato: string | null }
-const DATOS = sincronizado as unknown as { fecha?: string; series: Record<string, SerieGcd> };
+const DATOS = sincronizado as unknown as { fecha?: string | null; series: Record<string, SerieGcd>; detectadas?: Record<string, string[]> };
+
+/** Para no repetir una edición escrita a mano que el GCD también trae: mismo nombre (sin signos) y año parecido. */
+const clave = (t: string) =>
+  t
+    .toLowerCase()
+    .normalize('NFKD')
+    .replace(/[̀-ͯ]/g, '')
+    .replace(/\(.*?\)/g, '')
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim();
 
 export interface EdicionComic {
   editorial: string;
@@ -21,6 +31,8 @@ export interface EdicionComic {
   gcdUrl?: string;
   /** Números o tomos según el GCD */
   numeros?: number;
+  /** Encontrada sola en el GCD (no está escrita en la ficha) */
+  delGcd?: boolean;
 }
 
 export interface Comic {
@@ -58,18 +70,26 @@ export function comicLoc(f: FichaComic, idioma: Idioma): Comic {
   const en = idioma === 'en';
   const titulo = en ? d.titulo : (d.tituloEs ?? d.titulo);
   const otro = en ? d.tituloEs : d.titulo;
-  const ediciones = [...d.ediciones]
-    .map((e, i) => ({ e, i }))
-    // La primera de la ficha es la más reciente; las demás, de la más nueva a la más antigua
-    .sort((a, b) => (a.i === 0 ? -1 : b.i === 0 ? 1 : b.e.anio - a.e.anio))
-    .map(({ e }) => ({
-      editorial: e.editorial,
-      titulo: e.titulo,
-      anio: e.anio,
-      formato: (en ? e.formatoEn : undefined) ?? e.formato,
-      gcdUrl: e.gcd ? GCD.serie(e.gcd) : undefined,
-      numeros: e.gcd ? DATOS.series[e.gcd]?.numeros || undefined : undefined,
-    }));
+  const ediciones: EdicionComic[] = d.ediciones.map((e) => ({
+    editorial: e.editorial,
+    titulo: e.titulo,
+    anio: e.anio,
+    formato: (en ? e.formatoEn : undefined) ?? e.formato,
+    gcdUrl: e.gcd ? GCD.serie(e.gcd) : undefined,
+    numeros: e.gcd ? DATOS.series[e.gcd]?.numeros || undefined : undefined,
+  }));
+  // Ediciones españolas que el GCD encontró solas (scripts/sincronizar_comics.mjs), si no están ya escritas en la ficha
+  const propias = new Set(d.ediciones.map((e) => String(e.gcd ?? '')));
+  for (const id of DATOS.detectadas?.[f.id] ?? []) {
+    const s = DATOS.series[id];
+    if (!s?.desde || propias.has(id)) continue;
+    if (ediciones.some((e) => clave(e.titulo) === clave(s.nombre) && Math.abs(e.anio - s.desde!) <= 1)) continue;
+    ediciones.push({ editorial: s.editorial, titulo: s.nombre, anio: s.desde, gcdUrl: GCD.serie(Number(id)), numeros: s.numeros || undefined, delGcd: true });
+  }
+  // La primera de la ficha es la recomendada; las demás, de la más nueva a la más antigua
+  const [recomendada, ...resto] = ediciones;
+  resto.sort((a, b) => b.anio - a.anio);
+  if (recomendada) ediciones.splice(0, ediciones.length, recomendada, ...resto);
   return {
     id: f.id,
     universo: d.universo.id,

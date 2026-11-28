@@ -22,6 +22,12 @@ wiki:
 adaptaciones:
   - escuadron-suicida
   - el-escuadron-suicida
+gcdBuscar:
+  consulta:
+    - Ostrander
+  nombres:
+    - Escuadrón Suicida de John Ostrander
+    - Escuadrón Suicida de Jon Ostrander
 ediciones:
   - editorial: ECC
     titulo: "Escuadrón Suicida de John Ostrander 1: Prueba de fuego"

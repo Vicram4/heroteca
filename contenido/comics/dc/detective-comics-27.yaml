@@ -17,6 +17,13 @@ personajes:
   - james-gordon
 wiki:
   - gotham
+gcdBuscar:
+  consulta:
+    - Detective Comics 27
+    - "Detective Comics #27"
+  nombres:
+    - Detective Comics 27
+    - "Detective Comics #27"
 ediciones:
   - editorial: Panini
     titulo: DC Edición Facsímil 2. Detective Comics 27

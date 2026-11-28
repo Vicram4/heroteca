@@ -21,6 +21,12 @@ personajes:
 wiki:
   - cuerpo-de-linternas-verdes
   - anillo-de-poder
+gcdBuscar:
+  consulta:
+    - Noche más Oscura
+  nombres:
+    - La Noche más Oscura
+    - "Green Lantern: La Noche más Oscura"
 ediciones:
   - editorial: ECC
     titulo: "Green Lantern: La noche más oscura (edición Deluxe)"

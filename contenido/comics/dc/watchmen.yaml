@@ -21,6 +21,11 @@ wiki:
 adaptaciones:
   - watchmen
   - watchmen-2019
+gcdBuscar:
+  consulta:
+    - Watchmen
+  nombres:
+    - Watchmen
 ediciones:
   - editorial: ECC
     titulo: Watchmen (edición 30 aniversario)

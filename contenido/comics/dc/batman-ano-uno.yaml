@@ -22,6 +22,11 @@ wiki:
 adaptaciones:
   - batman-ano-uno
   - batman-begins
+gcdBuscar:
+  consulta:
+    - Año Uno
+  nombres:
+    - "Batman: Año Uno"
 ediciones:
   - editorial: ECC
     titulo: "Batman: Año uno (edición Deluxe)"

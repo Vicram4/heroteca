@@ -29,6 +29,12 @@ wiki:
 adaptaciones:
   - los-vengadores
   - ultimate-avengers
+gcdBuscar:
+  consulta:
+    - Ultimates
+  nombres:
+    - Los Ultimates
+    - The Ultimates de Mark Millar y Bryan Hitch
 ediciones:
   - editorial: Panini
     titulo: Marvel Integral 12. The Ultimates

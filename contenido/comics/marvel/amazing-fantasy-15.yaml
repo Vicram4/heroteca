@@ -18,6 +18,13 @@ personajes:
 adaptaciones:
   - spider-man-2002
   - the-amazing-spider-man
+gcdBuscar:
+  consulta:
+    - Amazing Fantasy
+  nombres:
+    - Amazing Fantasy
+    - "Spider-Man: Amazing Fantasy"
+    - "Spiderman: Amazing Fantasy"
 ediciones:
   - editorial: Panini
     titulo: Biblioteca Marvel. El Asombroso Spiderman 1

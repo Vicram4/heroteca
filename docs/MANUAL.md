@@ -846,6 +846,9 @@ personajes: [capitan-america, iron-man]
 wiki: [vengadores, shield]
 adaptaciones: [capitan-america-civil-war]   # películas y series basadas en él (ids de ficha)
 gcd: 17672                        # opcional: id de la serie original en comics.org
+gcdBuscar:                        # búsqueda automática de ediciones españolas en el GCD
+  consulta: [Civil War]           # lo que se busca en los nombres de las series
+  nombres: [Civil War]            # cómo se llama una edición válida (ver abajo)
 ediciones:                        # la PRIMERA es la recomendada; luego las anteriores
   - editorial: Panini
     titulo: Marvel Must-Have. Civil War
@@ -861,10 +864,22 @@ avisa. Panini y Whakoom no dejan leer su catálogo de forma automática, así qu
 **Rutas de lectura**: `RUTAS_LECTURA` en `src/config/comics.ts` (id, id inglés, universo, nombre, introducción y `pasos`
 con los ids de los cómics en orden). Un cómic puede estar en varias rutas.
 
-**Datos del GCD** (Grand Comics Database, licencia CC BY-SA 4.0): `node scripts/sincronizar_comics.mjs` trae los datos de las
-series citadas en `gcd` (la original y las ediciones) a `datos/comics.json`. Solo pide las que faltan (`--todo` para todas).
-La API no pide clave, pero limita mucho: con un 429 pide esperar más de media hora. El script va despacio, guarda lo que lleva
-y termina sin error si le cortan; basta con volver a lanzarlo. No está en la tarea semanal, porque estos datos casi no cambian.
+**Datos del GCD** (Grand Comics Database, licencia CC BY-SA 4.0): `node scripts/sincronizar_comics.mjs` escribe `datos/comics.json`
+y se ejecuta **cada semana** en la tarea de GitHub (paso «Cómics»). Hace dos cosas:
+
+1. Trae los datos de las series citadas en `gcd` (la original y las ediciones): nombre, editorial, años y número de tomos.
+   Las que siguen abiertas se refrescan cada mes.
+2. **Busca ediciones españolas nuevas** de cada cómic, por turnos (primero los que hace más que no se revisan): pide al GCD
+   las series que contienen `gcdBuscar.consulta` y se queda con las españolas cuyo nombre es uno de `gcdBuscar.nombres`
+   o termina en «Colección. Nombre» (o «Colección: Nombre» si el nombre lleva dos puntos), y que no son anteriores al cómic.
+   Así «Marvel Must-Have. Civil War» cuenta, pero «Iron Man: Civil War» o «Civil War II» no. Salen solas en «Ediciones
+   anteriores» con la marca «GCD» y su enlace; si una ya está escrita en la ficha (mismo nombre y año parecido), no se repite.
+   Si aparece una que no corresponde, afina `gcdBuscar.nombres` de ese cómic.
+
+La API no pide clave, pero limita mucho: tras unas 60 peticiones responde 429 y pide esperar más de media hora. Por eso el
+script tiene un tope (`--peticiones`, 40 por defecto; la tarea usa 50), guarda lo que lleva y sigue la semana siguiente por
+donde lo dejó. En local, `--peticiones 600 --esperar` espera cuando el GCD corta y lo hace todo de una vez (tarda horas);
+`--todo` vuelve a revisar todos los cómics y series.
 La licencia obliga a citar la fuente con enlace (pie de cada ficha, página «Acerca de» y README) y a compartir con la misma
 licencia los datos tomados de allí; las sinopsis son nuestras.
 

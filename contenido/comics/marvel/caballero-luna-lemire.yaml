@@ -1,0 +1,33 @@
+titulo: Moon Knight (2016)
+tituloEs: Caballero Luna de Jeff Lemire
+universo: marvel
+tipo: etapa
+anio: 2016
+anioFin: 2017
+numeros: "Moon Knight (vol. 8) #1-14"
+guion:
+  - Jeff Lemire
+dibujo:
+  - Greg Smallwood
+  - Francesco Francavilla
+  - James Stokoe
+  - Wilfredo Torres
+sinopsis: Marc Spector despierta en un psiquiátrico sin poderes ni traje, y nadie cree que haya sido nunca Caballero Luna. ¿Es una conspiración del dios Jonsu o todo está en su cabeza?
+sinopsisEn: Marc Spector wakes up in a psychiatric hospital with no powers and no costume, and nobody believes he was ever Moon Knight. Is it a conspiracy by the god Khonshu, or is it all in his head?
+destacado: Un viaje por la mente fragmentada de Marc Spector; la serie Caballero Luna se inspira en ella.
+destacadoEn: A journey through Marc Spector’s fractured mind; the Moon Knight series draws on it.
+personajes:
+  - caballero-luna
+adaptaciones:
+  - caballero-luna-t1
+gcdBuscar:
+  consulta:
+    - Caballero Luna de Jeff Lemire
+  nombres:
+    - Caballero Luna de Jeff Lemire
+ediciones:
+  - editorial: Panini
+    titulo: Marvel Omnibus. Caballero Luna de Jeff Lemire
+    anio: 2025
+    formato: Ómnibus, números 1-14
+    formatoEn: Omnibus, issues 1-14

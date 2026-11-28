@@ -28,6 +28,11 @@ wiki:
 adaptaciones:
   - vengadores-infinity-war
   - vengadores-endgame
+gcdBuscar:
+  consulta:
+    - Guantelete
+  nombres:
+    - El Guantelete del Infinito
 ediciones:
   - editorial: Panini
     titulo: Marvel Must-Have. El Guantelete del Infinito

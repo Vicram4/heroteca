@@ -23,7 +23,19 @@ wiki:
 adaptaciones:
   - los-4-fantasticos-y-silver-surfer
   - los-cuatro-fantasticos-primeros-pasos
+gcdBuscar:
+  consulta:
+    - Galactus
+  nombres:
+    - La Trilogía de Galactus
+    - "Los 4 Fantásticos: La Trilogía de Galactus"
 ediciones:
+  - editorial: Panini
+    titulo: "Marvel Gold. Los 4 Fantásticos 3: El largo camino a casa"
+    anio: 2013
+    formato: "Omnigold, Fantastic Four #44-63"
+    formatoEn: "Omnigold, Fantastic Four #44-63"
+    gcd: 64792
   - editorial: Panini
     titulo: King-Size Kirby
     anio: 2017

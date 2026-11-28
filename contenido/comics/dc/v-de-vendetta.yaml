@@ -17,6 +17,11 @@ personajes:
   - v
 adaptaciones:
   - v-de-vendetta
+gcdBuscar:
+  consulta:
+    - Vendetta
+  nombres:
+    - V de Vendetta
 ediciones:
   - editorial: ECC
     titulo: V de Vendetta

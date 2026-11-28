@@ -1,0 +1,34 @@
+titulo: "Venom: Lethal Protector"
+tituloEs: "Veneno: Protector letal"
+universo: marvel
+tipo: miniserie
+anio: 1993
+numeros: "Venom: Lethal Protector #1-6"
+guion:
+  - David Michelinie
+dibujo:
+  - Mark Bagley
+  - Ron Lim
+sinopsis: Tras una tregua con Spider-Man, Eddie Brock y su simbionte se instalan en San Francisco y deciden proteger a los inocentes a su manera, entre empresarios sin escrúpulos y una nueva camada de simbiontes.
+sinopsisEn: After a truce with Spider-Man, Eddie Brock and his symbiote settle in San Francisco and decide to protect the innocent their own way, among ruthless businessmen and a new brood of symbiotes.
+destacado: Convirtió a Veneno en antihéroe con serie propia; la película de 2018 parte de esa idea.
+destacadoEn: It turned Venom into an antihero with his own title; the 2018 film starts from that idea.
+personajes:
+  - venom
+  - spider-man
+wiki:
+  - simbiontes
+adaptaciones:
+  - venom
+gcdBuscar:
+  consulta:
+    - Protector Letal
+  nombres:
+    - "Veneno: Protector Letal"
+    - Protector Letal
+ediciones:
+  - editorial: Planeta DeAgostini
+    titulo: "Veneno: Protector letal"
+    anio: 1994
+    formato: 6 números
+    formatoEn: 6 issues

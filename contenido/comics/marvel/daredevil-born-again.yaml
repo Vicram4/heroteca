@@ -23,6 +23,12 @@ wiki:
 adaptaciones:
   - daredevil-t3
   - daredevil-born-again-t1
+gcdBuscar:
+  consulta:
+    - Born Again
+  nombres:
+    - "Daredevil: Born Again"
+    - Born Again
 ediciones:
   - editorial: Panini
     titulo: "Marvel Essentials 8. Daredevil: Born Again"

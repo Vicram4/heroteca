@@ -19,6 +19,11 @@ personajes:
   - shazam
 wiki:
   - liga-de-la-justicia
+gcdBuscar:
+  consulta:
+    - Kingdom Come
+  nombres:
+    - Kingdom Come
 ediciones:
   - editorial: ECC
     titulo: "Kingdom Come: La saga completa"

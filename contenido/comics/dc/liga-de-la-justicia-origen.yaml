@@ -28,6 +28,11 @@ wiki:
   - cajas-madre
 adaptaciones:
   - la-liga-de-la-justicia-guerra
+gcdBuscar:
+  consulta:
+    - "Liga de la Justicia: Origen"
+  nombres:
+    - "Liga de la Justicia: Origen"
 ediciones:
   - editorial: ECC
     titulo: "Liga de la Justicia: Origen (edición Deluxe)"

@@ -1,0 +1,35 @@
+titulo: Shazam! (2012)
+tituloEs: ¡Shazam! de Geoff Johns y Gary Frank
+universo: dc
+tipo: saga
+anio: 2012
+anioFin: 2013
+numeros: "Justice League (vol. 2) #7-11, #0, #14-21 (historias de complemento)"
+guion:
+  - Geoff Johns
+dibujo:
+  - Gary Frank
+sinopsis: Billy Batson es un huérfano que salta de casa de acogida en casa de acogida. Un mago moribundo le concede el poder de convertirse en un adulto superpoderoso con una palabra, justo cuando Black Adam despierta.
+sinopsisEn: Billy Batson is an orphan bouncing between foster homes. A dying wizard grants him the power to become a superpowered adult with one word, just as Black Adam awakens.
+destacado: El origen moderno de Shazam, con su familia de acogida; base directa de ¡Shazam! (2019).
+destacadoEn: Shazam’s modern origin, with his foster family; the direct basis for Shazam! (2019).
+personajes:
+  - shazam
+  - black-adam
+adaptaciones:
+  - shazam
+  - shazam-la-furia-de-los-dioses
+gcdBuscar:
+  consulta:
+    - Gary Frank
+  nombres:
+    - ¡Shazam! de Geoff Johns y Gary Frank
+ediciones:
+  - editorial: ECC
+    titulo: ¡Shazam!
+    anio: 2014
+  - editorial: ECC
+    titulo: "Especial Whiz Comics: 75 años de Shazam"
+    anio: 2018
+    formato: Antología con historias de Johns y Frank
+    formatoEn: Anthology with Johns and Frank stories

@@ -27,6 +27,15 @@ adaptaciones:
   - x-men-la-serie-animada
   - x-men-la-decision-final
   - x-men-fenix-oscura
+gcdBuscar:
+  consulta:
+    - Fénix Oscura
+  nombres:
+    - La Saga de Fénix Oscura
+    - "La Patrulla-X: La Saga de Fénix Oscura"
+    - "La Patrulla X: La Saga de Fénix Oscura"
+    - "La Imposible Patrulla-X: La Saga de Fénix Oscura"
+    - "X-Men: La Saga de Fénix Oscura"
 ediciones:
   - editorial: Panini
     titulo: "Marvel Must-Have. La Patrulla-X: La saga de Fénix Oscura"

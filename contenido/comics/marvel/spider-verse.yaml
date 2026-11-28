@@ -23,6 +23,15 @@ wiki:
 adaptaciones:
   - spider-man-un-nuevo-universo
   - spider-man-cruzando-el-multiverso
+gcdBuscar:
+  consulta:
+    - Spiderverso
+    - Spider-Verse
+  nombres:
+    - Spiderverso
+    - Spider-Verse
+    - "Spiderman: Spiderverso"
+    - "Spiderman: Universo"
 ediciones:
   - editorial: Panini
     titulo: "Spiderman: Universo. La saga completa"

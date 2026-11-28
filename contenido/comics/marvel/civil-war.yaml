@@ -28,6 +28,11 @@ wiki:
 adaptaciones:
   - capitan-america-civil-war
 gcd: 17672
+gcdBuscar:
+  consulta:
+    - Civil War
+  nombres:
+    - Civil War
 ediciones:
   - editorial: Panini
     titulo: Marvel Must-Have. Civil War
