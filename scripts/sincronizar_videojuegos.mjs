@@ -117,6 +117,42 @@ for (const f of fichas) {
   };
 }
 
+/* ---------------------------------------------------------------- Ediciones */
+// Coleccionista, deluxe, GOTY, remasters…: las que IGDB enlaza con el juego (version_parent) y las que pone la ficha (ediciones)
+{
+  const fichaDe = new Map(fichas.filter((f) => juegos[f.id]).map((f) => [f.igdb, f.id]));
+  const manuales = new Map(fichas.flatMap((f) => (f.ediciones ?? []).map((e) => [e, f.id])));
+  const CAMPOS_ED = 'name,version_title,version_parent,first_release_date,cover.image_id,platforms.name,platforms.abbreviation';
+  const encontradas = [];
+  const ids = [...fichaDe.keys()];
+  for (let i = 0; i < ids.length; i += 200) {
+    encontradas.push(...(await igdb('games', `fields ${CAMPOS_ED}; where version_parent = (${ids.slice(i, i + 200).join(',')}); limit 500;`)));
+    await esperar(300);
+  }
+  if (manuales.size) encontradas.push(...(await igdb('games', `fields ${CAMPOS_ED}; where id = (${[...manuales.keys()].join(',')}); limit 500;`)));
+  for (const j of Object.values(juegos)) j.ediciones = [];
+  for (const e of encontradas) {
+    const ficha = manuales.get(e.id) ?? fichaDe.get(e.version_parent);
+    if (!ficha || !e.cover) continue;
+    const base = juegos[ficha].nombre;
+    // «Batman: Arkham Knight - Premium Edition» → «Premium Edition»
+    let titulo = (e.version_title && !e.version_title.startsWith(base) ? e.version_title : e.name.replace(base, '').replace(/^[\s:–-]+/, '')) || e.name;
+    if (/toys 'r' us|bonus .* card/i.test(titulo)) continue; // promociones de tienda, no ediciones
+    if (/return to arkham/i.test(titulo)) titulo = 'Return to Arkham';
+    else if (titulo === e.name) titulo = titulo.match(/[-:]\s*([^-:]+)$/)?.[1] ?? titulo.match(/(\S+ Edition)$/i)?.[1] ?? titulo;
+    juegos[ficha].ediciones.push({
+      igdb: e.id,
+      nombre: e.name,
+      titulo,
+      fecha: e.first_release_date ? new Date(e.first_release_date * 1000).toISOString().slice(0, 10) : null,
+      portada: e.cover.image_id,
+      plataformas: (e.platforms ?? []).map((p) => ({ id: p.id, nombre: p.abbreviation ?? p.name })),
+    });
+  }
+  for (const j of Object.values(juegos)) j.ediciones.sort((a, b) => (a.fecha ?? '9').localeCompare(b.fecha ?? '9') || a.titulo.localeCompare(b.titulo));
+  console.log(`Ediciones: ${encontradas.length} (${Object.values(juegos).filter((j) => j.ediciones.length).length} juegos)`);
+}
+
 /* ---------------------------------------------------------------- IsThereAnyDeal */
 const ITAD = 'https://api.isthereanydeal.com';
 async function itad(ruta, opciones) {
@@ -128,31 +164,30 @@ async function itad(ruta, opciones) {
   }
   throw new Error('ITAD: demasiadas peticiones');
 }
-const normal = (t) => t.toLowerCase().normalize('NFKD').replace(/[^a-z0-9]/g, '').replace(/^marvels?/, '');
-
 if (env.ITAD_API_KEY) {
-  const idItad = new Map(); // id de la ficha → id de ITAD
-  for (const f of fichas) {
-    const j = juegos[f.id];
-    if (!j || f.proximamente || (!f.steam && !j.plataformas.some((p) => p.id === 6))) continue; // solo juegos de PC
-    let r;
-    if (j.steam) r = await itad(`/games/lookup/v1?appid=${j.steam}`);
-    if (!r?.found) {
-      r = await itad(`/games/lookup/v1?title=${encodeURIComponent(j.nombre)}`);
-      // Por título solo vale si coincide de verdad (evita juegos con nombre parecido)
-      if (r?.found && normal(r.game.title) !== normal(j.nombre)) r = undefined;
-    }
-    if (r?.found) idItad.set(f.id, r.game);
-    await esperar(400);
+  // Ids de ITAD en bloque (pocas peticiones: el límite es de 100 cada 5 minutos): por app de Steam y, si no, por título
+  const idItad = new Map(); // id de la ficha → { id }
+  for (const j of Object.values(juegos)) j.precios = null; // se rehacen desde cero
+  const dePc = fichas.filter((f) => { const j = juegos[f.id]; return j && !f.proximamente && !f.retirado && (f.steam || j.plataformas.some((p) => p.id === 6)); });
+  const trozos = (xs, n) => Array.from({ length: Math.ceil(xs.length / n) }, (_, i) => xs.slice(i * n, i * n + n));
+  for (const lote of trozos(dePc.filter((f) => juegos[f.id].steam), 200)) {
+    const r = await itad('/lookup/id/shop/61/v1', { method: 'POST', body: JSON.stringify(lote.map((f) => `app/${juegos[f.id].steam}`)) });
+    for (const f of lote) { const id = r[`app/${juegos[f.id].steam}`]; if (id) idItad.set(f.id, { id }); }
+  }
+  for (const lote of trozos(dePc.filter((f) => !idItad.has(f.id)), 200)) {
+    const r = await itad('/lookup/id/title/v1', { method: 'POST', body: JSON.stringify(lote.map((f) => juegos[f.id].nombre)) });
+    for (const f of lote) { const id = r[juegos[f.id].nombre]; if (id) idItad.set(f.id, { id }); }
   }
   const ids = [...new Set([...idItad.values()].map((g) => g.id))];
   const hoy = new Date().toISOString().slice(0, 10);
   for (const pais of ['ES', 'US']) {
-    const respuesta = ids.length ? await itad(`/games/prices/v3?country=${pais}&nondeals=true`, { method: 'POST', body: JSON.stringify(ids) }) : [];
+    const respuesta = [];
+    for (const lote of trozos(ids, 200)) respuesta.push(...(await itad(`/games/prices/v3?country=${pais}&nondeals=true`, { method: 'POST', body: JSON.stringify(lote) })));
     const porId = new Map(respuesta.map((x) => [x.id, x]));
     for (const [ficha, g] of idItad) {
       const p = porId.get(g.id);
-      const ofertas = (p?.deals ?? [])
+      if (!p?.deals?.length) continue;
+      const ofertas = p.deals
         .map((d) => ({
           tienda: d.shop.name,
           precio: d.price.amount,
@@ -164,7 +199,7 @@ if (env.ITAD_API_KEY) {
         .sort((a, b) => a.precio - b.precio);
       const minimo = p?.historyLow?.all;
       juegos[ficha].precios ??= {};
-      juegos[ficha].precios.itad = `https://isthereanydeal.com/game/${g.slug}/info/`;
+      juegos[ficha].precios.itad = `https://isthereanydeal.com/search/?q=${encodeURIComponent(juegos[ficha].nombre)}`;
       juegos[ficha].precios[pais] = {
         fecha: hoy,
         ofertas: ofertas.slice(0, 6),
@@ -174,7 +209,7 @@ if (env.ITAD_API_KEY) {
     await esperar(500);
   }
   // Los que ITAD ya no encuentra (retirados de la venta) se quedan sin precios
-  for (const f of fichas) if (juegos[f.id] && !idItad.has(f.id)) juegos[f.id].precios = null;
+  for (const f of fichas) if (juegos[f.id] && !juegos[f.id].precios?.ES && !juegos[f.id].precios?.US) juegos[f.id].precios = null;
   console.log(`Precios: ${idItad.size} juegos de PC en IsThereAnyDeal`);
 } else {
   console.warn('Sin ITAD_API_KEY: se conservan los precios anteriores');

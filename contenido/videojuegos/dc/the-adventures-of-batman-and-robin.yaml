@@ -1,0 +1,15 @@
+titulo: The Adventures of Batman & Robin
+universo: dc
+igdb: 5346
+anio: 1994
+saga: batman-clasicos
+sinopsis: "Plataformas de Konami para Super Nintendo con el estilo de la serie de animación: Batman recorre ocho niveles contra el Joker, el Pingüino, Hiedra Venenosa y otros villanos."
+sinopsisEn: "Konami’s Super Nintendo platformer in the style of the animated series: Batman goes through eight levels against the Joker, the Penguin, Poison Ivy and other villains."
+personajes:
+  - batman
+  - robin
+  - joker
+  - pinguino
+  - hiedra-venenosa
+wiki:
+  - gotham

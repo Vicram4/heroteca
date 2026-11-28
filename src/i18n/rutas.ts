@@ -153,6 +153,7 @@ async function calcular(): Promise<Tablas> {
     ['/poscreditos/', `/en/${SEGMENTOS.poscreditos}/`],
     ['/novedades/', `/en/${SEGMENTOS.novedades}/`],
     ['/donde-ver/', `/en/${SEGMENTOS.dondeVer}/`],
+    ['/videojuegos/', `/en/${SEGMENTOS.videojuegos}/`],
   ]);
   for (const m of mesesConEstrenos()) aIngles.set(`/estrenos/${rutaMes(m, 'es')}/`, `/en/${SEGMENTOS.estrenos}/${rutaMes(m, 'en')}/`);
   for (const a of await aniosConEstrenos()) aIngles.set(`/estrenos/${a}/`, `/en/${SEGMENTOS.estrenos}/${a}/`);

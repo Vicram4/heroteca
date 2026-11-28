@@ -1,0 +1,11 @@
+titulo: Gotham City Impostors
+universo: dc
+igdb: 1012
+anio: 2012
+sinopsis: "Shooter multijugador en primera persona: ciudadanos de Gotham disfrazados de Batman contra imitadores del Joker, con artilugios caseros. De Monolith."
+sinopsisEn: "A first-person multiplayer shooter: Gotham citizens dressed as Batman versus Joker wannabes, with homemade gadgets. By Monolith."
+personajes:
+  - batman
+  - joker
+wiki:
+  - gotham

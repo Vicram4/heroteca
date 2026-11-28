@@ -1,0 +1,14 @@
+titulo: "The Avengers: The Mobile Game"
+universo: marvel
+igdb: 251377
+anio: 2012
+sinopsis: "El juego para móviles de Los Vengadores: beat ’em up lateral en el que Iron Man, el Capitán América, Thor y Hulk frenan la invasión chitauri de Loki."
+sinopsisEn: "The mobile game of The Avengers: a side-scrolling beat ’em up in which Iron Man, Captain America, Thor and Hulk stop Loki’s Chitauri invasion."
+personajes:
+  - capitan-america
+  - hulk
+  - iron-man
+  - loki
+  - thor
+wiki:
+  - vengadores

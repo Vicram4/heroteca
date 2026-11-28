@@ -1,0 +1,10 @@
+titulo: "Superman: The Man of Steel"
+universo: dc
+igdb: 12787
+anio: 1989
+saga: superman
+sinopsis: "Un «cómic de ordenador» en el que Superman encadena misiones de vuelo y combate: terremotos, un yate secuestrado con Lois Lane a bordo y dos de sus peores enemigos aliados."
+sinopsisEn: "A “computer comic book” in which Superman takes on flying and combat missions: earthquakes, a hijacked yacht with Lois Lane aboard and two of his worst enemies teaming up."
+personajes:
+  - superman
+  - lois-lane

@@ -1,0 +1,12 @@
+titulo: Spider-Man (Game Boy Color)
+universo: marvel
+igdb: 248203
+anio: 2000
+saga: spider-man-clasicos
+sinopsis: "La primera aventura de Spider-Man en Game Boy Color: una explosión en el laboratorio del doctor Connors destapa un plan con el simbionte y varios enemigos clásicos."
+sinopsisEn: "Spider-Man’s first Game Boy Color adventure: an explosion at Dr. Connors’s lab uncovers a plot involving the symbiote and several classic enemies."
+personajes:
+  - spider-man
+  - venom
+wiki:
+  - simbiontes

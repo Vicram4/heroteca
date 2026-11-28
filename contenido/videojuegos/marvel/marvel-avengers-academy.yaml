@@ -1,0 +1,14 @@
+titulo: Marvel Avengers Academy
+universo: marvel
+igdb: 18028
+anio: 2016
+sinopsis: "Simulación para móviles: diriges una academia donde Iron Man, el Capitán América, la Viuda Negra o Hulk son estudiantes."
+sinopsisEn: "A mobile simulation: you run an academy where Iron Man, Captain America, Black Widow and Hulk are students."
+personajes:
+  - capitan-america
+  - hulk
+  - iron-man
+  - thor
+  - viuda-negra
+wiki:
+  - vengadores

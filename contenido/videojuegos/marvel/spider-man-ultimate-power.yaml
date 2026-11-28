@@ -1,0 +1,12 @@
+titulo: "Spider-Man: Ultimate Power"
+universo: marvel
+igdb: 188550
+anio: 2014
+saga: spider-man-clasicos
+sinopsis: "Plataformas lateral para móviles: Spider-Man rescata a Mary Jane, secuestrada por el Duende Verde, el Hombre de Arena y Venom."
+sinopsisEn: "A side-scrolling mobile platformer: Spider-Man rescues Mary Jane, kidnapped by the Green Goblin, Sandman and Venom."
+personajes:
+  - duende-verde
+  - mary-jane
+  - spider-man
+  - venom

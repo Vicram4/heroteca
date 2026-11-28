@@ -1,0 +1,16 @@
+titulo: Injustice Arcade
+universo: dc
+igdb: 212781
+anio: 2017
+saga: injustice
+sinopsis: Recreativa de NetherRealm basada en Injustice, con los héroes y villanos de DC.
+sinopsisEn: A NetherRealm arcade game based on Injustice, with DC’s heroes and villains.
+personajes:
+  - superman
+  - batman
+  - wonder-woman
+  - flash
+  - joker
+  - harley-quinn
+wiki:
+  - liga-de-la-justicia

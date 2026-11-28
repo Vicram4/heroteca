@@ -13,7 +13,9 @@ import BotonVolver from '../../../../components/BotonVolver.astro';
 import Trailer from '../../../../components/Trailer.astro';
 import TarjetaJuego from '../../../../components/TarjetaJuego.astro';
 import { universosActivos } from '../../../../lib/datos';
-import { fichasJuego, imagenIgdb, juegoLoc, juegosDe, precioTexto } from '../../../../lib/videojuegos';
+import { fichasJuego, imagenIgdb, juegoLoc, juegosDe, precioTexto, relacionesJuegos } from '../../../../lib/videojuegos';
+import Caratula from '../../../../components/Caratula.astro';
+import { todosLosTitulos } from '../../../../lib/datos';
 import { AFILIADOS, TIENDAS } from '../../../../config/videojuegos';
 
 export async function getStaticPaths() {
@@ -36,6 +38,8 @@ const v = tx.videojuegos;
 const personajes = (await Promise.all(j.personajes.map((id) => getEntry('personajes', id)))).filter((p) => !!p).map((p) => personajeLoc(p, idioma));
 const wiki = (await Promise.all(j.wiki.map((id) => getEntry('wiki', id)))).filter((e) => !!e).map((e) => entradaWikiLoc(e, idioma));
 
+const idsRel = (await relacionesJuegos()).get(j.id) ?? [];
+const relacionados = (await todosLosTitulos(idioma)).filter((t) => idsRel.includes(t.id));
 const delUniverso = await juegosDe(universo.id, idioma);
 const deLaSaga = j.saga ? delUniverso.filter((x) => x.saga?.id === j.saga!.id && x.id !== j.id) : [];
 const otros = deLaSaga.length ? deLaSaga : delUniverso.filter((x) => x.id !== j.id && !x.proximamente).sort((a, b) => (b.nota ?? 0) - (a.nota ?? 0)).slice(0, 6);
@@ -217,6 +221,24 @@ const datosSeo: Record<string, unknown> = {
     </section>
 
     {
+      j.ediciones.length > 0 && (
+        <section aria-labelledby="t-ediciones">
+          <h2 id="t-ediciones">{v.ediciones}</h2>
+          <p class="nota-precios">{v.edicionesIntro}</p>
+          <ul class="ediciones">
+            {j.ediciones.map((e) => (
+              <li>
+                <img src={imagenIgdb(e.portada, 'cover_big')} alt={v.portadaEdicion(j.titulo, e.titulo)} width="264" height="352" loading="lazy" decoding="async" />
+                <strong>{e.titulo}</strong>
+                <span>{[e.anio, e.plataformas.slice(0, 4).join(', ')].filter(Boolean).join(' · ')}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )
+    }
+
+    {
       j.trailer && (
         <section aria-labelledby="t-trailer">
           <h2 id="t-trailer">{v.trailer}</h2>
@@ -263,6 +285,24 @@ const datosSeo: Record<string, unknown> = {
               </ul>
             </>
           )}
+        </section>
+      )
+    }
+
+    {
+      relacionados.length > 0 && (
+        <section aria-labelledby="t-rel">
+          <h2 id="t-rel">{v.relacionados}</h2>
+          <ul class="rel">
+            {relacionados.map((t) => (
+              <li>
+                <a href={t.url}>
+                  <Caratula t={t} ancho={110} alt="" />
+                  <strong>{t.corto}</strong>
+                </a>
+              </li>
+            ))}
+          </ul>
         </section>
       )
     }
@@ -474,6 +514,51 @@ const datosSeo: Record<string, unknown> = {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
     gap: 22px 16px;
+  }
+  .ediciones {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+    gap: 18px 14px;
+  }
+  .ediciones li {
+    display: grid;
+    gap: 4px;
+    font-size: 0.88rem;
+  }
+  .ediciones img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    border-radius: var(--radio-s);
+    border: 1px solid var(--borde);
+  }
+  .ediciones span {
+    color: var(--txt-2);
+    font-size: 0.8rem;
+  }
+  .rel {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+    gap: 16px;
+  }
+  .rel a {
+    display: grid;
+    gap: 6px;
+    text-decoration: none;
+    color: var(--txt);
+    font-size: 0.9rem;
+  }
+  .rel :global(img) {
+    width: 100%;
+    height: auto;
+    border-radius: var(--radio-s);
   }
   .fuente {
     margin-top: 36px;

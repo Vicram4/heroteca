@@ -1,0 +1,11 @@
+titulo: "Marvel Puzzle Quest: Dark Reign"
+universo: marvel
+igdb: 82445
+anio: 2015
+sinopsis: Puzles de tres en raya con rol y héroes como Iron Man, Hulk, Thor o Venom, con eventos escritos por guionistas de Marvel.
+sinopsisEn: Match-3 puzzles with role-playing and heroes such as Iron Man, Hulk, Thor and Venom, with events written by Marvel writers.
+personajes:
+  - hulk
+  - iron-man
+  - thor
+  - venom

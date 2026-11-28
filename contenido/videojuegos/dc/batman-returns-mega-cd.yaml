@@ -1,0 +1,14 @@
+titulo: Batman Returns (Mega-CD)
+universo: dc
+igdb: 121241
+anio: 1993
+saga: batman-clasicos
+sinopsis: "La versión de Mega-CD de Batman vuelve: a la acción lateral de Mega Drive le añade fases de conducción en el Batmóvil."
+sinopsisEn: "The Mega-CD version of Batman Returns: it adds Batmobile driving stages to the Mega Drive’s side-scrolling action."
+personajes:
+  - batman
+  - pinguino
+  - catwoman
+wiki:
+  - gotham
+  - batmovil

@@ -1,0 +1,10 @@
+titulo: Superman
+universo: dc
+igdb: 131546
+anio: 1988
+saga: superman
+sinopsis: Recreativa de Taito en la que Superman pelea y dispara a lo largo de cinco fases para frenar al emperador Zaas. Admite dos jugadores a la vez.
+sinopsisEn: A Taito arcade game in which Superman punches and shoots his way through five stages to stop Emperor Zaas. Two players can play at once.
+personajes:
+  - superman
+noRelacionar: [superman-1988]

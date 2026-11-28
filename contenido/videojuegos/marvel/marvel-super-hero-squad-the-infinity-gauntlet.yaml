@@ -1,0 +1,17 @@
+titulo: "Marvel Super Hero Squad: The Infinity Gauntlet"
+universo: marvel
+igdb: 4998
+anio: 2010
+saga: super-hero-squad
+sinopsis: "Continuación de Super Hero Squad: los héroes de aspecto infantil se enfrentan a Thanos por el Guantelete del Infinito."
+sinopsisEn: "The follow-up to Super Hero Squad: the chibi heroes take on Thanos for the Infinity Gauntlet."
+personajes:
+  - iron-man
+  - hulk
+  - thor
+  - lobezno
+  - silver-surfer
+  - falcon
+  - thanos
+wiki:
+  - gemas-del-infinito

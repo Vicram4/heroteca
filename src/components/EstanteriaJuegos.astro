@@ -1,0 +1,224 @@
+---
+/**
+ * Estantería de videojuegos con filtros (universo, plataforma, década, saga, personaje y grupo) y orden.
+ * Se usa en /videojuegos/, en la pestaña de cada universo y en las páginas de personaje y de grupo de la Wiki.
+ * Los filtros se calculan con los juegos que recibe (solo aparecen las opciones que tienen algún juego) y quedan
+ * en la dirección (?plataforma=…&personaje=…) para poder compartirlos.
+ */
+import { getCollection } from 'astro:content';
+import TarjetaJuego from './TarjetaJuego.astro';
+import type { Juego } from '../lib/videojuegos';
+import { FAMILIAS, SAGAS_JUEGO } from '../config/videojuegos';
+import { textos, idiomaDe } from '../i18n';
+import { personajeLoc, entradaWikiLoc, universoLoc } from '../i18n/datos';
+import { universosActivos } from '../lib/datos';
+
+type Filtro = 'universo' | 'familia' | 'decada' | 'saga' | 'personaje' | 'grupo';
+interface Props {
+  juegos: Juego[];
+  filtros?: Filtro[];
+  /** Nombre de la lista para lectores de pantalla */
+  etiqueta: string;
+  /** Mínimo de juegos para mostrar los filtros */
+  minimo?: number;
+}
+const { juegos, filtros = ['familia', 'decada', 'saga', 'personaje', 'grupo'], etiqueta, minimo = 6 } = Astro.props;
+const tx = textos(Astro.url);
+const idioma = idiomaDe(Astro.url);
+const en = idioma === 'en';
+const v = tx.videojuegos;
+const conFiltros = juegos.length >= minimo;
+
+const cuenta = (pred: (j: Juego) => boolean) => juegos.filter(pred).length;
+const universos = (await universosActivos()).map((u) => universoLoc(u, idioma)).filter((u) => juegos.some((j) => j.universo === u.id));
+const familias = FAMILIAS.filter((f) => juegos.some((j) => j.familias.includes(f.id)));
+const decadas = [...new Set(juegos.map((j) => (j.anio ? Math.floor(j.anio / 10) * 10 : 0)).filter(Boolean))].sort();
+const sagas = SAGAS_JUEGO.filter((s) => juegos.some((j) => j.saga?.id === s.id));
+// Personajes y grupos: los que salen en al menos dos juegos (si no, la lista sería enorme)
+const idsP = new Map<string, number>();
+for (const j of juegos) for (const p of j.personajes) idsP.set(p, (idsP.get(p) ?? 0) + 1);
+const personajes = (await getCollection('personajes', (p) => (idsP.get(p.id) ?? 0) >= 2))
+  .map((p) => personajeLoc(p, idioma))
+  .sort((a, b) => a.data.nombre.localeCompare(b.data.nombre, idioma));
+const grupos = (await getCollection('wiki', (e) => e.data.tipo === 'equipo' && cuenta((j) => j.wiki.includes(e.id)) >= 2))
+  .map((e) => entradaWikiLoc(e, idioma))
+  .sort((a, b) => a.data.nombre.localeCompare(b.data.nombre, idioma));
+const idsGrupo = new Set(grupos.map((g) => g.id));
+const mostrar = (f: Filtro, n: number) => conFiltros && filtros.includes(f) && n > 1;
+---
+
+<div class="estanteria-juegos" data-estanteria-juegos>
+  {
+    conFiltros && (
+      <form class="filtros" aria-label={v.filtros} data-filtros>
+        {mostrar('universo', universos.length) && (
+          <label>
+            <span>{v.universo}</span>
+            <select name="universo" data-campo="universo">
+              <option value="">{v.todosOpcion}</option>
+              {universos.map((u) => <option value={u.id}>{u.data.nombre}</option>)}
+            </select>
+          </label>
+        )}
+        {mostrar('familia', familias.length) && (
+          <label>
+            <span>{v.plataforma}</span>
+            <select name="plataforma" data-campo="familias">
+              <option value="">{v.todas}</option>
+              {familias.map((f) => <option value={f.id}>{en ? f.nombreEn : f.nombre}</option>)}
+            </select>
+          </label>
+        )}
+        {mostrar('decada', decadas.length) && (
+          <label>
+            <span>{v.decada}</span>
+            <select name="decada" data-campo="decada">
+              <option value="">{v.todas}</option>
+              {decadas.map((d) => <option value={d}>{v.decadaTexto(d)}</option>)}
+            </select>
+          </label>
+        )}
+        {mostrar('saga', sagas.length) && (
+          <label>
+            <span>{v.saga}</span>
+            <select name="saga" data-campo="saga">
+              <option value="">{v.todas}</option>
+              {sagas.map((s) => <option value={s.id}>{en ? s.nombreEn : s.nombre}</option>)}
+            </select>
+          </label>
+        )}
+        {mostrar('personaje', personajes.length) && (
+          <label>
+            <span>{v.personaje}</span>
+            <select name="personaje" data-campo="personajes">
+              <option value="">{v.todosOpcion}</option>
+              {personajes.map((p) => <option value={p.id}>{p.data.nombre}</option>)}
+            </select>
+          </label>
+        )}
+        {mostrar('grupo', grupos.length) && (
+          <label>
+            <span>{v.grupo}</span>
+            <select name="grupo" data-campo="grupos">
+              <option value="">{v.todosOpcion}</option>
+              {grupos.map((g) => <option value={g.id}>{g.data.nombre}</option>)}
+            </select>
+          </label>
+        )}
+        <label>
+          <span>{v.orden}</span>
+          <select name="orden">
+            <option value="salida">{v.ordenSalida}</option>
+            <option value="reciente">{v.ordenReciente}</option>
+            <option value="nota">{v.ordenNota}</option>
+            <option value="titulo">{v.ordenTitulo}</option>
+          </select>
+        </label>
+        <p class="contador" aria-live="polite" data-contador data-total-texto={v.contador(juegos.length, juegos.length)} data-plantilla={v.contador(-1, juegos.length).replace('-1', '{n}')}>
+          {v.contador(juegos.length, juegos.length)}
+        </p>
+      </form>
+    )
+  }
+  <ol class="rejilla" aria-label={etiqueta} data-rejilla>
+    {juegos.map((j, i) => <TarjetaJuego j={j} prioridad={i < 6} grupos={j.wiki.filter((w) => idsGrupo.has(w))} />)}
+  </ol>
+  <p class="ninguno" data-ninguno hidden>{v.ninguno}</p>
+</div>
+
+<script>
+  import { iniciarJugados } from '../lib/jugados';
+  iniciarJugados();
+  const q = new URLSearchParams(location.search);
+  document.querySelectorAll<HTMLElement>('[data-estanteria-juegos]').forEach((caja, indice) => {
+    const form = caja.querySelector<HTMLFormElement>('[data-filtros]');
+    const rejilla = caja.querySelector<HTMLElement>('[data-rejilla]')!;
+    if (!form) return;
+    const tarjetas = [...rejilla.querySelectorAll<HTMLElement>('[data-juego]')];
+    const contador = form.querySelector<HTMLElement>('[data-contador]')!;
+    const ninguno = caja.querySelector<HTMLElement>('[data-ninguno]')!;
+    const selects = [...form.querySelectorAll<HTMLSelectElement>('select[data-campo]')];
+    const orden = form.querySelector<HTMLSelectElement>('select[name="orden"]')!;
+    const aplicar = (guardar = true) => {
+      let n = 0;
+      for (const t of tarjetas) {
+        const ok = selects.every((s) => !s.value || (t.dataset[s.dataset.campo!] ?? '').split(' ').includes(s.value));
+        t.hidden = !ok;
+        if (ok) n++;
+      }
+      const o = orden.value;
+      const num = (t: HTMLElement, k: string) => Number(t.dataset[k] ?? 0);
+      rejilla.append(
+        ...[...tarjetas].sort((a, b) =>
+          o === 'nota' ? num(b, 'nota') - num(a, 'nota')
+          : o === 'titulo' ? (a.dataset.tituloOrden ?? '').localeCompare(b.dataset.tituloOrden ?? '')
+          : o === 'reciente' ? num(b, 'orden') - num(a, 'orden')
+          : num(a, 'orden') - num(b, 'orden'),
+        ),
+      );
+      contador.textContent = n === tarjetas.length ? contador.dataset.totalTexto! : contador.dataset.plantilla!.replace('{n}', String(n));
+      ninguno.hidden = n > 0;
+      // Solo la primera estantería de la página guarda los filtros en la dirección
+      if (guardar && indice === 0) {
+        const p = new URLSearchParams();
+        for (const s of [...selects, orden]) if (s.value && !(s === orden && s.value === 'salida')) p.set(s.name, s.value);
+        history.replaceState(null, '', p.size ? `?${p}` : location.pathname);
+      }
+    };
+    if (indice === 0) {
+      for (const s of [...selects, orden]) {
+        const valor = q.get(s.name);
+        if (valor && [...s.options].some((x) => x.value === valor)) s.value = valor;
+      }
+    }
+    form.addEventListener('change', () => aplicar());
+    form.addEventListener('submit', (e) => e.preventDefault());
+    if (indice === 0 && q.size) aplicar(false);
+  });
+</script>
+
+<style>
+  .filtros {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 16px;
+    align-items: end;
+    margin: 18px 0 24px;
+  }
+  .filtros label {
+    display: grid;
+    gap: 4px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--txt-2);
+  }
+  select {
+    font: inherit;
+    font-size: 0.95rem;
+    padding: 7px 10px;
+    border-radius: var(--radio-s);
+    border: 1px solid var(--borde);
+    background: var(--sup);
+    color: var(--txt);
+    max-width: 14em;
+  }
+  .contador {
+    margin: 0 0 8px auto;
+    font-size: 0.9rem;
+    color: var(--txt-2);
+  }
+  .rejilla {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 26px 18px;
+  }
+  .rejilla :global([hidden]) {
+    display: none;
+  }
+  .ninguno {
+    color: var(--txt-2);
+  }
+</style>

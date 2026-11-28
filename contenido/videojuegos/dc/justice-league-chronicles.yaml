@@ -1,0 +1,16 @@
+titulo: "Justice League: Chronicles"
+universo: dc
+igdb: 6485
+anio: 2003
+saga: liga-justicia
+sinopsis: "Plataformas para Game Boy Advance basado en la serie de la Liga de la Justicia: tres fases, cada una con una pareja de héroes (Linterna Verde y Flash, Batman y Chica Halcón, Superman y Wonder Woman)."
+sinopsisEn: "A Game Boy Advance platformer based on the Justice League series: three stages, each with a pair of heroes (Green Lantern and the Flash, Batman and Hawkgirl, Superman and Wonder Woman)."
+personajes:
+  - batman
+  - flash
+  - hawkgirl
+  - linterna-verde
+  - superman
+  - wonder-woman
+wiki:
+  - liga-de-la-justicia

@@ -1,0 +1,13 @@
+titulo: Batman
+universo: dc
+igdb: 14288
+anio: 1989
+saga: batman-clasicos
+sinopsis: "El juego de Ocean de la película de Tim Burton: plataformas en la fábrica química, Batmóvil y Batplano por las calles de Gotham y un enfrentamiento final con el Joker en la catedral."
+sinopsisEn: "Ocean’s game of Tim Burton’s film: platforming in the chemical plant, the Batmobile and Batwing through Gotham’s streets, and a final showdown with the Joker in the cathedral."
+personajes:
+  - batman
+  - joker
+wiki:
+  - gotham
+  - batmovil

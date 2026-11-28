@@ -1,0 +1,12 @@
+titulo: "Batman: Toxic Chill"
+universo: dc
+igdb: 69699
+anio: 2003
+saga: batman-clasicos
+sinopsis: Aventura educativa de point and click en la que Batman y Robin frenan al Acertijo y a Mr. Frío resolviendo puzles de razonamiento.
+sinopsisEn: An educational point-and-click adventure in which Batman and Robin stop the Riddler and Mr. Freeze by solving reasoning puzzles.
+personajes:
+  - batman
+  - enigma
+  - mr-frio
+  - robin

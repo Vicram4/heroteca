@@ -1,0 +1,13 @@
+titulo: "X-Men: Destiny"
+universo: marvel
+igdb: 5302
+anio: 2011
+saga: x-men
+sinopsis: "Rol y acción escrito por Mike Carey: creas un joven mutante, eliges entre la Patrulla-X y la Hermandad tras la muerte del Profesor X, y combinas poderes de héroes famosos."
+sinopsisEn: "An action RPG written by Mike Carey: you create a young mutant, choose between the X-Men and the Brotherhood after Professor X’s death, and mix powers from famous heroes."
+personajes:
+  - profesor-x
+  - magneto
+wiki:
+  - x-men
+  - hermandad-de-mutantes

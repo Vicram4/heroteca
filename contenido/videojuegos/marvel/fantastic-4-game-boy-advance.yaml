@@ -1,0 +1,15 @@
+titulo: Fantastic 4 (Game Boy Advance)
+universo: marvel
+igdb: 209250
+anio: 2005
+saga: fantastic-four
+sinopsis: "El juego de la película de 2005 en Game Boy Advance, con vista isométrica: los Cuatro Fantásticos combinan sus poderes contra el Doctor Muerte."
+sinopsisEn: "The 2005 film’s game on the Game Boy Advance, with an isometric view: the Fantastic Four combine their powers against Doctor Doom."
+personajes:
+  - mr-fantastico
+  - mujer-invisible
+  - antorcha-humana
+  - la-cosa
+  - doctor-doom
+wiki:
+  - cuatro-fantasticos

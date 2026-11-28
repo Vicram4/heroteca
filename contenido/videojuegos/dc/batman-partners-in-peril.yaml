@@ -1,0 +1,10 @@
+titulo: "Batman: Partners in Peril"
+universo: dc
+igdb: 69677
+anio: 1996
+saga: batman-clasicos
+sinopsis: Aventura interactiva para PC basada en la serie de animación de Batman, en la que Batman y Robin trabajan juntos para resolver un caso.
+sinopsisEn: An interactive PC adventure based on the Batman animated series, in which Batman and Robin team up to crack a case.
+personajes:
+  - batman
+  - robin

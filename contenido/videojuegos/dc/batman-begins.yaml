@@ -1,0 +1,14 @@
+titulo: Batman Begins
+universo: dc
+igdb: 3063
+anio: 2005
+saga: batman-clasicos
+sinopsis: "El juego de la película de Christopher Nolan: Bruce Wayne aprende a usar el miedo como arma, con sigilo, combate y fases al volante del Tumbler. Pone voz el reparto de la película."
+sinopsisEn: "The game of Christopher Nolan’s film: Bruce Wayne learns to use fear as a weapon, with stealth, combat and stages driving the Tumbler. The film’s cast provide the voices."
+personajes:
+  - batman
+  - espantapajaros
+  - ras-al-ghul
+wiki:
+  - gotham
+  - liga-de-asesinos

@@ -1,0 +1,17 @@
+titulo: "LEGO Marvel Super Heroes: Universe in Peril"
+universo: marvel
+igdb: 47966
+anio: 2013
+saga: lego-marvel
+sinopsis: "La versión para portátiles y móviles de LEGO Marvel Super Heroes, con niveles propios: los héroes frenan al Doctor Muerte y a Loki, que buscan los fragmentos de la tabla de Silver Surfer."
+sinopsisEn: "The handheld and mobile version of LEGO Marvel Super Heroes, with its own levels: the heroes stop Doctor Doom and Loki, who are after the pieces of the Silver Surfer’s board."
+personajes:
+  - doctor-doom
+  - loki
+  - iron-man
+  - spider-man
+  - hulk
+  - capitan-america
+  - silver-surfer
+wiki:
+  - vengadores

@@ -6,8 +6,12 @@ import { textos } from '../i18n';
 interface Props {
   j: Juego;
   prioridad?: boolean;
+  /** Grupos (entradas de la Wiki de tipo equipo) para el filtro */
+  grupos?: string[];
 }
-const { j, prioridad = false } = Astro.props;
+const { j, prioridad = false, grupos = [] } = Astro.props;
+// Orden por salida: fecha exacta si la hay; los que no tienen año, al final
+const orden = j.fecha ? Number(j.fecha.replaceAll('-', '')) : j.anio ? j.anio * 10000 + 1231 : 99999999;
 const tx = textos(Astro.url);
 const url = `/${j.universo}/videojuegos/${j.id}/`;
 const decada = j.anio ? Math.floor(j.anio / 10) * 10 : '';
@@ -22,7 +26,10 @@ const resto = j.plataformas.length - visibles.length;
   data-familias={j.familias.join(' ')}
   data-decada={decada}
   data-saga={j.saga?.id ?? ''}
-  data-anio={j.anio ?? 9999}
+  data-orden={orden}
+  data-universo={j.universo}
+  data-personajes={j.personajes.join(' ')}
+  data-grupos={grupos.join(' ')}
   data-nota={j.nota ?? 0}
   data-titulo-orden={j.titulo.toLowerCase().replace(/^(marvel[’']s|the|lego)\s+/i, '')}
 >

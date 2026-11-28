@@ -1,0 +1,15 @@
+titulo: X-Men
+universo: marvel
+igdb: 4531
+anio: 1993
+saga: x-men
+sinopsis: "Acción lateral para Mega Drive basada en los cómics: Gambito, Rondador Nocturno, Lobezno o Cíclope, con la ayuda de otros X-Men, recorren la Sala de Peligro saboteada por Magneto."
+sinopsisEn: "Side-scrolling Mega Drive action based on the comics: Gambit, Nightcrawler, Wolverine or Cyclops, helped by other X-Men, fight through a Danger Room sabotaged by Magneto."
+personajes:
+  - ciclope
+  - lobezno
+  - magneto
+wiki:
+  - x-men
+noRelacionar:
+  - x-men-la-serie-animada

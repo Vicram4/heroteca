@@ -1,0 +1,82 @@
+---
+import { conIdiomas } from '../../i18n';
+export function getStaticPaths() {
+  return conIdiomas([{ params: { videojuegos: 'videojuegos' } }], () => ({ videojuegos: 'video-games' }));
+}
+/** Todos los videojuegos de Marvel y DC juntos, con filtros por universo, plataforma, década, saga, personaje y grupo. */
+import Base from '../../layouts/Base.astro';
+import EstanteriaJuegos from '../../components/EstanteriaJuegos.astro';
+import TarjetaJuego from '../../components/TarjetaJuego.astro';
+import { universosActivos } from '../../lib/datos';
+import { todosLosJuegos } from '../../lib/videojuegos';
+import { textos, idiomaDe } from '../../i18n';
+const tx = textos(Astro.url);
+const idioma = idiomaDe(Astro.url);
+const v = tx.videojuegos;
+const activos = new Set((await universosActivos()).map((u) => u.id));
+const todos = (await todosLosJuegos(idioma)).filter((j) => activos.has(j.universo));
+const publicados = todos.filter((j) => !j.proximamente);
+const proximos = todos.filter((j) => j.proximamente);
+---
+
+<Base
+  titulo={v.tituloSeoGeneral}
+  descripcion={v.descripcionGeneral(publicados.length)}
+  migas={[{ nombre: 'Heroteca', url: '/' }, { nombre: v.titulo, url: '/videojuegos/' }]}
+  datos={{ '@context': 'https://schema.org', '@type': 'ItemList', name: v.tituloGeneral, numberOfItems: publicados.length }}
+>
+  <div class="contenedor pagina-juegos">
+    <header class="cab">
+      <h1>{v.tituloGeneral}</h1>
+      <p>{v.introGeneral(publicados.length)}</p>
+      <p class="jugados" data-jugados data-ids={publicados.map((j) => j.id).join(' ')} data-plantilla={v.jugados(-1, -2).replace('-1', '{n}').replace('-2', '{total}')} hidden></p>
+    </header>
+    <EstanteriaJuegos juegos={publicados} filtros={['universo', 'familia', 'decada', 'saga', 'personaje', 'grupo']} etiqueta={v.tituloGeneral} />
+    {
+      proximos.length > 0 && (
+        <section class="proximos" aria-labelledby="t-proximos">
+          <h2 id="t-proximos">{v.proximos}</h2>
+          <p>{v.proximosIntro}</p>
+          <ol class="rejilla">{proximos.map((j) => <TarjetaJuego j={j} />)}</ol>
+        </section>
+      )
+    }
+    <p class="fuente">{v.fuente}</p>
+  </div>
+</Base>
+
+<style>
+  .pagina-juegos {
+    padding-bottom: 48px;
+  }
+  .cab {
+    padding-top: clamp(20px, 4vw, 36px);
+  }
+  .cab p {
+    max-width: 70ch;
+    color: var(--txt-2);
+  }
+  .jugados {
+    font-weight: 700;
+    color: var(--visto-txt) !important;
+  }
+  .proximos {
+    margin-top: 48px;
+  }
+  .proximos > p {
+    color: var(--txt-2);
+  }
+  .rejilla {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 26px 18px;
+  }
+  .fuente {
+    margin-top: 36px;
+    font-size: 0.82rem;
+    color: var(--txt-2);
+  }
+</style>

@@ -1,0 +1,13 @@
+titulo: Superman
+universo: dc
+igdb: 68440
+anio: 1987
+saga: superman
+sinopsis: "La primera aventura de Superman en NES: Clark Kent recorre Metrópolis buscando pistas y se transforma en Superman para enfrentarse a los villanos de la ciudad."
+sinopsisEn: "Superman’s first NES adventure: Clark Kent searches Metropolis for clues and changes into Superman to fight the city’s villains."
+personajes:
+  - superman
+wiki:
+  - metropolis
+noRelacionar:
+  - superman-1988

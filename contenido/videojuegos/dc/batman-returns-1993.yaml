@@ -1,0 +1,13 @@
+titulo: Batman Returns
+universo: dc
+igdb: 121242
+anio: 1993
+saga: batman-clasicos
+sinopsis: "El beat ’em up de Konami de Batman vuelve, en Super Nintendo: siete escenas de la película de Burton contra el Pingüino, Catwoman y la banda del Triángulo Rojo."
+sinopsisEn: "Konami’s Batman Returns beat ’em up for the Super Nintendo: seven scenes from Burton’s film against the Penguin, Catwoman and the Red Triangle Gang."
+personajes:
+  - batman
+  - pinguino
+  - catwoman
+wiki:
+  - gotham

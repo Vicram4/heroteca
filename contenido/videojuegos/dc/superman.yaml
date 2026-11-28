@@ -1,0 +1,12 @@
+titulo: Superman
+universo: dc
+igdb: 18711
+anio: 1979
+saga: superman
+sinopsis: "Uno de los primeros juegos con licencia de la historia: en Atari 2600, Superman tiene que reconstruir el puente de Metrópolis y meter en la cárcel a Lex Luthor y a sus secuaces, recorriendo la ciudad pantalla a pantalla."
+sinopsisEn: "One of the first licensed video games ever: on the Atari 2600, Superman must rebuild Metropolis’s bridge and jail Lex Luthor and his henchmen, travelling the city screen by screen."
+personajes:
+  - superman
+  - lex-luthor
+wiki:
+  - metropolis

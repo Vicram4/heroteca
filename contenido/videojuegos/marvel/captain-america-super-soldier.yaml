@@ -1,0 +1,12 @@
+titulo: "Captain America: Super Soldier"
+universo: marvel
+igdb: 4745
+anio: 2011
+sinopsis: "Acompaña a la primera película del Capitán América: Steve Rogers asalta un castillo de Hydra usando su escudo para atacar, rebotar disparos y resolver puzles."
+sinopsisEn: "A companion to the first Captain America film: Steve Rogers storms a Hydra castle using his shield to attack, deflect fire and solve puzzles."
+personajes:
+  - capitan-america
+  - red-skull
+  - arnim-zola
+wiki:
+  - hydra

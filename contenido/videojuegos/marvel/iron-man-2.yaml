@@ -1,0 +1,11 @@
+titulo: Iron Man 2
+universo: marvel
+igdb: 4936
+anio: 2010
+saga: iron-man
+sinopsis: "Secuela de la película con historia original de Matt Fraction: Iron Man y Máquina de Guerra, con las voces de Don Cheadle y Samuel L. Jackson."
+sinopsisEn: "A sequel to the film with an original story by Matt Fraction: Iron Man and War Machine, with Don Cheadle and Samuel L. Jackson voicing their roles."
+personajes:
+  - iron-man
+  - maquina-de-guerra
+  - nick-fury

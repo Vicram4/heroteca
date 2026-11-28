@@ -1,0 +1,15 @@
+titulo: Fantastic 4
+universo: marvel
+igdb: 3914
+anio: 2005
+saga: fantastic-four
+sinopsis: "El juego de la película de 2005: Mr. Fantástico, la Mujer Invisible, la Antorcha Humana y la Cosa combinan sus poderes, solos o en cooperativo, contra el Doctor Muerte."
+sinopsisEn: "The game of the 2005 film: Mister Fantastic, the Invisible Woman, the Human Torch and the Thing combine their powers, solo or in co-op, against Doctor Doom."
+personajes:
+  - mr-fantastico
+  - mujer-invisible
+  - antorcha-humana
+  - la-cosa
+  - doctor-doom
+wiki:
+  - cuatro-fantasticos

@@ -1,0 +1,16 @@
+titulo: "LEGO Batman: The Videogame (Nintendo DS)"
+universo: dc
+igdb: 259251
+anio: 2008
+saga: lego-dc
+sinopsis: "La versión de Nintendo DS de LEGO Batman, con niveles y personajes propios: Batman y Robin vuelven a encerrar a los villanos de Arkham."
+sinopsisEn: "The Nintendo DS version of LEGO Batman, with its own levels and characters: Batman and Robin round up Arkham’s villains again."
+personajes:
+  - batman
+  - robin
+  - joker
+  - pinguino
+  - enigma
+wiki:
+  - gotham
+  - arkham

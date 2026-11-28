@@ -1,0 +1,9 @@
+titulo: Spider-Man Cartoon Maker
+universo: marvel
+igdb: 63702
+anio: 1995
+saga: spider-man-clasicos
+sinopsis: Programa para crear dibujos animados sencillos con los personajes y escenarios de la serie de Spider-Man de 1994.
+sinopsisEn: Software for making simple cartoons with the characters and settings of the 1994 Spider-Man series.
+personajes:
+  - spider-man

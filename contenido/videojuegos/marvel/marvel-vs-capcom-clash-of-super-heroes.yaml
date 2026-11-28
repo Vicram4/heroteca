@@ -1,0 +1,15 @@
+titulo: "Marvel vs. Capcom: Clash of Super Heroes"
+universo: marvel
+igdb: 8246
+anio: 1998
+saga: marvel-vs-capcom
+sinopsis: Capcom amplía el cruce a todos sus personajes, de Mega Man a Strider, contra los héroes de Marvel. Introdujo los ayudantes que se llaman durante el combate.
+sinopsisEn: Capcom opens the crossover to its whole cast, from Mega Man to Strider, against Marvel’s heroes. It introduced assist characters called in mid-fight.
+personajes:
+  - lobezno
+  - capitan-america
+  - spider-man
+  - venom
+  - hulk
+wiki:
+  - x-men

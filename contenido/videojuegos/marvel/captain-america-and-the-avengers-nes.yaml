@@ -1,0 +1,14 @@
+titulo: Captain America and the Avengers (NES)
+universo: marvel
+igdb: 275027
+anio: 1991
+sinopsis: "Versión de NES muy distinta de la recreativa: plataformas y acción con el Capitán América y Ojo de Halcón contra Cráneo Rojo."
+sinopsisEn: "An NES version very different from the arcade game: action platforming with Captain America and Hawkeye against the Red Skull."
+personajes:
+  - capitan-america
+  - ojo-de-halcon
+  - iron-man
+  - vision
+  - red-skull
+wiki:
+  - vengadores

@@ -1,6 +1,6 @@
 ---
-/** Bloque «Videojuegos» de las páginas de personaje y de la Wiki: los juegos en los que sale. */
-import TarjetaJuego from './TarjetaJuego.astro';
+/** Bloque «Videojuegos» de las páginas de personaje y de grupo de la Wiki: sus juegos, con filtros si son muchos. */
+import EstanteriaJuegos from './EstanteriaJuegos.astro';
 import type { Juego } from '../lib/videojuegos';
 import { textos } from '../i18n';
 
@@ -8,18 +8,21 @@ interface Props {
   juegos: Juego[];
   /** Texto para lectores de pantalla («Juegos con Batman») */
   etiqueta: string;
+  /** En la página de un grupo también se filtra por personaje */
+  conPersonajes?: boolean;
 }
-const { juegos, etiqueta } = Astro.props;
+const { juegos, etiqueta, conPersonajes = false } = Astro.props;
 const tx = textos(Astro.url);
+const ordenados = [...juegos].sort((a, b) => Number(a.proximamente) - Number(b.proximamente));
 ---
 
 {
   juegos.length > 0 && (
     <section class="juegos-rel" aria-label={etiqueta}>
-      <h2>{tx.videojuegos.enPersonaje}</h2>
-      <ol>
-        {juegos.map((j) => <TarjetaJuego j={j} />)}
-      </ol>
+      <h2>
+        {tx.videojuegos.enPersonaje} <span class="n">{juegos.length}</span>
+      </h2>
+      <EstanteriaJuegos juegos={ordenados} filtros={conPersonajes ? ['familia', 'decada', 'saga', 'personaje'] : ['familia', 'decada', 'saga', 'grupo']} etiqueta={etiqueta} minimo={8} />
     </section>
   )
 }
@@ -28,12 +31,9 @@ const tx = textos(Astro.url);
   .juegos-rel {
     margin-top: 36px;
   }
-  ol {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
-    gap: 22px 16px;
+  .n {
+    font-size: 0.6em;
+    color: var(--txt-2);
+    vertical-align: middle;
   }
 </style>

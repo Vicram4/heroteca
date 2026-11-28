@@ -1,0 +1,14 @@
+titulo: The Batman
+universo: dc
+igdb: 84447
+anio: 2004
+saga: batman-clasicos
+sinopsis: "Juego para enchufar a la tele basado en la serie animada The Batman: veinticinco misiones con artilugios y vehículos contra el Joker, el Pingüino, Bane y Mr. Frío."
+sinopsisEn: "A plug-and-play TV game based on The Batman animated series: twenty-five missions with gadgets and vehicles against the Joker, the Penguin, Bane and Mr. Freeze."
+personajes:
+  - bane
+  - batman
+  - joker
+  - pinguino
+wiki:
+  - gotham

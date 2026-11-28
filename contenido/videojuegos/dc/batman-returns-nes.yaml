@@ -1,0 +1,14 @@
+titulo: Batman Returns (NES)
+universo: dc
+igdb: 121244
+anio: 1993
+saga: batman-clasicos
+sinopsis: La versión de Konami para NES, al estilo de Double Dragon, con dos fases de carreras en el Batmóvil.
+sinopsisEn: Konami’s NES version, Double Dragon-style, with two Batmobile racing stages.
+personajes:
+  - batman
+  - pinguino
+  - catwoman
+wiki:
+  - gotham
+  - batmovil

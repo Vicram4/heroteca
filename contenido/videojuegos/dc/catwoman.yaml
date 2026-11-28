@@ -1,0 +1,12 @@
+titulo: Catwoman
+universo: dc
+igdb: 67337
+anio: 1999
+sinopsis: "Catwoman protagoniza su propio juego de Game Boy Color: roba una calavera de cristal que Ra’s al Ghul quiere usar para destruir Gotham."
+sinopsisEn: "Catwoman stars in her own Game Boy Color game: she steals a crystal skull that Ra’s al Ghul wants to use to destroy Gotham."
+personajes:
+  - catwoman
+  - ras-al-ghul
+  - talia-al-ghul
+wiki:
+  - gotham

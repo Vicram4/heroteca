@@ -1,0 +1,12 @@
+titulo: The Punisher
+universo: marvel
+igdb: 19768
+anio: 1993
+sinopsis: "Beat ’em up recreativo de Capcom: el Castigador y Nick Fury van a por Kingpin y su organización, con armas de todo tipo y presentación de cómic."
+sinopsisEn: "A Capcom arcade beat ’em up: the Punisher and Nick Fury go after the Kingpin and his organisation, with all kinds of weapons and a comic-book presentation."
+personajes:
+  - kingpin
+  - nick-fury
+  - punisher
+wiki:
+  - shield

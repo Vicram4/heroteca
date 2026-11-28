@@ -1,0 +1,15 @@
+titulo: The Adventures of Batman & Robin
+universo: dc
+igdb: 234834
+anio: 1995
+saga: batman-clasicos
+sinopsis: "Versión de Mega Drive de Las aventuras de Batman y Robin: un run ’n’ gun en el que el dúo frena a Mr. Frío, que ha liberado al Joker, Dos Caras y el Sombrerero Loco."
+sinopsisEn: "The Mega Drive Adventures of Batman & Robin: a run ’n’ gun in which the duo stop Mr. Freeze, who has freed the Joker, Two-Face and the Mad Hatter."
+personajes:
+  - batman
+  - dos-caras
+  - joker
+  - mr-frio
+  - robin
+wiki:
+  - gotham

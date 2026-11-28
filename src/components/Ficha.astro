@@ -19,6 +19,8 @@ import { entradasDeTitulo } from '../lib/wiki';
 import { parecidosDe } from '../lib/parecidos';
 import { antesDespues } from '../lib/antesDespues';
 import { esNueva } from '../lib/novedades';
+import TarjetaJuego from './TarjetaJuego.astro';
+import { juegosDeTitulo } from '../lib/videojuegos';
 import { textos, idiomaDe, nombreTipo, LOCALE } from '../i18n';
 
 interface Props {
@@ -94,6 +96,7 @@ for (const s of misSagas.filter((s) => s.data.tipo === 'trilogia')) {
   if (antes || despues) sagasVecinas.push(s.data.nombre);
 }
 const refs = (lista: { id: string }[]) => lista.map((r) => buscarTitulo(r.id)).filter((x): x is Titulo => Boolean(x));
+const juegos = await juegosDeTitulo(t.id, idioma);
 const enWiki = (await entradasDeTitulo(t.id, idioma)).map((e) => entradaWikiLoc(e, idioma));
 const verAntes = refs(d.conexiones.verAntes);
 const verDespues = refs(d.conexiones.verDespues);
@@ -442,6 +445,15 @@ const acentoTipo = d.tipo === 'pelicula' ? 'oro' : d.tipo === 'serie' ? 'plata' 
       }
 
       {
+        juegos.length > 0 && (
+          <section class="panel" aria-labelledby="titulo-juegos">
+            <h2 class="h-panel" id="titulo-juegos">{tx.videojuegos.enFicha}</h2>
+            <ol class="juegos">{juegos.map((j) => <TarjetaJuego j={j} />)}</ol>
+          </section>
+        )
+      }
+
+      {
         enWiki.length > 0 && (
           <section class="panel">
             <h2 class="h-panel">{tx.wiki.relacionadas}</h2>
@@ -509,6 +521,14 @@ const acentoTipo = d.tipo === 'pelicula' ? 'oro' : d.tipo === 'serie' ? 'plata' 
 
 
 <style>
+  .juegos {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 18px 14px;
+  }
   .ficha {
     position: relative;
     padding-top: clamp(18px, 3vw, 30px);

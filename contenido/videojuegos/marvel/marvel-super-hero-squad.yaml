@@ -1,0 +1,17 @@
+titulo: Marvel Super Hero Squad
+universo: marvel
+igdb: 4997
+anio: 2009
+saga: super-hero-squad
+sinopsis: "Beat ’em up para hasta cuatro jugadores basado en la serie Super Hero Squad: los héroes buscan los fragmentos de la Espada del Infinito antes que el Doctor Muerte."
+sinopsisEn: "A brawler for up to four players based on the Super Hero Squad series: the heroes hunt the pieces of the Infinity Sword before Doctor Doom."
+personajes:
+  - iron-man
+  - hulk
+  - thor
+  - lobezno
+  - silver-surfer
+  - falcon
+  - doctor-doom
+wiki:
+  - gemas-del-infinito

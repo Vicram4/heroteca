@@ -1,0 +1,12 @@
+titulo: The Amazing Spider-Man 2
+universo: marvel
+igdb: 4755
+anio: 2014
+saga: spider-man-clasicos
+sinopsis: "El juego de la película de Marc Webb: un Manhattan abierto en el que Spider-Man investiga el asesinato del tío Ben y se enfrenta a Kraven, Electro y Matanza."
+sinopsisEn: "The game of Marc Webb’s film: an open Manhattan where Spider-Man investigates Uncle Ben’s murder and faces Kraven, Electro and Carnage."
+personajes:
+  - spider-man
+  - kraven
+  - electro
+  - matanza

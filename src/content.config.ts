@@ -421,6 +421,10 @@ const videojuegos = defineCollection({
     wiki: z.array(reference('wiki')).default([]),
     /** Películas o series relacionadas de la colección. */
     titulos: z.array(reference('titulos')).default([]),
+    /** Ediciones (coleccionista, deluxe, remasters…) que IGDB no enlaza con el juego: sus ids de IGDB. Las enlazadas se encuentran solas. */
+    ediciones: z.array(z.number().int()).default([]),
+    /** Fichas que se emparejarían solas por el título pero no tienen nada que ver (ids de ficha). */
+    noRelacionar: z.array(z.string()).default([]),
     /** Id de la app en Steam si IGDB no lo trae (para el enlace y los precios). */
     steam: z.number().int().optional(),
     /** Plataformas que IGDB pone en otra edición (remasters…): ids de plataforma de IGDB (6 = PC, 167 = PS5…). */

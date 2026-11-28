@@ -1,0 +1,22 @@
+titulo: "Disney Infinity 2.0: Marvel Super Heroes"
+universo: marvel
+igdb: 17818
+anio: 2014
+sinopsis: "La segunda Disney Infinity, centrada en Marvel: con figuras reales activas aventuras escritas por Brian Michael Bendis con los Vengadores, Spider-Man y los Guardianes de la Galaxia."
+sinopsisEn: "The second Disney Infinity, centred on Marvel: real figures unlock adventures written by Brian Michael Bendis with the Avengers, Spider-Man and the Guardians of the Galaxy."
+personajes:
+  - iron-man
+  - capitan-america
+  - thor
+  - hulk
+  - viuda-negra
+  - ojo-de-halcon
+  - spider-man
+  - star-lord
+  - gamora
+  - rocket
+  - groot
+  - drax
+wiki:
+  - vengadores
+  - guardianes-de-la-galaxia

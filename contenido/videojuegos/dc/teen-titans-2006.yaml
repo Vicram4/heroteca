@@ -1,0 +1,15 @@
+titulo: Teen Titans
+universo: dc
+igdb: 4195
+anio: 2006
+saga: teen-titans
+sinopsis: "Beat ’em up para consolas basado en la serie de 2003 de los Jóvenes Titanes, con casi todas las voces originales: Robin, Starfire, Cyborg, Raven y Chico Bestia contra el Hermano Sangre."
+sinopsisEn: "A console beat ’em up based on the 2003 Teen Titans series, with most of the original voice cast: Robin, Starfire, Cyborg, Raven and Beast Boy against Brother Blood."
+personajes:
+  - robin
+  - starfire
+  - cyborg
+  - raven
+  - chico-bestia
+wiki:
+  - jovenes-titanes

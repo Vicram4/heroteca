@@ -1,0 +1,14 @@
+titulo: Captain America and the Avengers
+universo: marvel
+igdb: 7816
+anio: 1991
+sinopsis: "Recreativa de Data East: el Capitán América, Iron Man, Ojo de Halcón y Visión pelean contra Cráneo Rojo en un beat ’em up con disparos."
+sinopsisEn: "A Data East arcade game: Captain America, Iron Man, Hawkeye and the Vision fight the Red Skull in a brawler with shooting."
+personajes:
+  - capitan-america
+  - iron-man
+  - ojo-de-halcon
+  - vision
+  - red-skull
+wiki:
+  - vengadores

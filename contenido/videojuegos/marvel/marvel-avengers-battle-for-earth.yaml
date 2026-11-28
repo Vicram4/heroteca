@@ -1,0 +1,14 @@
+titulo: "Marvel Avengers: Battle for Earth"
+universo: marvel
+igdb: 5315
+anio: 2012
+sinopsis: "Basado en la saga Invasión secreta: veinte héroes y villanos de Marvel combaten a los Skrulls. Pensado para Kinect y la tableta de Wii U."
+sinopsisEn: "Based on the Secret Invasion saga: twenty Marvel heroes and villains fight the Skrulls. Designed for Kinect and the Wii U GamePad."
+personajes:
+  - capitan-america
+  - hulk
+  - iron-man
+  - thor
+wiki:
+  - vengadores
+  - skrulls

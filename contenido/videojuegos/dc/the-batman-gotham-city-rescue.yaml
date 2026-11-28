@@ -1,0 +1,14 @@
+titulo: "The Batman: Gotham City Rescue"
+universo: dc
+igdb: 70694
+anio: 2003
+saga: batman-clasicos
+sinopsis: "Juego educativo de lógica, ortografía y matemáticas: hay que rescatar al alcalde de Gotham de las garras del Joker, el Pingüino y Mr. Frío."
+sinopsisEn: "An educational logic, spelling and maths game: you must rescue Gotham’s mayor from the Joker, the Penguin and Mr. Freeze."
+personajes:
+  - batman
+  - joker
+  - mr-frio
+  - pinguino
+wiki:
+  - gotham

@@ -1,0 +1,13 @@
+titulo: The Adventures of Batman & Robin (Game Gear)
+universo: dc
+igdb: 45203
+anio: 1995
+saga: batman-clasicos
+sinopsis: "Juego propio para Game Gear basado en la serie animada: el Joker secuestra a Robin para atraer a Batman."
+sinopsisEn: "A Game Gear game of its own based on the animated series: the Joker kidnaps Robin to lure Batman."
+personajes:
+  - batman
+  - robin
+  - joker
+wiki:
+  - gotham

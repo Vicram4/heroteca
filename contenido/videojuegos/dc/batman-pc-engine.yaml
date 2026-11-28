@@ -1,0 +1,12 @@
+titulo: Batman (PC Engine)
+universo: dc
+igdb: 131462
+anio: 1990
+saga: batman-clasicos
+sinopsis: "Juego de Sunsoft para PC Engine, publicado solo en Japón: un laberinto de acción en el que Batman frustra los planes del Joker."
+sinopsisEn: "A Japan-only Sunsoft game for the PC Engine: a maze action game in which Batman foils the Joker’s plans."
+personajes:
+  - batman
+  - joker
+wiki:
+  - gotham

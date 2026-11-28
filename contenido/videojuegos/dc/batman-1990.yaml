@@ -1,0 +1,13 @@
+titulo: Batman
+universo: dc
+igdb: 164313
+anio: 1990
+saga: batman-clasicos
+sinopsis: "Recreativa de Atari Games basada en la película de 1989: beat ’em up de desarrollo lateral con fases al volante del Batmóvil y del Batplano y voces de Michael Keaton y Jack Nicholson."
+sinopsisEn: "An Atari Games arcade game based on the 1989 film: a side-scrolling beat ’em up with stages driving the Batmobile and Batwing, and voice clips of Michael Keaton and Jack Nicholson."
+personajes:
+  - batman
+  - joker
+wiki:
+  - gotham
+  - batmovil

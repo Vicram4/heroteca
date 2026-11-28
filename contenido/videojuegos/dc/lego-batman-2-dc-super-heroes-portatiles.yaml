@@ -1,0 +1,16 @@
+titulo: "LEGO Batman 2: DC Super Heroes (portátiles)"
+tituloEn: "LEGO Batman 2: DC Super Heroes (handheld)"
+universo: dc
+igdb: 196417
+anio: 2012
+saga: lego-dc
+sinopsis: "La versión para portátiles y móviles de LEGO Batman 2, con la misma historia: Batman y Robin se alían con Superman y la Liga contra Lex Luthor y el Joker."
+sinopsisEn: "The handheld and mobile version of LEGO Batman 2, with the same story: Batman and Robin team up with Superman and the League against Lex Luthor and the Joker."
+personajes:
+  - batman
+  - robin
+  - superman
+  - lex-luthor
+  - joker
+wiki:
+  - liga-de-la-justicia

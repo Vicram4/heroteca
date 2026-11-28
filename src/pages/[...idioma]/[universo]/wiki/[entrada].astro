@@ -96,7 +96,7 @@ const relacionadas = (await entradasWikiDe(universo.id, idioma)).filter((x) => i
       )
     }
 
-    <JuegosRelacionados juegos={juegos} etiqueta={tx.videojuegos.enPersonajeTexto(e.data.nombre)} />
+    <JuegosRelacionados juegos={juegos} etiqueta={tx.videojuegos.enPersonajeTexto(e.data.nombre)} conPersonajes />
     <FuentesWiki fuentes={e.data.fuentes} />
   </div>
 </Base>

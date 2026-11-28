@@ -1,0 +1,15 @@
+titulo: Fantastic Four
+universo: marvel
+igdb: 136849
+anio: 1997
+saga: fantastic-four
+sinopsis: Beat ’em up para PlayStation con Mr. Fantástico, la Mujer Invisible, la Antorcha Humana, la Cosa y She-Hulk.
+sinopsisEn: A PlayStation beat ’em up with Mister Fantastic, the Invisible Woman, the Human Torch, the Thing and She-Hulk.
+personajes:
+  - mr-fantastico
+  - mujer-invisible
+  - antorcha-humana
+  - la-cosa
+  - she-hulk
+wiki:
+  - cuatro-fantasticos

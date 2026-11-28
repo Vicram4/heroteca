@@ -1,0 +1,10 @@
+titulo: Spider-Man
+universo: marvel
+igdb: 3325
+anio: 1982
+saga: spider-man-clasicos
+sinopsis: "El primer videojuego de Spider-Man y de un personaje de Marvel: en Atari 2600, Spider-Man trepa un rascacielos para desactivar las bombas del Duende Verde."
+sinopsisEn: "The first Spider-Man video game and the first based on a Marvel character: on the Atari 2600, Spider-Man climbs a skyscraper to defuse the Green Goblin’s bombs."
+personajes:
+  - spider-man
+  - duende-verde

@@ -87,8 +87,11 @@ La web convierte ese archivo en algo navegable y respeta **su propia organizaci�
 - **Bilingüe (español e inglés)**: interfaz, datos (títulos, sinopsis, capítulos y carteles en inglés) y direcciones
   traducidas (`/en/marvel/captain-america-the-first-avenger/`), con `hreflang` para los buscadores.
 - **Spoilers ocultos** hasta pulsarlos, aviso de escenas post-créditos y "ver antes / ver después".
-- **Videojuegos**: 58 juegos imprescindibles de Marvel y DC (y 3 anunciados en Próximamente) en una pestaña de cada
-  universo, con filtros por plataforma, década y saga. Cada ficha tiene sinopsis propia, plataformas, estudio, valoración,
+- **Videojuegos**: unos 400 juegos de Marvel y DC, de 1979 a hoy (y los anunciados, también en Próximamente), en una
+  página general (`/videojuegos/`) y en una pestaña de cada universo, con filtros por universo, plataforma, década, saga,
+  personaje y grupo. Cada personaje y cada grupo de la Wiki tienen sus juegos (con filtros si son muchos), y las películas
+  y series enlazan con los juegos basados en ellas. Cada ficha tiene tráiler (si existe) y sus ediciones especiales:
+  coleccionista, deluxe, del año, remasterizadas… Cada ficha tiene sinopsis propia, plataformas, estudio, valoración,
   tráiler, capturas, personajes enlazados y **dónde jugar hoy**: precios de PC en tiendas oficiales (IsThereAnyDeal, en euros
   o dólares según el idioma) y enlaces a PlayStation Store, Xbox y eShop. Se puede marcar cada juego como «jugado». Los datos
   vienen de IGDB y se actualizan cada semana. El hueco para enlaces de afiliado está preparado, pero apagado.

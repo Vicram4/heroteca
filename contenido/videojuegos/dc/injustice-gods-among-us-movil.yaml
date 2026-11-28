@@ -1,0 +1,15 @@
+titulo: "Injustice: Gods Among Us (móvil)"
+tituloEn: "Injustice: Gods Among Us (mobile)"
+universo: dc
+igdb: 77354
+anio: 2013
+saga: injustice
+sinopsis: "Juego de lucha y colección para móviles, distinto del de consola: formas equipos de tres luchadores de DC. Desbloqueaba extras en las consolas."
+sinopsisEn: "A mobile fighting and collecting game, separate from the console one: build three-fighter DC teams. It unlocked extras in the console versions."
+personajes:
+  - superman
+  - batman
+  - wonder-woman
+  - joker
+wiki:
+  - liga-de-la-justicia

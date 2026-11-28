@@ -1,0 +1,17 @@
+titulo: "Marvel Pinball: Epic Collection Vol. 1"
+universo: marvel
+igdb: 42902
+anio: 2016
+saga: pinball-marvel
+sinopsis: "Recopilación de mesas de pinball de Marvel de Zen Studios: Spider-Man, Doctor Strange, Iron Man, Blade, Civil War, Venom y más."
+sinopsisEn: "A collection of Zen Studios Marvel pinball tables: Spider-Man, Doctor Strange, Iron Man, Blade, Civil War, Venom and more."
+personajes:
+  - spider-man
+  - doctor-strange
+  - iron-man
+  - blade
+  - hulk
+  - ant-man
+  - venom
+wiki:
+  - vengadores

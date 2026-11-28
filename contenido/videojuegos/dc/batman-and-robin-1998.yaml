@@ -1,0 +1,16 @@
+titulo: Batman & Robin
+universo: dc
+igdb: 79820
+anio: 1998
+saga: batman-clasicos
+sinopsis: "El juego de la película de 1997 para PlayStation: como Batman, Robin o Batgirl, recorres Gotham investigando para frustrar los planes de Mr. Frío, Hiedra Venenosa y Bane."
+sinopsisEn: "The PlayStation game of the 1997 film: as Batman, Robin or Batgirl, you explore Gotham and investigate to foil Mr. Freeze, Poison Ivy and Bane."
+personajes:
+  - bane
+  - batgirl
+  - batman
+  - hiedra-venenosa
+  - mr-frio
+  - robin
+wiki:
+  - gotham

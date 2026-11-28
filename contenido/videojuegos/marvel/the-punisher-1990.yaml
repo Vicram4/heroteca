@@ -1,0 +1,11 @@
+titulo: The Punisher
+universo: marvel
+igdb: 75883
+anio: 1990
+sinopsis: "Shooter sobre raíles para NES: Frank Castle se abre paso entre los hombres de Kingpin."
+sinopsisEn: "An NES rail shooter: Frank Castle fights his way through the Kingpin’s men."
+personajes:
+  - punisher
+  - kingpin
+noRelacionar:
+  - the-punisher-1989

@@ -1,0 +1,13 @@
+titulo: Batman Returns (PC)
+universo: dc
+igdb: 121243
+anio: 1993
+saga: batman-clasicos
+sinopsis: "La versión de PC, muy distinta del resto: una aventura más que un juego de acción, con investigación por Gotham."
+sinopsisEn: "The PC version, very different from the rest: more of an adventure than an action game, investigating around Gotham."
+personajes:
+  - batman
+  - pinguino
+  - catwoman
+wiki:
+  - gotham

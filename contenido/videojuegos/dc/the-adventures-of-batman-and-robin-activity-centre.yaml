@@ -1,0 +1,13 @@
+titulo: "The Adventures of Batman & Robin: Activity Centre"
+universo: dc
+igdb: 127639
+anio: 1996
+saga: batman-clasicos
+sinopsis: "Programa educativo con juegos y puzles basado en la serie animada: la Batcueva, la mansión Wayne y las calles de Gotham."
+sinopsisEn: "Educational software with games and puzzles based on the animated series: the Batcave, Wayne Manor and Gotham’s streets."
+personajes:
+  - batman
+  - robin
+wiki:
+  - batcueva
+  - gotham

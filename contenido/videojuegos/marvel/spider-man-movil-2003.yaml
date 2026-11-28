@@ -1,0 +1,11 @@
+titulo: Spider-Man (móvil, 2003)
+tituloEn: Spider-Man (mobile, 2003)
+universo: marvel
+igdb: 403060
+anio: 2003
+saga: spider-man-clasicos
+sinopsis: "Juego de acción para móviles antiguos: el Duende Verde siembra el caos en la ciudad y Spider-Man tiene que detenerlo."
+sinopsisEn: "A feature-phone action game: the Green Goblin wreaks havoc on the city and Spider-Man must stop him."
+personajes:
+  - spider-man
+  - duende-verde

@@ -1,0 +1,13 @@
+titulo: Spider-Man 3
+universo: marvel
+igdb: 5178
+anio: 2007
+saga: spider-man-clasicos
+sinopsis: "El juego de la película de Sam Raimi: un Manhattan abierto con misiones de la historia, el traje negro del simbionte y villanos de los cómics que no salen en el film."
+sinopsisEn: "The game of Sam Raimi’s film: an open Manhattan with story missions, the black symbiote suit and comic villains who are not in the movie."
+personajes:
+  - spider-man
+  - venom
+  - duende-verde
+wiki:
+  - simbiontes

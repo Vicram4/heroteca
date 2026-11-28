@@ -1,0 +1,10 @@
+titulo: DC Heroes United
+universo: dc
+igdb: 323030
+anio: 2024
+sinopsis: "Roguelite de supervivencia contra hordas: Batman, Superman, Wonder Woman y otros héroes se enfrentan a oleadas de enemigos y a supervillanos de DC."
+sinopsisEn: "A horde-survival roguelite: Batman, Superman, Wonder Woman and other heroes face waves of enemies and DC super-villains."
+personajes:
+  - batman
+  - superman
+  - wonder-woman

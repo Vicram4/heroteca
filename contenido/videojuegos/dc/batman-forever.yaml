@@ -1,0 +1,14 @@
+titulo: Batman Forever
+universo: dc
+igdb: 7769
+anio: 1995
+saga: batman-clasicos
+sinopsis: Batman y Robin se enfrentan a Dos Caras y el Acertijo en este juego de lucha de la película de Joel Schumacher, con más de cien golpes y artilugios.
+sinopsisEn: Batman and Robin take on Two-Face and the Riddler in this fighting game of Joel Schumacher’s film, with more than a hundred moves and gadgets.
+personajes:
+  - batman
+  - dos-caras
+  - enigma
+  - robin
+wiki:
+  - gotham

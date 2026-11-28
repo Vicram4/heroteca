@@ -1,0 +1,12 @@
+titulo: "Batman: The Caped Crusader"
+universo: dc
+igdb: 12401
+anio: 1988
+saga: batman-clasicos
+sinopsis: "Secuela del Batman de Ocean: dos aventuras en viñetas, una contra el Pingüino y su ejército de pingüinos robot y otra contra el Joker, que ha secuestrado a Robin."
+sinopsisEn: "Sequel to Ocean’s Batman: two comic-panel adventures, one against the Penguin and his robot penguin army and one against the Joker, who has kidnapped Robin."
+personajes:
+  - batman
+  - pinguino
+  - joker
+  - robin

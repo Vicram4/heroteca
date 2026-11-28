@@ -1,0 +1,12 @@
+titulo: Batman Returns (Amiga)
+universo: dc
+igdb: 14289
+anio: 1993
+saga: batman-clasicos
+sinopsis: "Plataformas para Amiga basado libremente en la película: el ejército de payasos asesinos del Pingüino amenaza con hacerse con Gotham."
+sinopsisEn: "An Amiga platformer loosely based on the film: the Penguin’s army of killer clowns threatens to take over Gotham."
+personajes:
+  - batman
+  - pinguino
+wiki:
+  - gotham

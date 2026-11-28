@@ -1,0 +1,16 @@
+titulo: Marvel Future Fight
+universo: marvel
+igdb: 24598
+anio: 2015
+sinopsis: "Rol y acción para móviles con más de cien personajes: Nick Fury manda un aviso desde el futuro, donde una convergencia de realidades está destruyendo el mundo."
+sinopsisEn: "A mobile action RPG with more than a hundred characters: Nick Fury sends a warning from the future, where a convergence of realities is destroying the world."
+personajes:
+  - nick-fury
+  - spider-man
+wiki:
+  - x-men
+  - vengadores
+  - guardianes-de-la-galaxia
+  - shield
+  - inhumanos
+  - defensores

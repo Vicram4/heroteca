@@ -1,0 +1,12 @@
+titulo: "Batman: The Animated Series"
+universo: dc
+igdb: 7771
+anio: 1993
+saga: batman-clasicos
+sinopsis: Batman y Robin protagonizan cinco episodios originales de la mítica serie de animación en este plataformas de Konami para Game Boy.
+sinopsisEn: Batman and Robin star in five original episodes of the classic animated series in this Konami platformer for the Game Boy.
+personajes:
+  - batman
+  - robin
+wiki:
+  - gotham

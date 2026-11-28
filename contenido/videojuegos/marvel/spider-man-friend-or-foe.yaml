@@ -1,0 +1,12 @@
+titulo: "Spider-Man: Friend or Foe"
+universo: marvel
+igdb: 5180
+anio: 2007
+saga: spider-man-clasicos
+sinopsis: "Beat ’em up con humor: unos fragmentos de meteorito llevan a Spider-Man a formar equipo con héroes y antiguos villanos, como el Duende Verde o el Doctor Octopus, contra un enemigo común."
+sinopsisEn: "A comedic beat ’em up: meteor fragments lead Spider-Man to team up with heroes and former villains, such as the Green Goblin and Doctor Octopus, against a common foe."
+personajes:
+  - spider-man
+  - duende-verde
+  - doctor-octopus
+  - venom

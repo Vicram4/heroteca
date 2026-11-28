@@ -1,0 +1,13 @@
+titulo: Batman
+universo: dc
+igdb: 26457
+anio: 1986
+saga: batman-clasicos
+sinopsis: "El primer juego de Batman, de Ocean para ordenadores de 8 bits: una aventura en perspectiva isométrica en la que Batman recorre la Batcueva buscando las piezas del Batimóvil para rescatar a Robin."
+sinopsisEn: "The first Batman game, by Ocean for 8-bit computers: an isometric adventure in which Batman explores the Batcave for the pieces of the Batmobile to rescue Robin."
+personajes:
+  - batman
+  - robin
+wiki:
+  - batcueva
+  - batmovil

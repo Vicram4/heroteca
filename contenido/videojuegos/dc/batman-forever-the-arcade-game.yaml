@@ -1,0 +1,14 @@
+titulo: "Batman Forever: The Arcade Game"
+universo: dc
+igdb: 45202
+anio: 1996
+saga: batman-clasicos
+sinopsis: "Beat ’em up recreativo de la película: Batman y Robin reparten golpes por Gotham para frenar el plan del Acertijo y Dos Caras de robar los secretos de todos los ciudadanos."
+sinopsisEn: "An arcade beat ’em up of the film: Batman and Robin fight through Gotham to stop the Riddler and Two-Face’s plan to steal every citizen’s secrets."
+personajes:
+  - batman
+  - dos-caras
+  - enigma
+  - robin
+wiki:
+  - gotham

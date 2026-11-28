@@ -1,0 +1,15 @@
+titulo: Guardians of the Galaxy Pinball
+universo: marvel
+igdb: 83706
+anio: 2017
+saga: pinball-marvel
+sinopsis: Mesa de pinball con Star-Lord, Gamora, Drax, Rocket y Groot.
+sinopsisEn: A pinball table starring Star-Lord, Gamora, Drax, Rocket and Groot.
+personajes:
+  - star-lord
+  - gamora
+  - drax
+  - rocket
+  - groot
+wiki:
+  - guardianes-de-la-galaxia

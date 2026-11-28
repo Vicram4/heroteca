@@ -1,0 +1,15 @@
+titulo: "Pinball FX2: Marvel's Avengers - Age of Ultron"
+universo: marvel
+igdb: 20948
+anio: 2015
+saga: pinball-marvel
+sinopsis: "Mesa de pinball de Zen Studios basada en Vengadores: La era de Ultrón."
+sinopsisEn: "A Zen Studios pinball table based on Avengers: Age of Ultron."
+personajes:
+  - ultron
+  - iron-man
+  - capitan-america
+  - thor
+  - hulk
+wiki:
+  - vengadores

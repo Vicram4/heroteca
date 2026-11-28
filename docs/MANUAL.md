@@ -746,8 +746,27 @@ Las secciones, sagas y selecciones salen solas de los datos y de `src/config/gui
 
 ## Videojuegos
 
-Pestaña «Videojuegos» de cada universo (`/marvel/videojuegos/`, en inglés `/en/marvel/video-games/`) y una ficha por juego
-(`/marvel/videojuegos/<id>/`). La pestaña solo aparece si el universo tiene algún juego.
+Página general con Marvel y DC juntos (`/videojuegos/`, en inglés `/video-games/`, enlazada en el pie), pestaña
+«Videojuegos» de cada universo (`/marvel/videojuegos/`) y una ficha por juego (`/marvel/videojuegos/<id>/`). La pestaña
+solo aparece si el universo tiene algún juego.
+
+**Dónde salen los juegos** (todas las listas usan `src/components/EstanteriaJuegos.astro`, con los filtros que tengan
+sentido en cada sitio; solo aparecen las opciones con juegos, y personajes y grupos con al menos dos):
+- `/videojuegos/`: universo, plataforma, década, saga, personaje y grupo, y orden (salida, más recientes, nota, título).
+- Pestaña del universo: lo mismo sin universo.
+- Página de cada personaje: sus juegos (campo `personajes`), con filtros a partir de 8 juegos.
+- Página de cada grupo o entrada de la Wiki: sus juegos (campo `wiki`), también filtrables por personaje.
+- Fichas de películas y series: bloque «Videojuegos» con los juegos basados en ellas, y en la ficha del juego,
+  «Películas y series relacionadas». Se emparejan solos (mismo universo, mismo título en español o inglés y un año de
+  diferencia como mucho) y con el campo `titulos`. Si un emparejamiento automático es falso (una serie que se llama
+  igual que un juego), se quita con `noRelacionar: [id-de-la-ficha]` en el juego.
+- Los filtros quedan en la dirección: `/videojuegos/?personaje=batman&plataforma=nintendo`.
+
+**La lista completa** salió de IGDB (franquicias y colecciones de Marvel y DC, más búsqueda por nombre), quitando DLC,
+ediciones especiales, versiones idénticas para otra consola, maquinitas LCD, juegos de navegador, apps promocionales, cancelados,
+juegos de fans y los que solo coinciden en el nombre. Sí tienen ficha propia (con la plataforma en el título) las versiones
+que son otro juego, como las de portátil o móvil, y los juegos educativos. Las sinopsis son propias. Los personajes, los
+grupos y la saga se revisaron juego a juego. Para añadir un juego nuevo, crea su archivo con el id de IGDB y ejecuta la sincronización.
 
 **Cada juego** es un archivo `contenido/videojuegos/<universo>/<id>.yaml` con lo que escribimos nosotros:
 
@@ -757,6 +776,7 @@ universo: dc
 igdb: 500                 # id del juego en IGDB (sale en la dirección de su página en igdb.com, o búscalo con la API)
 steam: 35140              # opcional: app de Steam si la que se vende es otra edición (GOTY, Remastered…)
 masPlataformas: [6, 167]  # opcional: plataformas de IGDB que están en otra edición (6 = PC, 167 = PS5, 48 = PS4…)
+ediciones: [138949]       # opcional: ediciones que IGDB no enlaza con el juego (las enlazadas se encuentran solas)
 anio: 2009
 saga: arkham              # una de SAGAS_JUEGO en src/config/videojuegos.ts
 proximamente: true        # aún no ha salido: va aparte en la estantería y en Próximamente
@@ -768,7 +788,7 @@ personajes: [batman, joker]   # ids de personajes del mismo universo
 wiki: [arkham, gotham]        # ids de la Wiki
 ```
 
-**Lo demás** (portada, capturas, tráiler, plataformas, estudio, editora, género, valoración y precios) lo trae
+**Lo demás** (portada, capturas, tráiler, ediciones especiales, plataformas, estudio, editora, género, valoración y precios) lo trae
 `node scripts/sincronizar_videojuegos.mjs` a `datos/videojuegos.json`. Necesita en `.env` `TWITCH_CLIENT_ID` y
 `TWITCH_CLIENT_SECRET` (IGDB, desde dev.twitch.tv) e `ITAD_API_KEY` (IsThereAnyDeal). La tarea semanal de GitHub lo
 ejecuta si esos tres secretos están en Settings → Secrets and variables → Actions; si no, se lo salta.

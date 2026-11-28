@@ -30,6 +30,7 @@ interface Sincronizado {
   modos: string[];
   steam: number | null;
   precios: ({ itad?: string } & Partial<Record<'ES' | 'US', PreciosPais>>) | null;
+  ediciones?: { igdb: number; nombre: string; titulo: string; fecha: string | null; portada: string; plataformas: { id: number; nombre: string }[] }[];
 }
 const DATOS = sincronizado as unknown as { fecha: string; juegos: Record<string, Sincronizado> };
 
@@ -67,6 +68,8 @@ export interface Juego {
   steam?: number;
   precios?: PreciosPais & { itad?: string };
   igdbUrl?: string;
+  /** Ediciones especiales (coleccionista, deluxe, GOTY, remasters…) */
+  ediciones: { titulo: string; anio?: number; portada: string; plataformas: string[] }[];
 }
 
 export const VOTOS_MIN = 5;
@@ -136,6 +139,7 @@ export function juegoLoc(f: FichaJuego, idioma: Idioma): Juego {
     steam: s?.steam ?? undefined,
     precios: p ? { ...p, itad: s?.precios?.itad } : undefined,
     igdbUrl: s?.url,
+    ediciones: (s?.ediciones ?? []).map((e) => ({ titulo: e.titulo, anio: e.fecha ? Number(e.fecha.slice(0, 4)) : undefined, portada: e.portada, plataformas: e.plataformas.map((p) => plataformaDe(p).nombre) })),
   };
 }
 
@@ -167,4 +171,54 @@ export const fechaVideojuegos = () => new Date(`${DATOS.fecha}T00:00:00Z`);
 export function precioTexto(precio: number, moneda: string, idioma: Idioma) {
   if (precio === 0) return idioma === 'en' ? 'Free' : 'Gratis';
   return new Intl.NumberFormat(idioma === 'en' ? 'en-US' : 'es-ES', { style: 'currency', currency: moneda }).format(precio);
+}
+
+/* ------------------------------------------------------------------ */
+/* Películas y series relacionadas                                     */
+/* ------------------------------------------------------------------ */
+/**
+ * Fichas de la colección ligadas a cada juego: las que pone la ficha del juego (`titulos`) y, además, las que se
+ * emparejan solas: mismo universo, mismo título (en español o en inglés, sin «Marvel's» ni «The Official Game»)
+ * y estreno a un año como mucho de la salida del juego (los juegos de las películas).
+ */
+const normalizar = (t: string) =>
+  t
+    .toLowerCase()
+    .normalize('NFKD')
+    .replace(/[̀-ͯ]/g, '')
+    .replace(/^marvel['’]?s\s+/, '')
+    .replace(/[:\-–]\s*(the (official )?(video)?game|el videojuego)$/, '')
+    .replace(/\b(the )?(official )?(video)?game$/, '')
+    .replace(/[^a-z0-9]/g, '');
+
+let cacheRel: Promise<Map<string, string[]>> | undefined;
+/** id del juego → ids de fichas relacionadas */
+export function relacionesJuegos() {
+  cacheRel ??= (async () => {
+    const { todosLosTitulos } = await import('./datos');
+    const [es, en] = await Promise.all([todosLosTitulos('es'), todosLosTitulos('en')]);
+    const porClave = new Map<string, { id: string; anio: number }[]>();
+    for (const t of [...es, ...en]) {
+      if (t.d.temporada && t.d.temporada > 1) continue;
+      const k = `${t.universo}/${normalizar(t.d.titulo)}`;
+      const lista = porClave.get(k) ?? [];
+      if (!lista.some((x) => x.id === t.id)) lista.push({ id: t.id, anio: t.d.anio });
+      porClave.set(k, lista);
+    }
+    const rel = new Map<string, string[]>();
+    for (const f of await fichas()) {
+      const anio = f.data.anio;
+      const auto = anio ? (porClave.get(`${f.data.universo.id}/${normalizar(f.data.titulo)}`) ?? []).filter((t) => Math.abs(t.anio - anio) <= 1 && !f.data.noRelacionar.includes(t.id)).map((t) => t.id) : [];
+      const ids = [...new Set([...f.data.titulos.map((t) => t.id), ...auto])];
+      if (ids.length) rel.set(f.id, ids);
+    }
+    return rel;
+  })();
+  return cacheRel;
+}
+
+/** Juegos ligados a una ficha de película o serie. */
+export async function juegosDeTitulo(titulo: string, idioma: Idioma) {
+  const rel = await relacionesJuegos();
+  return (await todosLosJuegos(idioma)).filter((j) => rel.get(j.id)?.includes(titulo));
 }

@@ -1,0 +1,16 @@
+titulo: Marvel Super Heroes
+universo: marvel
+igdb: 27890
+anio: 1995
+saga: marvel-vs-capcom
+sinopsis: "Lucha de Capcom inspirada en El Guantelete del Infinito: cada combatiente usa las Gemas del Infinito para ganar velocidad, fuerza o poderes especiales."
+sinopsisEn: "Capcom fighting inspired by The Infinity Gauntlet: each fighter uses the Infinity Gems for speed, strength or special powers."
+personajes:
+  - capitan-america
+  - iron-man
+  - spider-man
+  - hulk
+  - lobezno
+  - thanos
+wiki:
+  - gemas-del-infinito
