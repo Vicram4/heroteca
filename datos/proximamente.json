@@ -68,37 +68,6 @@
    "universo": "dc"
   },
   {
-   "clave": "tv-323378-t2",
-   "en": {
-    "fondo": "/8AVRIbBxlsnul7kgirGCGY0YKbP.jpg",
-    "poster": "/nIrLpT0654SPwNXCXB89dPsF5fd.jpg",
-    "sinopsis": "Hosted by Frankey Smith and Tyler Coates, and joined by on-air comic correspondent Coy Jandreau, this biweekly podcast series takes a deep dive into the history of the iconic DC brand while charting the future of the DCU as DC Studios kicks off its ambitious cross-platform slate.",
-    "titulo": "DC Studios Showcase: The Official Podcast",
-    "trailer": "Gve-onKOZu4"
-   },
-   "episodio": 14,
-   "es": {
-    "fondo": "/8AVRIbBxlsnul7kgirGCGY0YKbP.jpg",
-    "poster": "/nIrLpT0654SPwNXCXB89dPsF5fd.jpg",
-    "sinopsis": "",
-    "titulo": "DC Studios Showcase: The Official Podcast",
-    "trailer": "Gve-onKOZu4"
-   },
-   "fecha": "2026-11-27",
-   "ficha": null,
-   "ruta": {
-    "en": "dc-studios-showcase-the-official-podcast-season-2",
-    "es": "dc-studios-showcase-the-official-podcast-temporada-2"
-   },
-   "temporada": 2,
-   "tipo": "serie",
-   "tmdb": {
-    "id": 323378,
-    "tipo": "tv"
-   },
-   "universo": "dc"
-  },
-  {
    "clave": "tv-231801-t1",
    "en": {
     "fondo": "/xe6wbOPKuSMOze4rl48NFWy8PNe.jpg",
@@ -190,6 +159,37 @@
     "tipo": "tv"
    },
    "universo": "marvel"
+  },
+  {
+   "clave": "tv-323378-t2",
+   "en": {
+    "fondo": "/8AVRIbBxlsnul7kgirGCGY0YKbP.jpg",
+    "poster": "/nIrLpT0654SPwNXCXB89dPsF5fd.jpg",
+    "sinopsis": "Hosted by Frankey Smith and Tyler Coates, and joined by on-air comic correspondent Coy Jandreau, this biweekly podcast series takes a deep dive into the history of the iconic DC brand while charting the future of the DCU as DC Studios kicks off its ambitious cross-platform slate.",
+    "titulo": "DC Studios Showcase: The Official Podcast",
+    "trailer": "Gve-onKOZu4"
+   },
+   "episodio": 15,
+   "es": {
+    "fondo": "/8AVRIbBxlsnul7kgirGCGY0YKbP.jpg",
+    "poster": "/nIrLpT0654SPwNXCXB89dPsF5fd.jpg",
+    "sinopsis": "",
+    "titulo": "DC Studios Showcase: The Official Podcast",
+    "trailer": "Gve-onKOZu4"
+   },
+   "fecha": "2026-12-11",
+   "ficha": null,
+   "ruta": {
+    "en": "dc-studios-showcase-the-official-podcast-season-2",
+    "es": "dc-studios-showcase-the-official-podcast-temporada-2"
+   },
+   "temporada": 2,
+   "tipo": "serie",
+   "tmdb": {
+    "id": 323378,
+    "tipo": "tv"
+   },
+   "universo": "dc"
   },
   {
    "clave": "movie-1389765",
@@ -333,7 +333,7 @@
    },
    "es": {
     "fondo": "/lX2TpAZxdIus6cnMCDBOrs96NBY.jpg",
-    "poster": "/4YdKfBsvEpRSq3BxAJL46xlAVZe.jpg",
+    "poster": "/ddGvmGaA2HSIEL9uqVCKcTMBQBE.jpg",
     "sinopsis": "Superman y Lex Luthor se ven obligados a trabajar juntos, hasta cierto punto, contra una amenaza mucho, mucho mayor cuando Brainiac pone sus ojos en la Tierra.",
     "titulo": "El Hombre del Mañana",
     "trailer": null
@@ -546,6 +546,6 @@
    "universo": "marvel"
   }
  ],
- "fecha": "2026-11-27",
+ "fecha": "2026-11-28",
  "fuente": "TMDB"
 }

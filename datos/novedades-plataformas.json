@@ -330,6 +330,18 @@
     "id": "watchmen",
     "modo": "plataforma",
     "plataforma": "fuboTV"
+   },
+   {
+    "fecha": "2026-11-28",
+    "id": "batman-y-robin",
+    "modo": "plataforma",
+    "plataforma": "fuboTV"
+   },
+   {
+    "fecha": "2026-11-28",
+    "id": "v-de-vendetta",
+    "modo": "plataforma",
+    "plataforma": "Tivify"
    }
   ],
   "salidas": [
@@ -704,6 +716,24 @@
     "id": "superman-ii-la-aventura-continua",
     "modo": "plataforma",
     "plataforma": "Tivify"
+   },
+   {
+    "fecha": "2026-11-28",
+    "id": "el-increible-hulk-2008",
+    "modo": "plataforma",
+    "plataforma": "fuboTV"
+   },
+   {
+    "fecha": "2026-11-28",
+    "id": "jonah-hex",
+    "modo": "plataforma",
+    "plataforma": "Tivify"
+   },
+   {
+    "fecha": "2026-11-28",
+    "id": "watchmen",
+    "modo": "plataforma",
+    "plataforma": "fuboTV"
    }
   ]
  },
@@ -1188,6 +1218,12 @@
     "id": "spider-man-brand-new-day",
     "modo": "digital",
     "plataforma": "Plex"
+   },
+   {
+    "fecha": "2026-11-28",
+    "id": "punisher-war-zone",
+    "modo": "plataforma",
+    "plataforma": "fuboTV"
    }
   ],
   "salidas": [
@@ -1622,6 +1658,12 @@
     "id": "the-king-s-man-la-primera-mision",
     "modo": "plataforma",
     "plataforma": "fuboTV"
+   },
+   {
+    "fecha": "2026-11-28",
+    "id": "escuadron-suicida-isekai",
+    "modo": "plataforma",
+    "plataforma": "The Roku Channel"
    }
   ]
  }
