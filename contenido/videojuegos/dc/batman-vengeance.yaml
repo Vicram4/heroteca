@@ -1,0 +1,16 @@
+titulo: "Batman: Vengeance"
+universo: dc
+igdb: 5740
+anio: 2001
+saga: batman-clasicos
+sinopsis: Ambientado en el mundo de The New Batman Adventures y con sus actores de doblaje originales. Una aparente muerte del Joker abre una investigación que lleva a Batman por media galería de villanos.
+sinopsisEn: Set in the world of The New Batman Adventures, with its original voice cast. The Joker’s apparent death opens an investigation that takes Batman through half his rogues’ gallery.
+personajes:
+  - batman
+  - joker
+  - harley-quinn
+  - mr-frio
+  - hiedra-venenosa
+  - james-gordon
+wiki:
+  - gotham

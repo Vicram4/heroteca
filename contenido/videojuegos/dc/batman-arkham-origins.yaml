@@ -1,0 +1,17 @@
+titulo: "Batman: Arkham Origins"
+universo: dc
+igdb: 2003
+anio: 2013
+saga: arkham
+sinopsis: Nochebuena en Gotham, años antes de Asylum. Máscara Negra pone precio a la cabeza de un Batman todavía joven y ocho asesinos acuden a cobrarlo; esa noche conocerá además al hombre que marcará su vida.
+sinopsisEn: Christmas Eve in Gotham, years before Asylum. Black Mask puts a bounty on a still-young Batman and eight assassins come to collect it; that night he will also meet the man who will define his life.
+personajes:
+  - batman
+  - joker
+  - bane
+  - deathstroke
+  - pinguino
+  - james-gordon
+  - alfred
+wiki:
+  - gotham

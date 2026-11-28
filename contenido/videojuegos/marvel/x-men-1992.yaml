@@ -1,0 +1,16 @@
+titulo: X-Men (recreativa)
+tituloEn: X-Men (arcade)
+universo: marvel
+igdb: 80408
+anio: 1992
+retirado: true
+sinopsis: "La recreativa de Konami para seis jugadores a la vez: Cíclope, Lobezno, Tormenta, Coloso, Rondador Nocturno y Dazzler contra Magneto y sus centinelas. Un clásico de los salones de los noventa."
+sinopsisEn: "Konami’s six-player arcade cabinet: Cyclops, Wolverine, Storm, Colossus, Nightcrawler and Dazzler against Magneto and his Sentinels. A nineties arcade classic."
+personajes:
+  - magneto
+  - ciclope
+  - lobezno
+  - tormenta
+wiki:
+  - x-men
+  - hermandad-de-mutantes

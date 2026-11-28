@@ -1,0 +1,130 @@
+---
+/** Un videojuego en la estantería: portada de IGDB, título, año y plataformas. Lleva los datos para los filtros. */
+import { imagenIgdb, type Juego } from '../lib/videojuegos';
+import { textos } from '../i18n';
+
+interface Props {
+  j: Juego;
+  prioridad?: boolean;
+}
+const { j, prioridad = false } = Astro.props;
+const tx = textos(Astro.url);
+const url = `/${j.universo}/videojuegos/${j.id}/`;
+const decada = j.anio ? Math.floor(j.anio / 10) * 10 : '';
+// Plataformas: las de hoy primero; si hay muchas, solo unas pocas
+const visibles = j.plataformas.slice(0, 4).map((p) => p.nombre);
+const resto = j.plataformas.length - visibles.length;
+---
+
+<li
+  class="juego"
+  data-juego={j.id}
+  data-familias={j.familias.join(' ')}
+  data-decada={decada}
+  data-saga={j.saga?.id ?? ''}
+  data-anio={j.anio ?? 9999}
+  data-nota={j.nota ?? 0}
+  data-titulo-orden={j.titulo.toLowerCase().replace(/^(marvel[’']s|the|lego)\s+/i, '')}
+>
+  <a href={url}>
+    <span class="portada">
+      {
+        j.portada ? (
+          <img
+            src={imagenIgdb(j.portada, 'cover_big')}
+            alt={tx.videojuegos.portada(j.titulo)}
+            width="264"
+            height="352"
+            loading={prioridad ? 'eager' : 'lazy'}
+            decoding="async"
+          />
+        ) : (
+          <span class="sin-portada">{j.titulo}</span>
+        )
+      }
+      {j.nota && <span class="nota" title={tx.videojuegos.nota}>{j.nota}</span>}
+      <span class="marca-jugado" aria-hidden="true">✓</span>
+    </span>
+    <span class="nombre">{j.titulo}</span>
+    <span class="meta">
+      {j.proximamente ? tx.videojuegos.saldra(j.anio) : j.anio}
+      {visibles.length > 0 && <> · {visibles.join(', ')}{resto > 0 ? ` +${resto}` : ''}</>}
+    </span>
+  </a>
+</li>
+
+<style>
+  .juego a {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    text-decoration: none;
+    color: var(--txt);
+  }
+  .portada {
+    position: relative;
+    display: block;
+    aspect-ratio: 3 / 4;
+    border-radius: var(--radio-s);
+    overflow: hidden;
+    background: var(--sup-2);
+    box-shadow: var(--sombra);
+    border: 1px solid var(--borde);
+    transition: transform var(--transicion);
+  }
+  .juego a:hover .portada,
+  .juego a:focus-visible .portada {
+    transform: translateY(-3px);
+  }
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .sin-portada {
+    display: grid;
+    place-items: center;
+    height: 100%;
+    padding: 10px;
+    text-align: center;
+    font-family: var(--f-titulo);
+    font-size: 1.2rem;
+  }
+  .nota {
+    position: absolute;
+    top: 6px;
+    right: 6px;
+    min-width: 2.1em;
+    padding: 2px 6px;
+    border-radius: 999px;
+    background: rgb(0 0 0 / 0.75);
+    color: #fff;
+    font-weight: 700;
+    font-size: 0.8rem;
+    text-align: center;
+  }
+  .marca-jugado {
+    display: none;
+    position: absolute;
+    top: 6px;
+    left: 6px;
+    width: 1.7em;
+    height: 1.7em;
+    border-radius: 50%;
+    background: var(--visto-txt);
+    color: #fff;
+    font-weight: 700;
+    place-items: center;
+  }
+  .juego[data-jugado] .marca-jugado {
+    display: grid;
+  }
+  .nombre {
+    font-weight: 700;
+    line-height: 1.2;
+  }
+  .meta {
+    font-size: 0.82rem;
+    color: var(--txt-2);
+  }
+</style>

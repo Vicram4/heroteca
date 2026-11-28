@@ -36,6 +36,7 @@ contenido/
   sagas/<universo>/<id>.yaml        "Relacionadas": Spider-Man, X-Men, 4 Fantásticos…
   personajes/<universo>/<id>.md
   titulos/<universo>/<id>/index.md  una ficha (película, temporada, One-Shot…) con sus imágenes al lado
+  videojuegos/<universo>/<id>.yaml  un videojuego (ver «Videojuegos»)
 ```
 
 - El **id** de cada ficha es el **nombre de su carpeta** (`capitan-america-el-primer-vengador`).
@@ -742,6 +743,52 @@ descanso entre títulos y sesiones al día) y el plan resultante, además de una
 
 Las secciones, sagas y selecciones salen solas de los datos y de `src/config/guias.ts`. Textos: apartado `maraton` de
 `src/i18n/textos.ts`.
+
+## Videojuegos
+
+Pestaña «Videojuegos» de cada universo (`/marvel/videojuegos/`, en inglés `/en/marvel/video-games/`) y una ficha por juego
+(`/marvel/videojuegos/<id>/`). La pestaña solo aparece si el universo tiene algún juego.
+
+**Cada juego** es un archivo `contenido/videojuegos/<universo>/<id>.yaml` con lo que escribimos nosotros:
+
+```yaml
+titulo: "Batman: Arkham Asylum"
+universo: dc
+igdb: 500                 # id del juego en IGDB (sale en la dirección de su página en igdb.com, o búscalo con la API)
+steam: 35140              # opcional: app de Steam si la que se vende es otra edición (GOTY, Remastered…)
+masPlataformas: [6, 167]  # opcional: plataformas de IGDB que están en otra edición (6 = PC, 167 = PS5, 48 = PS4…)
+anio: 2009
+saga: arkham              # una de SAGAS_JUEGO en src/config/videojuegos.ts
+proximamente: true        # aún no ha salido: va aparte en la estantería y en Próximamente
+retirado: true            # ya no se vende en digital (licencia caducada): la ficha lo avisa y no enseña tiendas
+sinopsis: …               # propia, sin spoilers
+sinopsisEn: …
+destacado: …              # opcional: por qué importa (y destacadoEn)
+personajes: [batman, joker]   # ids de personajes del mismo universo
+wiki: [arkham, gotham]        # ids de la Wiki
+```
+
+**Lo demás** (portada, capturas, tráiler, plataformas, estudio, editora, género, valoración y precios) lo trae
+`node scripts/sincronizar_videojuegos.mjs` a `datos/videojuegos.json`. Necesita en `.env` `TWITCH_CLIENT_ID` y
+`TWITCH_CLIENT_SECRET` (IGDB, desde dev.twitch.tv) e `ITAD_API_KEY` (IsThereAnyDeal). La tarea semanal de GitHub lo
+ejecuta si esos tres secretos están en Settings → Secrets and variables → Actions; si no, se lo salta.
+
+- **Precios**: solo de PC, en tiendas oficiales, en euros para España (versión española) y en dólares para EE. UU. (inglesa),
+  con el mínimo histórico y la fecha. Las tiendas de consola no tienen API de precios: la ficha enlaza a la búsqueda del juego en
+  PlayStation Store, Microsoft Store y Nintendo eShop, solo para las plataformas actuales (PS4/PS5, Xbox One/Series, Switch).
+- **Plataformas** y familias de los filtros: `PLATAFORMAS_JUEGO` en `src/config/videojuegos.ts` (las que no están van a «Otras»).
+- **Jugado**: botón en cada ficha; se guarda en el navegador (`heroteca:jugados`), se ve en la estantería y en Mi progreso, y
+  entra en la copia de seguridad.
+- Los juegos salen también en el buscador, en la página de cada personaje y de cada entrada de la Wiki que nombran, y los
+  anunciados en Próximamente.
+
+### Enlaces de afiliado (apagados)
+
+`AFILIADOS` en `src/config/videojuegos.ts` tiene `activo: false`. Con `true`, los enlaces de tienda pasan por
+`AFILIADOS.enlace()` (donde se añadiría el identificador de cada programa), se marcan `rel="sponsored"`, dicen «Comprar en…»
+y la ficha muestra el aviso de afiliados. **Antes de activarlo**: la web pasa a ser comercial, y Vercel Hobby no lo permite
+(Cloudflare Pages o Vercel Pro); las API gratuitas (TMDB, IGDB) son para uso no comercial; hace falta una página que lo explique
+y declarar los ingresos.
 
 ## Mi progreso (vistos)
 

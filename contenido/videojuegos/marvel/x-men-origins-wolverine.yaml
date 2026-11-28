@@ -1,0 +1,13 @@
+titulo: "X-Men Origins: Wolverine"
+universo: marvel
+igdb: 20478
+anio: 2009
+retirado: true
+sinopsis: "Basado en la película, pero mucho más brutal: Logan escapa del programa Arma X y busca venganza con unas garras que lo atraviesan todo y un factor curativo que se ve en tiempo real."
+sinopsisEn: "Based on the film, but far more brutal: Logan escapes the Weapon X program and seeks revenge with claws that cut through everything and a healing factor you see in real time."
+personajes:
+  - lobezno
+  - deadpool
+wiki:
+  - arma-x
+  - adamantium

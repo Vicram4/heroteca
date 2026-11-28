@@ -1,0 +1,22 @@
+titulo: "Marvel: Ultimate Alliance"
+universo: marvel
+igdb: 4999
+anio: 2006
+saga: ultimate-alliance
+retirado: true
+sinopsis: El Doctor Muerte reúne a los Señores del Mal y Nick Fury convoca a un equipo de héroes de todo Marvel. Rol y acción en grupo de cuatro, con más de veinte personajes para elegir.
+sinopsisEn: Doctor Doom assembles the Masters of Evil and Nick Fury calls together heroes from all over Marvel. Four-character action role-playing, with more than twenty characters to choose from.
+personajes:
+  - capitan-america
+  - iron-man
+  - thor
+  - spider-man
+  - lobezno
+  - doctor-doom
+  - nick-fury
+  - loki
+  - doctor-strange
+  - deadpool
+wiki:
+  - shield
+  - asgard

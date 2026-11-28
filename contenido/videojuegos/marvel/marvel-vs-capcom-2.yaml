@@ -1,0 +1,19 @@
+titulo: "Marvel vs. Capcom 2: New Age of Heroes"
+universo: marvel
+igdb: 8247
+anio: 2000
+saga: marvel-vs-capcom
+sinopsis: Lucha por parejas de tres contra tres con 56 personajes de Marvel y de Capcom. Caótico, rapidísimo y con una banda sonora jazzística inolvidable; sigue siendo un clásico de los torneos.
+sinopsisEn: Three-on-three tag fighting with 56 Marvel and Capcom characters. Chaotic, lightning fast and with an unforgettable jazzy soundtrack; still a tournament classic.
+personajes:
+  - lobezno
+  - tormenta
+  - magneto
+  - spider-man
+  - capitan-america
+  - hulk
+  - iron-man
+  - ciclope
+  - picara
+wiki:
+  - x-men

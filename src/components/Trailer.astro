@@ -9,15 +9,18 @@ interface Props {
   id: string;
   titulo: string;
   fondo?: string;
+  /** Imagen de fondo con su dirección completa (videojuegos: IGDB) */
+  imagen?: string;
 }
 import { textos } from '../i18n';
 const tx = textos(Astro.url);
-const { id, titulo, fondo } = Astro.props;
+const { id, titulo, fondo, imagen } = Astro.props;
+const src = imagen ?? (fondo ? imagenTmdb(fondo, 'w780') : undefined);
 ---
 
 <div class="trailer" data-trailer={id} data-titulo-iframe={tx.trailer.iframe(titulo)}>
   <button type="button" class="reproducir" aria-label={tx.trailer.aria(titulo)}>
-    {fondo && <img src={imagenTmdb(fondo, 'w780')} alt="" loading="lazy" decoding="async" width="780" height="439" />}
+    {src && <img src={src} alt="" loading="lazy" decoding="async" width="780" height="439" />}
     <span class="icono" aria-hidden="true">
       <svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor"><path d="M8 5.5v13l11-6.5-11-6.5Z"></path></svg>
     </span>

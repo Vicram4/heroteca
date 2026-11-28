@@ -1,0 +1,24 @@
+titulo: LEGO Marvel Super Heroes
+universo: marvel
+igdb: 2050
+anio: 2013
+saga: lego-marvel
+sinopsis: Silver Surfer cae a la Tierra y su tabla se rompe en pedazos; Loki y el Doctor Muerte quieren usarlos para traer a Galactus. Más de ciento cincuenta personajes y un Manhattan abierto lleno de secretos.
+sinopsisEn: The Silver Surfer crashes to Earth and his board shatters; Loki and Doctor Doom want to use the pieces to summon Galactus. More than 150 characters and an open Manhattan full of secrets.
+personajes:
+  - iron-man
+  - hulk
+  - spider-man
+  - capitan-america
+  - thor
+  - lobezno
+  - loki
+  - doctor-doom
+  - nick-fury
+  - mr-fantastico
+  - silver-surfer
+wiki:
+  - shield
+  - vengadores
+  - x-men
+  - cuatro-fantasticos

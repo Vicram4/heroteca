@@ -1,0 +1,16 @@
+titulo: Spider-Man
+universo: marvel
+igdb: 3603
+anio: 2000
+saga: spider-man-clasicos
+sinopsis: Un impostor con el traje de Spider-Man roba una máquina científica y Peter se convierte en el más buscado de la ciudad. El juego de Neversoft para PlayStation que se ganó a toda una generación.
+sinopsisEn: An impostor in Spider-Man’s suit steals a scientific device and Peter becomes the city’s most wanted man. Neversoft’s PlayStation game that won over a whole generation.
+personajes:
+  - spider-man
+  - venom
+  - doctor-octopus
+  - matanza
+  - j-jonah-jameson
+  - mary-jane
+wiki:
+  - simbiontes

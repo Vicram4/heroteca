@@ -1,0 +1,17 @@
+titulo: "Batman: The Telltale Series"
+universo: dc
+igdb: 14746
+anio: 2016
+saga: telltale-batman
+sinopsis: Una aventura por episodios en la que pesa tanto Bruce Wayne como Batman. Un secreto sobre la familia Wayne sale a la luz y tus decisiones cambian cómo te ven Gotham, tus aliados y tus enemigos.
+sinopsisEn: An episodic adventure where Bruce Wayne matters as much as Batman. A secret about the Wayne family comes to light, and your choices change how Gotham, your allies and your enemies see you.
+personajes:
+  - batman
+  - catwoman
+  - pinguino
+  - dos-caras
+  - james-gordon
+  - alfred
+  - joker
+wiki:
+  - gotham

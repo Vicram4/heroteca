@@ -10,6 +10,8 @@
  * - Los contadores [data-progreso] (con data-ids="id1 id2 …") muestran cuántos llevas.
  * Al cambiar algo se lanza el evento «heroteca:vistos» en window (también si cambia en otra pestaña).
  */
+import { leerJugados, guardarJugados } from './jugados';
+
 const CLAVE = 'heroteca:vistos';
 const CLAVE_FECHAS = 'heroteca:vistos-fechas';
 export const EVENTO = 'heroteca:vistos';
@@ -68,7 +70,7 @@ function hoy() {
 
 /** Datos de la copia de seguridad. Los lectores de la versión 1 solo miran «vistos», que no cambia. */
 export function copiaDeVistos() {
-  return { app: 'heroteca', version: 2, fecha: new Date().toISOString(), vistos: [...leerVistos()].sort(), fechas: Object.fromEntries(leerFechas()) };
+  return { app: 'heroteca', version: 2, fecha: new Date().toISOString(), vistos: [...leerVistos()].sort(), fechas: Object.fromEntries(leerFechas()), jugados: [...leerJugados()].sort() };
 }
 
 /**
@@ -87,6 +89,12 @@ export function importarVistos(datos: any) {
     if (!actual || dia < actual) fechas.set(id, dia);
   }
   guardarVistos(vistos, fechas);
+  // Videojuegos jugados (copias desde que existen)
+  if (Array.isArray(datos?.jugados)) {
+    const jugados = leerJugados();
+    datos.jugados.filter((x: unknown) => typeof x === 'string').forEach((x: string) => jugados.add(x));
+    guardarJugados(jugados);
+  }
   return vistos.size;
 }
 

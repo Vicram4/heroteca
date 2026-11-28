@@ -217,6 +217,7 @@ button {
   --c: var(--oneshot);
 }
 .t-personaje,
+.t-videojuego,
 .t-actor {
   --c: var(--acento);
 }

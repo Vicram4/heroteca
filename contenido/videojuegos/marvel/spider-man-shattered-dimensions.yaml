@@ -1,0 +1,19 @@
+titulo: "Spider-Man: Shattered Dimensions"
+universo: marvel
+igdb: 553
+anio: 2010
+saga: spider-man-clasicos
+retirado: true
+sinopsis: Una tablilla mágica se rompe en pedazos repartidos por cuatro realidades, y cuatro Spider-Man distintos —el clásico, Noir, 2099 y el Ultimate— tienen que recuperarlos guiados por Madame Web.
+sinopsisEn: A magic tablet shatters into pieces spread across four realities, and four different Spider-Men —the classic, Noir, 2099 and Ultimate— must recover them, guided by Madame Web.
+personajes:
+  - spider-man
+  - madame-web
+  - kraven
+  - electro
+  - duende-verde
+  - juggernaut
+  - deadpool
+  - matanza
+wiki:
+  - multiverso

@@ -11,6 +11,8 @@ import TextoWiki from '../../../../components/TextoWiki.astro';
 import FuentesWiki from '../../../../components/FuentesWiki.astro';
 import { universosActivos, sagasDe, huecosDeSeccion, titulosDe, localizar } from '../../../../lib/datos';
 import { entradasWikiDe, textoWikiDe } from '../../../../lib/wiki';
+import JuegosRelacionados from '../../../../components/JuegosRelacionados.astro';
+import { juegosDeWiki } from '../../../../lib/videojuegos';
 
 export async function getStaticPaths() {
   const en = await tablasEn();
@@ -36,6 +38,7 @@ const titulos = Astro.props.suyos.map((t) => localizar(t, idioma));
 const huecos = huecosDeSeccion(titulos, { id: e.id, nombre: e.data.nombre, orden: 'estreno', carpetas: [] });
 const idsP = new Set(e.data.personajes.map((p) => p.id));
 const personajes = (await getCollection('personajes', (p) => idsP.has(p.id))).map((p) => personajeLoc(p, idioma)).sort((a, b) => a.data.nombre.localeCompare(b.data.nombre, idioma));
+const juegos = await juegosDeWiki(e.id, idioma);
 const idsW = new Set(e.data.relacionadas.map((r) => r.id));
 const relacionadas = (await entradasWikiDe(universo.id, idioma)).filter((x) => idsW.has(x.id)).map((x) => entradaWikiLoc(x, idioma));
 ---
@@ -93,6 +96,7 @@ const relacionadas = (await entradasWikiDe(universo.id, idioma)).filter((x) => i
       )
     }
 
+    <JuegosRelacionados juegos={juegos} etiqueta={tx.videojuegos.enPersonajeTexto(e.data.nombre)} />
     <FuentesWiki fuentes={e.data.fuentes} />
   </div>
 </Base>

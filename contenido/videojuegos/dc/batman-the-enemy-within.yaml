@@ -1,0 +1,17 @@
+titulo: "Batman: The Enemy Within"
+universo: dc
+igdb: 51525
+anio: 2017
+saga: telltale-batman
+sinopsis: "La segunda temporada de Telltale. El Enigma vuelve a Gotham y Bruce tiene que infiltrarse en una banda de criminales, donde le espera un amigo muy especial: John Doe, el hombre que podría convertirse en el Joker."
+sinopsisEn: "Telltale’s second season. The Riddler returns to Gotham and Bruce must go undercover in a gang of criminals, where a very special friend awaits: John Doe, the man who might become the Joker."
+personajes:
+  - batman
+  - joker
+  - enigma
+  - harley-quinn
+  - amanda-waller
+  - james-gordon
+  - alfred
+wiki:
+  - gotham

@@ -15,9 +15,10 @@ import { todosLosTitulos, universosActivos } from '../lib/datos';
 import { actores } from '../lib/actores';
 import { JUEGOS } from '../config/juegos';
 import { todosLosEstrenos } from '../lib/proximamente';
+import { fichasJuego } from '../lib/videojuegos';
 
 /** Palabras fijas de las direcciones. */
-export const SEGMENTOS = { personajes: 'characters', carpetas: 'folders', guias: 'guides', acerca: 'about', privacidad: 'privacy', proximamente: 'coming-soon', miProgreso: 'my-progress', miAno: 'my-year',recomendaciones: 'recommendations', estadisticas: 'stats', actores: 'actors', noticias: 'news', pasatiempos: 'games', maraton: 'marathon', rankings: 'rankings', poscreditos: 'post-credits', novedades: 'whats-new', wiki: 'wiki', dondeVer: 'where-to-watch', estrenos: 'releases', insertar: 'embed', series: 'series' } as const;
+export const SEGMENTOS = { personajes: 'characters', carpetas: 'folders', guias: 'guides', acerca: 'about', privacidad: 'privacy', proximamente: 'coming-soon', miProgreso: 'my-progress', miAno: 'my-year',recomendaciones: 'recommendations', estadisticas: 'stats', actores: 'actors', noticias: 'news', pasatiempos: 'games', maraton: 'marathon', rankings: 'rankings', poscreditos: 'post-credits', novedades: 'whats-new', wiki: 'wiki', dondeVer: 'where-to-watch', estrenos: 'releases', insertar: 'embed', series: 'series', videojuegos: 'video-games' } as const;
 export type Segmento = keyof typeof SEGMENTOS;
 export const segmento = (s: Segmento, idioma: 'es' | 'en') => (idioma === 'en' ? SEGMENTOS[s] : s);
 
@@ -43,6 +44,8 @@ interface Tablas {
   guias: Map<string, string>;
   /** "universo/serie" → slug inglés de la página de la serie completa */
   series: Map<string, string>;
+  /** Id del videojuego → slug inglés */
+  juegos: Map<string, string>;
   /** Dirección española completa → inglesa, y al revés */
   aIngles: Map<string, string>;
   aEspanol: Map<string, string>;
@@ -109,6 +112,15 @@ async function calcular(): Promise<Tablas> {
     const base = slug(s.data.nombreEn ?? s.data.nombre);
     sagas.set(s.id, libre(usadosS, [base, `${base}-${s.data.universo.id}`, s.id]));
   }
+  // Videojuegos: título inglés (o el de la ficha) dentro de cada universo
+  const juegos = new Map<string, string>();
+  const usadosJ = new Map<string, Set<string>>();
+  for (const j of (await fichasJuego()).sort((a, b) => a.id.localeCompare(b.id))) {
+    const U = j.data.universo.id;
+    if (!usadosJ.has(U)) usadosJ.set(U, new Set());
+    const base = slug(j.data.tituloEn ?? j.data.titulo);
+    juegos.set(j.id, libre(usadosJ.get(U)!, [base || j.id, `${base}-${j.data.anio ?? ''}`, j.id]));
+  }
   const guias = new Map(GUIAS.map((g) => [g.id, g.idEn ?? g.id]));
   // Series con varias temporadas (/<universo>/series/<serie>/): título inglés de su primera temporada
   const series = new Map<string, string>();
@@ -158,6 +170,7 @@ async function calcular(): Promise<Tablas> {
     aIngles.set(`/${U}/noticias/`, `/en/${U}/${SEGMENTOS.noticias}/`);
     aIngles.set(`/${U}/guias/`, `/en/${U}/${SEGMENTOS.guias}/`);
     aIngles.set(`/${U}/wiki/`, `/en/${U}/${SEGMENTOS.wiki}/`);
+    aIngles.set(`/${U}/videojuegos/`, `/en/${U}/${SEGMENTOS.videojuegos}/`);
     for (const s of u.data.secciones) for (const c of s.carpetas) aIngles.set(`/${U}/carpetas/${c.numero}/`, `/en/${U}/${SEGMENTOS.carpetas}/${c.numero}/`);
   }
   for (const p of await getCollection('personajes')) {
@@ -171,9 +184,13 @@ async function calcular(): Promise<Tablas> {
     if (activos.has(s.data.universo.id)) aIngles.set(`/${s.data.universo.id}/sagas/${s.id}/`, `/en/${s.data.universo.id}/sagas/${sagas.get(s.id)}/`);
   }
   for (const [k, v] of series) { const [U, id] = k.split('/'); aIngles.set(`/${U}/series/${id}/`, `/en/${U}/${SEGMENTOS.series}/${v}/`); }
+  for (const j of await fichasJuego()) {
+    const U = j.data.universo.id;
+    if (activos.has(U)) aIngles.set(`/${U}/videojuegos/${j.id}/`, `/en/${U}/${SEGMENTOS.videojuegos}/${juegos.get(j.id)}/`);
+  }
   for (const g of GUIAS) aIngles.set(`/${g.universo}/guias/${g.id}/`, `/en/${g.universo}/${SEGMENTOS.guias}/${guias.get(g.id)}/`);
   const aEspanol = new Map([...aIngles].map(([es, en]) => [en, es]));
-  return { fichas, secciones, personajes, wiki, sagas, guias, series, aIngles, aEspanol };
+  return { fichas, secciones, personajes, wiki, sagas, guias, series, juegos, aIngles, aEspanol };
 }
 
 /** Dirección inglesa de una dirección española (si no está en las tablas, se le pone /en delante). */

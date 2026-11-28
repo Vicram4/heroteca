@@ -1,0 +1,483 @@
+---
+import { tablasEn } from '../../../../i18n/rutas';
+import { conIdiomas } from '../../../../i18n';
+/**
+ * Ficha de un videojuego: de qué va, dónde jugarlo hoy (precios de PC y enlaces a las tiendas de consola),
+ * ficha técnica, tráiler, capturas, personajes y Wiki, y más juegos de la saga.
+ * El hueco de «Comprar» con enlaces de afiliado está preparado pero apagado (AFILIADOS en src/config/videojuegos.ts).
+ */
+import { getEntry } from 'astro:content';
+import Base from '../../../../layouts/Base.astro';
+import SubNav from '../../../../components/SubNav.astro';
+import BotonVolver from '../../../../components/BotonVolver.astro';
+import Trailer from '../../../../components/Trailer.astro';
+import TarjetaJuego from '../../../../components/TarjetaJuego.astro';
+import { universosActivos } from '../../../../lib/datos';
+import { fichasJuego, imagenIgdb, juegoLoc, juegosDe, precioTexto } from '../../../../lib/videojuegos';
+import { AFILIADOS, TIENDAS } from '../../../../config/videojuegos';
+
+export async function getStaticPaths() {
+  const en = await tablasEn();
+  const activos = new Set((await universosActivos()).map((u) => u.id));
+  const universos = new Map((await universosActivos()).map((u) => [u.id, u]));
+  const rutas = (await fichasJuego())
+    .filter((f) => activos.has(f.data.universo.id))
+    .map((f) => ({ params: { universo: f.data.universo.id, videojuegos: 'videojuegos', juego: f.id }, props: { universo: universos.get(f.data.universo.id)!, ficha: f } }));
+  return conIdiomas(rutas, (r) => ({ videojuegos: 'video-games', juego: en.juegos.get(r.params.juego) }));
+}
+import { textos, idiomaDe, LOCALE } from '../../../../i18n';
+import { universoLoc, personajeLoc, entradaWikiLoc } from '../../../../i18n/datos';
+const tx = textos(Astro.url);
+const idioma = idiomaDe(Astro.url);
+const universo = universoLoc(Astro.props.universo, idioma);
+const j = juegoLoc(Astro.props.ficha, idioma);
+const v = tx.videojuegos;
+
+const personajes = (await Promise.all(j.personajes.map((id) => getEntry('personajes', id)))).filter((p) => !!p).map((p) => personajeLoc(p, idioma));
+const wiki = (await Promise.all(j.wiki.map((id) => getEntry('wiki', id)))).filter((e) => !!e).map((e) => entradaWikiLoc(e, idioma));
+
+const delUniverso = await juegosDe(universo.id, idioma);
+const deLaSaga = j.saga ? delUniverso.filter((x) => x.saga?.id === j.saga!.id && x.id !== j.id) : [];
+const otros = deLaSaga.length ? deLaSaga : delUniverso.filter((x) => x.id !== j.id && !x.proximamente).sort((a, b) => (b.nota ?? 0) - (a.nota ?? 0)).slice(0, 6);
+
+const fechaTexto = (f: string) => new Date(`${f}T00:00:00Z`).toLocaleDateString(LOCALE[idioma], { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const lista = (xs: string[]) => new Intl.ListFormat(LOCALE[idioma], { type: 'conjunction' }).format(xs);
+
+// Dónde jugar hoy
+const actuales = j.plataformas.filter((p) => p.actual);
+const tiendas = j.retirado || j.proximamente ? [] : [...new Set(actuales.map((p) => p.tienda).filter((t) => !!t))];
+const ofertas = j.retirado ? [] : (j.precios?.ofertas ?? []);
+const mejor = ofertas[0];
+const conPc = j.plataformas.some((p) => p.familia === 'pc') || !!j.steam;
+const enlace = (tienda: string, url: string) => (AFILIADOS.activo ? AFILIADOS.enlace(tienda, url) : url);
+const steamUrl = j.steam && !j.retirado ? enlace('Steam', `https://store.steampowered.com/app/${j.steam}/`) : undefined;
+const nombreBusqueda = Astro.props.ficha.data.titulo.replace(/’/g, "'");
+
+const descripcion = `${j.sinopsis} ${v.fichaDescripcion(j.titulo, universo.data.nombre)}`;
+const datosSeo: Record<string, unknown> = {
+  '@context': 'https://schema.org',
+  '@type': 'VideoGame',
+  name: j.titulo,
+  description: j.sinopsis,
+  ...(j.portada ? { image: imagenIgdb(j.portada, '720p') } : {}),
+  ...(j.fecha ? { datePublished: j.fecha } : {}),
+  ...(j.desarrollo.length ? { author: j.desarrollo.map((n) => ({ '@type': 'Organization', name: n })) } : {}),
+  ...(j.edicion.length ? { publisher: j.edicion.map((n) => ({ '@type': 'Organization', name: n })) } : {}),
+  ...(j.plataformas.length ? { gamePlatform: j.plataformas.map((p) => p.nombre) } : {}),
+  ...(j.generos.length ? { genre: j.generos } : {}),
+  ...(j.trailer ? { trailer: { '@type': 'VideoObject', name: `${j.titulo} – ${v.trailer}`, embedUrl: `https://www.youtube-nocookie.com/embed/${j.trailer}`, thumbnailUrl: `https://i.ytimg.com/vi/${j.trailer}/hqdefault.jpg`, uploadDate: j.fecha ?? undefined } } : {}),
+};
+---
+
+<Base
+  titulo={v.fichaSeo(j.titulo, j.anio)}
+  descripcion={descripcion}
+  universo={universo}
+  imagen={j.portada ? imagenIgdb(j.portada, '720p') : undefined}
+  datos={datosSeo}
+  migas={[
+    { nombre: 'Heroteca', url: '/' },
+    { nombre: universo.data.nombre, url: `/${universo.id}/` },
+    { nombre: v.titulo, url: `/${universo.id}/videojuegos/` },
+    { nombre: j.titulo, url: `/${universo.id}/videojuegos/${j.id}/` },
+  ]}
+>
+  <SubNav slot="subnav" universo={universo} activo="videojuegos" />
+  <article class="contenedor ficha-juego">
+    <BotonVolver href={`/${universo.id}/videojuegos/`}>
+      <nav class="miga" aria-label={tx.general.estasEn}><a href={`/${universo.id}/videojuegos/`}>{v.titulo}</a></nav>
+    </BotonVolver>
+
+    <header class="cab">
+      {
+        j.portada && (
+          <img class="portada" src={imagenIgdb(j.portada, 'cover_big')} srcset={`${imagenIgdb(j.portada, 'cover_big')} 264w, ${imagenIgdb(j.portada, '720p')} 720w`} sizes="264px" alt={v.portada(j.titulo)} width="264" height="352" loading="eager" />
+        )
+      }
+      <div class="cartel">
+        <h1>{j.titulo}</h1>
+        <p class="sub">
+          {j.proximamente ? v.saldra(j.anio) : j.fecha ? fechaTexto(j.fecha) : j.anio}
+          {j.desarrollo.length > 0 && <> · {lista(j.desarrollo)}</>}
+        </p>
+        {j.plataformas.length > 0 && <ul class="chips">{j.plataformas.map((p) => <li class="chip">{p.nombre}</li>)}</ul>}
+        {
+          j.nota && (
+            <p class="nota">
+              <strong>{j.nota}</strong>
+              <span>/100 · {v.notaTexto(j.nota, j.votos).replace(/^\d+\/100 \((.*)\)$/, '$1')}</span>
+            </p>
+          )
+        }
+        {
+          !j.proximamente && (
+            <button type="button" class="pastilla jugado" data-alternar-jugado={j.id} aria-pressed="false">
+              <span class="si">✓ {v.jugado}</span>
+              <span class="no">{v.marcarJugado}</span>
+            </button>
+          )
+        }
+      </div>
+    </header>
+
+    <section aria-labelledby="t-sinopsis">
+      <h2 id="t-sinopsis">{v.sinopsis}</h2>
+      <p class="texto">{j.sinopsis}</p>
+      {
+        j.destacado && (
+          <p class="destacado">
+            <strong>{v.porQue}:</strong> {j.destacado}
+          </p>
+        )
+      }
+      {j.notas && <p class="texto">{j.notas}</p>}
+    </section>
+
+    <section aria-labelledby="t-donde" class="donde">
+      <h2 id="t-donde">{v.dondeJugar}</h2>
+      {j.proximamente && <p>{v.proximamente}</p>}
+      {j.retirado && <p class="aviso">{v.retirado}</p>}
+      {!j.proximamente && !j.retirado && actuales.length === 0 && <p class="aviso">{v.soloOriginal}</p>}
+
+      {
+        !j.proximamente && conPc && !j.retirado && (
+          <div class="bloque">
+            <h3>{v.pc}</h3>
+            {mejor ? (
+              <>
+                <ul class="ofertas">
+                  {ofertas.map((o, i) => (
+                    <li class:list={{ mejor: i === 0 }}>
+                      <a href={enlace(o.tienda, o.url)} rel={AFILIADOS.activo ? 'sponsored noopener' : 'noopener'} target="_blank">
+                        <span class="tienda">{AFILIADOS.activo ? v.comprar(o.tienda) : o.tienda}</span>
+                        <span class="precio">{precioTexto(o.precio, o.moneda, idioma)}</span>
+                        {o.rebaja > 0 && (
+                          <span class="rebaja" title={v.precioNormal(precioTexto(o.normal, o.moneda, idioma))}>
+                            {v.rebaja(o.rebaja)}
+                          </span>
+                        )}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+                <p class="nota-precios">
+                  {j.precios?.minimoHistorico && j.precios.minimoHistorico.precio > 0 && <>{v.minimo(precioTexto(j.precios.minimoHistorico.precio, j.precios.minimoHistorico.moneda, idioma))} </>}
+                  {v.preciosFecha(fechaTexto(j.precios!.fecha))}
+                  {j.precios?.itad && (
+                    <>
+                      {' '}
+                      <a href={j.precios.itad} rel="noopener" target="_blank">{v.todasTiendas}</a>
+                    </>
+                  )}
+                </p>
+              </>
+            ) : (
+              <p>{v.sinPrecioPc}</p>
+            )}
+            {steamUrl && <p><a class="pastilla" href={steamUrl} rel="noopener" target="_blank">{v.steam}</a></p>}
+          </div>
+        )
+      }
+
+      {
+        tiendas.length > 0 && (
+          <div class="bloque">
+            <h3>{v.consola}</h3>
+            <ul class="tiendas">
+              {tiendas.map((t) => (
+                <li>
+                  <a class="pastilla" href={enlace(TIENDAS[t!].nombre, TIENDAS[t!].buscar(nombreBusqueda, idioma))} rel={AFILIADOS.activo ? 'sponsored noopener' : 'noopener'} target="_blank">
+                    {AFILIADOS.activo ? v.comprar(TIENDAS[t!].nombre) : v.buscarEn(TIENDAS[t!].nombre)}
+                  </a>
+                  <span class="cuales">{actuales.filter((p) => p.tienda === t).map((p) => p.nombre).join(', ')}</span>
+                </li>
+              ))}
+            </ul>
+            <p class="nota-precios">{v.consolaNota}</p>
+          </div>
+        )
+      }
+      {!j.proximamente && !j.retirado && actuales.some((p) => p.familia === 'movil') && <p>{v.movil}</p>}
+      {!j.proximamente && !j.retirado && actuales.some((p) => p.familia === 'vr') && <p>{v.vr}</p>}
+      {AFILIADOS.activo && <p class="nota-precios">{v.avisoAfiliados}</p>}
+    </section>
+
+    <section aria-labelledby="t-datos">
+      <h2 id="t-datos">{v.datos}</h2>
+      <dl class="datos">
+        {(j.fecha || j.anio) && <div><dt>{v.salida}</dt><dd>{j.proximamente ? v.saldra(j.anio) : j.fecha ? fechaTexto(j.fecha) : j.anio}</dd></div>}
+        {j.plataformas.length > 0 && <div><dt>{v.plataformas}</dt><dd>{lista(j.plataformas.map((p) => p.nombre))}</dd></div>}
+        {j.desarrollo.length > 0 && <div><dt>{v.desarrollo}</dt><dd>{lista(j.desarrollo)}</dd></div>}
+        {j.edicion.length > 0 && <div><dt>{v.edicion}</dt><dd>{lista(j.edicion)}</dd></div>}
+        {j.generos.length > 0 && <div><dt>{v.genero}</dt><dd>{lista(j.generos)}</dd></div>}
+        {j.modos.length > 0 && <div><dt>{v.modos}</dt><dd>{lista(j.modos)}</dd></div>}
+        {j.saga && <div><dt>{v.saga}</dt><dd><a href={`/${universo.id}/videojuegos/?saga=${j.saga.id}`}>{j.saga.nombre}</a></dd></div>}
+        {j.nota && <div><dt>{v.nota}</dt><dd>{v.notaTexto(j.nota, j.votos)}</dd></div>}
+      </dl>
+    </section>
+
+    {
+      j.trailer && (
+        <section aria-labelledby="t-trailer">
+          <h2 id="t-trailer">{v.trailer}</h2>
+          <Trailer id={j.trailer} titulo={j.titulo} imagen={j.fondo ? imagenIgdb(j.fondo, 'screenshot_big') : `https://i.ytimg.com/vi/${j.trailer}/hqdefault.jpg`} />
+        </section>
+      )
+    }
+
+    {
+      j.capturas.length > 0 && (
+        <section aria-labelledby="t-capturas">
+          <h2 id="t-capturas">{v.capturas}</h2>
+          <ul class="capturas">
+            {j.capturas.map((c, i) => (
+              <li>
+                <a href={imagenIgdb(c, '1080p')} target="_blank" rel="noopener">
+                  <img src={imagenIgdb(c, 'screenshot_med')} alt={v.captura(j.titulo, i + 1)} width="569" height="320" loading="lazy" decoding="async" />
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )
+    }
+
+    {
+      (personajes.length > 0 || wiki.length > 0) && (
+        <section aria-labelledby="t-personajes">
+          <h2 id="t-personajes">{v.personajes}</h2>
+          {personajes.length > 0 && (
+            <ul class="chips">
+              {personajes.map((p) => (
+                <li><a class="chip t-personaje" href={`/${universo.id}/personajes/${p.id}/`}>{p.data.nombre}</a></li>
+              ))}
+            </ul>
+          )}
+          {wiki.length > 0 && (
+            <>
+              <h3>{v.wiki}</h3>
+              <ul class="chips">
+                {wiki.map((e) => (
+                  <li><a class="chip" href={`/${universo.id}/wiki/${e.id}/`}>{e.data.nombre}</a></li>
+                ))}
+              </ul>
+            </>
+          )}
+        </section>
+      )
+    }
+
+    {
+      otros.length > 0 && (
+        <section aria-labelledby="t-mas">
+          <h2 id="t-mas">{deLaSaga.length ? v.masSaga(j.saga!.nombre) : v.masUniverso(universo.data.nombre)}</h2>
+          <ol class="rejilla">{otros.map((x) => <TarjetaJuego j={x} />)}</ol>
+          <p><a href={`/${universo.id}/videojuegos/`}>{v.todos} →</a></p>
+        </section>
+      )
+    }
+
+    <p class="fuente">
+      {v.fuente}
+      {j.igdbUrl && <> <a href={j.igdbUrl} rel="noopener" target="_blank">IGDB</a></>}
+    </p>
+  </article>
+</Base>
+
+<script>
+  import { iniciarJugados } from '../../../../lib/jugados';
+  iniciarJugados();
+</script>
+
+<style>
+  .ficha-juego {
+    padding-bottom: 48px;
+  }
+  .cab {
+    display: grid;
+    grid-template-columns: minmax(0, 264px) 1fr;
+    gap: clamp(16px, 4vw, 36px);
+    align-items: start;
+    margin: 18px 0 8px;
+  }
+  @media (max-width: 620px) {
+    .cab {
+      grid-template-columns: 120px 1fr;
+    }
+  }
+  .portada {
+    width: 100%;
+    height: auto;
+    border-radius: var(--radio);
+    box-shadow: var(--sombra);
+    border: 1px solid var(--borde);
+  }
+  h1 {
+    margin: 0 0 6px;
+  }
+  .sub {
+    color: var(--txt-2);
+    margin: 0 0 12px;
+  }
+  .chips {
+    list-style: none;
+    margin: 0 0 12px;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .nota {
+    display: flex;
+    align-items: baseline;
+    gap: 4px;
+    margin: 0 0 14px;
+    color: var(--txt-2);
+  }
+  .nota strong {
+    font-family: var(--f-titulo);
+    font-size: 2rem;
+    color: var(--txt);
+  }
+  .jugado .si,
+  .jugado[aria-pressed='true'] .no {
+    display: none;
+  }
+  .jugado[aria-pressed='true'] .si {
+    display: inline;
+    color: var(--visto-txt);
+  }
+  section {
+    margin-top: 32px;
+  }
+  .texto,
+  .destacado {
+    max-width: 70ch;
+  }
+  .destacado {
+    padding: 12px 16px;
+    border-left: 4px solid var(--acento);
+    background: var(--sup);
+    border-radius: 0 var(--radio-s) var(--radio-s) 0;
+  }
+  .aviso {
+    max-width: 70ch;
+    padding: 12px 16px;
+    border-radius: var(--radio-s);
+    background: var(--sup);
+    border: 1px solid var(--borde);
+  }
+  .bloque {
+    margin-top: 16px;
+  }
+  .bloque h3 {
+    margin-bottom: 8px;
+  }
+  .ofertas {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 6px;
+    max-width: 480px;
+  }
+  .ofertas a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 9px 14px;
+    border-radius: var(--radio-s);
+    border: 1px solid var(--borde);
+    background: var(--sup);
+    color: var(--txt);
+    text-decoration: none;
+  }
+  .ofertas a:hover {
+    border-color: var(--acento);
+  }
+  .ofertas .mejor a {
+    border-color: var(--acento);
+    border-width: 2px;
+  }
+  .tienda {
+    flex: 1;
+    font-weight: 600;
+  }
+  .precio {
+    font-weight: 700;
+  }
+  .rebaja {
+    font-size: 0.8rem;
+    font-weight: 700;
+    padding: 2px 6px;
+    border-radius: 999px;
+    background: var(--visto-txt);
+    color: #fff;
+  }
+  .nota-precios {
+    font-size: 0.85rem;
+    color: var(--txt-2);
+    max-width: 70ch;
+  }
+  .tiendas {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 8px;
+  }
+  .tiendas li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+  }
+  .cuales {
+    font-size: 0.85rem;
+    color: var(--txt-2);
+  }
+  .datos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 12px 24px;
+    margin: 0;
+  }
+  .datos dt {
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--txt-2);
+  }
+  .datos dd {
+    margin: 2px 0 0;
+  }
+  .capturas {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 10px;
+  }
+  .capturas img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: var(--radio-s);
+  }
+  .rejilla {
+    list-style: none;
+    margin: 0 0 12px;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 22px 16px;
+  }
+  .fuente {
+    margin-top: 36px;
+    font-size: 0.82rem;
+    color: var(--txt-2);
+  }
+</style>

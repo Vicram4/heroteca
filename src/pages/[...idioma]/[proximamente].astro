@@ -17,6 +17,8 @@ import { proximosEstrenos, enEmision, fechaProximamente, textosEstreno, fechaDe 
 import { paisDe } from '../../lib/dondever';
 import { mesesConEstrenos, rutaMes, nombreMes } from '../../lib/estrenosMes';
 import { aniosConEstrenos } from '../../lib/estrenosAnio';
+import TarjetaJuego from '../../components/TarjetaJuego.astro';
+import { todosLosJuegos } from '../../lib/videojuegos';
 // Meses desde el actual (los pasados siguen existiendo, pero aquí solo se enlaza lo que viene)
 const mesActual = new Date().toISOString().slice(0, 7);
 const meses = mesesConEstrenos().filter((m) => m >= mesActual);
@@ -34,6 +36,7 @@ const estrenos = lista.filter((e) => !enEmision(e));
 // El contador grande: la próxima película
 const siguientePelicula = estrenos.find((e) => e.tipo === 'pelicula');
 const anios = [...new Set(estrenos.map((e) => fechaDe(e, pais).slice(0, 4)))];
+const juegosAnunciados = (await todosLosJuegos(idioma)).filter((j) => j.proximamente && uDe(j.universo));
 const actualizado = fechaProximamente().toLocaleDateString(LOCALE[idioma], { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 ---
 
@@ -100,6 +103,17 @@ const actualizado = fechaProximamente().toLocaleDateString(LOCALE[idioma], { day
       <p class="nada" data-nada hidden={estrenos.length > 0}>{tx.proximos.nada}</p>
     </section>
 
+    {
+      juegosAnunciados.length > 0 && (
+        <section class="juegos" aria-labelledby="t-juegos">
+          <h2 id="t-juegos">{tx.videojuegos.anunciados}</h2>
+          <ol class="rejilla-juegos">
+            {juegosAnunciados.map((j) => <TarjetaJuego j={j} />)}
+          </ol>
+        </section>
+      )
+    }
+
     <AvisosCalendario />
 
     {
@@ -151,6 +165,17 @@ const actualizado = fechaProximamente().toLocaleDateString(LOCALE[idioma], { day
 </script>
 
 <style>
+  .juegos {
+    margin-top: 36px;
+  }
+  .rejilla-juegos {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 22px 16px;
+  }
   .por-meses {
     margin-top: 36px;
   }

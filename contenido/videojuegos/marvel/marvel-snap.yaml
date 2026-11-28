@@ -1,0 +1,13 @@
+titulo: Marvel Snap
+universo: marvel
+igdb: 202279
+anio: 2022
+sinopsis: "Un juego de cartas gratuito con partidas de tres minutos: se juega en tres lugares del universo Marvel al azar y hay que ganar dos. Lo creó el antiguo director de Hearthstone."
+sinopsisEn: "A free card game with three-minute matches: you play across three random Marvel locations and must win two. It was created by the former director of Hearthstone."
+personajes:
+  - iron-man
+  - spider-man
+  - thanos
+  - hulk
+  - doctor-doom
+  - loki

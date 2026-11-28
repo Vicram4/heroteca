@@ -1,0 +1,17 @@
+titulo: "LEGO Batman: Legacy of the Dark Knight"
+universo: dc
+igdb: 361855
+anio: 2026
+saga: lego-dc
+sinopsis: Un recorrido en clave LEGO por la carrera de Batman y de sus aliados, en una Gotham abierta que toma ideas de casi un siglo de cómics, películas y series.
+sinopsisEn: A LEGO journey through the career of Batman and his allies, in an open Gotham drawing on almost a century of comics, films and series.
+personajes:
+  - batman
+  - robin
+  - joker
+  - catwoman
+  - alfred
+  - james-gordon
+wiki:
+  - gotham
+  - batcueva

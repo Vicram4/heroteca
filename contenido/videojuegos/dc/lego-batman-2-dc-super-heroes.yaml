@@ -1,0 +1,19 @@
+titulo: "LEGO Batman 2: DC Super Heroes"
+universo: dc
+igdb: 6836
+anio: 2012
+saga: lego-dc
+sinopsis: Lex Luthor se alía con el Joker para ganar las elecciones a presidente y Batman tiene que pedir ayuda a Superman y al resto de la Liga. El primer juego LEGO con mundo abierto y con voces.
+sinopsisEn: Lex Luthor teams up with the Joker to win the presidential election, and Batman must ask Superman and the rest of the League for help. The first LEGO game with an open world and voice acting.
+personajes:
+  - batman
+  - robin
+  - superman
+  - lex-luthor
+  - joker
+  - wonder-woman
+  - flash
+  - linterna-verde
+wiki:
+  - gotham
+  - liga-de-la-justicia

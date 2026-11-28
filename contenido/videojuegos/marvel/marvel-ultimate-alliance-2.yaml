@@ -1,0 +1,20 @@
+titulo: "Marvel: Ultimate Alliance 2"
+universo: marvel
+igdb: 568
+anio: 2009
+saga: ultimate-alliance
+retirado: true
+sinopsis: "Sigue las sagas de cómic Secret War y Civil War: una ley de registro de superhumanos divide a los héroes y te toca elegir bando entre Iron Man y el Capitán América."
+sinopsisEn: "It follows the Secret War and Civil War comic sagas: a superhuman registration law splits the heroes and you must choose between Iron Man and Captain America."
+personajes:
+  - iron-man
+  - capitan-america
+  - nick-fury
+  - spider-man
+  - lobezno
+  - deadpool
+  - hulk
+  - thor
+wiki:
+  - shield
+  - vengadores

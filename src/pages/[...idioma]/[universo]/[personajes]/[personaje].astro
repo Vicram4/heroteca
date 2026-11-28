@@ -14,6 +14,8 @@ import TextoWiki from '../../../../components/TextoWiki.astro';
 import FuentesWiki from '../../../../components/FuentesWiki.astro';
 import { textoWikiDe, entradasDePersonaje } from '../../../../lib/wiki';
 import { guiasDePersonaje, guiaLoc } from '../../../../config/guias';
+import JuegosRelacionados from '../../../../components/JuegosRelacionados.astro';
+import { juegosDePersonaje } from '../../../../lib/videojuegos';
 
 export async function getStaticPaths() {
   const en = await tablasEn();
@@ -42,6 +44,7 @@ const evolucion = evolucionDe(apariciones);
 const anios = titulos.map((t) => t.d.anio);
 const texto = await textoWikiDe('personajes', Astro.props.p, idioma);
 const guiasOrden = guiasDePersonaje(universo.id, p.id).map((g) => guiaLoc(g, idioma));
+const juegos = await juegosDePersonaje(p.id, idioma);
 const enWiki = (await entradasDePersonaje(p.id, idioma)).map((e) => entradaWikiLoc(e, idioma));
 ---
 
@@ -102,6 +105,8 @@ const enWiki = (await entradasDePersonaje(p.id, idioma)).map((e) => entradaWikiL
       <h2>{tx.personajes.dondeAparece}</h2>
       {titulos.length ? <Estanteria huecos={huecos} cronologica={false} sagas={sagas} etiqueta={tx.personajes.titulosCon(p.data.nombre)} /> : <p class="vacio">{tx.personajes.todavia}</p>}
     </section>
+
+    <JuegosRelacionados juegos={juegos} etiqueta={tx.videojuegos.enPersonajeTexto(p.data.nombre)} />
 
     {texto && <FuentesWiki fuentes={p.data.fuentes} />}
   </div>

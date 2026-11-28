@@ -15,6 +15,7 @@ import { nombreTipo, textosDe, type Idioma } from '../../i18n';
 import { rutaEnIdioma } from '../../i18n/rutas';
 import { seccionLoc, personajeLoc, entradaWikiLoc } from '../../i18n/datos';
 import { entradasWikiDe } from '../../lib/wiki';
+import { todosLosJuegos, imagenIgdb } from '../../lib/videojuegos';
 
 export async function GET({ params }: { params: { idioma?: string } }) {
   const idioma: Idioma = params.idioma === 'en' ? 'en' : 'es';
@@ -101,5 +102,23 @@ export async function GET({ params }: { params: { idioma?: string } }) {
       i: a.foto ? imagenTmdb(a.foto, 'w92') : undefined,
     })),
   );
-  return new Response(JSON.stringify([...personajes, ...entradasWiki, ...interpretes, ...items]), { headers: { 'Content-Type': 'application/json; charset=utf-8' } });
+  // Videojuegos
+  const juegos = await Promise.all(
+    (await todosLosJuegos(idioma))
+      .filter((j) => activos.has(j.universo))
+      .map(async (j) => ({
+        t: j.titulo,
+        o: '',
+        a: [],
+        r: j.desarrollo.join(' · '),
+        u: await rutaEnIdioma(`/${j.universo}/videojuegos/${j.id}/`, idioma),
+        y: j.anio ?? 0,
+        k: idioma === 'en' ? 'Video game' : 'Videojuego',
+        c: 'videojuego',
+        n: '',
+        s: `${activos.get(j.universo)!.data.nombre} · ${tx.videojuegos.titulo}`,
+        i: j.portada ? imagenIgdb(j.portada, 'cover_small') : undefined,
+      })),
+  );
+  return new Response(JSON.stringify([...personajes, ...entradasWiki, ...interpretes, ...items, ...juegos]), { headers: { 'Content-Type': 'application/json; charset=utf-8' } });
 }

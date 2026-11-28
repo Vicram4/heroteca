@@ -1,0 +1,21 @@
+titulo: "Marvel vs. Capcom: Infinite"
+universo: marvel
+igdb: 26197
+anio: 2017
+saga: marvel-vs-capcom
+sinopsis: Ultron y Sigma fusionan sus universos con las Gemas del Infinito, y héroes de Marvel y de Capcom se alían para separarlos. Lucha por parejas de dos con las Gemas como poder extra.
+sinopsisEn: Ultron and Sigma merge their universes with the Infinity Stones, and Marvel and Capcom heroes ally to split them apart. Two-on-two tag fighting with the Stones as an extra power.
+personajes:
+  - ultron
+  - capitan-america
+  - iron-man
+  - thor
+  - capitana-marvel
+  - rocket
+  - thanos
+  - gamora
+  - hulk
+  - doctor-strange
+  - spider-man
+wiki:
+  - gemas-del-infinito

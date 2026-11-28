@@ -1,0 +1,39 @@
+---
+/** Bloque «Videojuegos» de las páginas de personaje y de la Wiki: los juegos en los que sale. */
+import TarjetaJuego from './TarjetaJuego.astro';
+import type { Juego } from '../lib/videojuegos';
+import { textos } from '../i18n';
+
+interface Props {
+  juegos: Juego[];
+  /** Texto para lectores de pantalla («Juegos con Batman») */
+  etiqueta: string;
+}
+const { juegos, etiqueta } = Astro.props;
+const tx = textos(Astro.url);
+---
+
+{
+  juegos.length > 0 && (
+    <section class="juegos-rel" aria-label={etiqueta}>
+      <h2>{tx.videojuegos.enPersonaje}</h2>
+      <ol>
+        {juegos.map((j) => <TarjetaJuego j={j} />)}
+      </ol>
+    </section>
+  )
+}
+
+<style>
+  .juegos-rel {
+    margin-top: 36px;
+  }
+  ol {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+    gap: 22px 16px;
+  }
+</style>

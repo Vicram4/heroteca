@@ -1,0 +1,17 @@
+titulo: DC Universe Online
+universo: dc
+igdb: 576
+anio: 2011
+sinopsis: Un juego de rol en línea en el que creas tu propio héroe o villano y lo pones a las órdenes de los grandes nombres de DC. Es gratuito y sigue recibiendo episodios con historias nuevas más de una década después.
+sinopsisEn: An online role-playing game where you create your own hero or villain and serve DC’s biggest names. It is free to play and still receives new story episodes more than a decade later.
+personajes:
+  - superman
+  - batman
+  - wonder-woman
+  - lex-luthor
+  - brainiac
+  - joker
+wiki:
+  - metropolis
+  - gotham
+  - liga-de-la-justicia

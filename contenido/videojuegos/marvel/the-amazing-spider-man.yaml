@@ -1,0 +1,12 @@
+titulo: The Amazing Spider-Man
+universo: marvel
+igdb: 1376
+anio: 2012
+saga: spider-man-clasicos
+retirado: true
+sinopsis: "Continúa la historia de la película de Marc Webb: los experimentos de Oscorp con especies cruzadas se descontrolan y Spider-Man tiene que contener la infección en un Manhattan abierto."
+sinopsisEn: "It continues the story of Marc Webb’s film: Oscorp’s cross-species experiments get out of control and Spider-Man has to contain the infection in an open Manhattan."
+personajes:
+  - spider-man
+  - gwen-stacy
+  - tia-may

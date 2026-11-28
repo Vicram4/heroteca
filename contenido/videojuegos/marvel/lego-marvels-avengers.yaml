@@ -1,0 +1,19 @@
+titulo: LEGO Marvel’s Avengers
+universo: marvel
+igdb: 11069
+anio: 2016
+saga: lego-marvel
+sinopsis: "Repasa en versión LEGO las películas de los Vengadores, de la primera a La era de Ultrón, con escenas de Capitán América: El Soldado de Invierno, Iron Man 3 y Thor: El mundo oscuro."
+sinopsisEn: "A LEGO retelling of the Avengers films, from the first one to Age of Ultron, with scenes from Captain America: The Winter Soldier, Iron Man 3 and Thor: The Dark World."
+personajes:
+  - iron-man
+  - capitan-america
+  - thor
+  - hulk
+  - viuda-negra
+  - ojo-de-halcon
+  - ultron
+  - loki
+wiki:
+  - vengadores
+  - shield

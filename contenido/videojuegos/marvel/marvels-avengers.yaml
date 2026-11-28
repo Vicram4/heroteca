@@ -1,0 +1,21 @@
+titulo: Marvel’s Avengers
+universo: marvel
+igdb: 26950
+anio: 2020
+retirado: true
+sinopsis: Una catástrofe en San Francisco hace que los Vengadores se disuelvan. Años después, Kamala Khan, una adolescente con poderes nuevos, intenta volver a reunirlos. Campaña y modo cooperativo con actualizaciones.
+sinopsisEn: A disaster in San Francisco breaks up the Avengers. Years later Kamala Khan, a teenager with new powers, tries to bring them back together. A campaign plus a co-op mode with updates.
+personajes:
+  - ms-marvel
+  - iron-man
+  - capitan-america
+  - thor
+  - hulk
+  - viuda-negra
+  - kate-bishop
+  - ojo-de-halcon
+  - black-panther
+  - spider-man
+wiki:
+  - vengadores
+  - inhumanos

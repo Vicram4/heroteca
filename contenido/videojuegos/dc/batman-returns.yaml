@@ -1,0 +1,13 @@
+titulo: Batman Returns
+universo: dc
+igdb: 4379
+anio: 1992
+saga: batman-clasicos
+sinopsis: "El juego de la segunda película de Burton: Batman se enfrenta al Pingüino y a Catwoman en una Gotham nevada. Tuvo versiones muy distintas en cada consola de la época."
+sinopsisEn: "The game of Burton’s second film: Batman faces the Penguin and Catwoman in a snowy Gotham. Each console of the era got a very different version."
+personajes:
+  - batman
+  - pinguino
+  - catwoman
+wiki:
+  - gotham

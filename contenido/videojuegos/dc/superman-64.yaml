@@ -1,0 +1,15 @@
+titulo: Superman 64
+universo: dc
+igdb: 3005
+anio: 1999
+sinopsis: Lex Luthor atrapa a los amigos de Superman en una Metrópolis virtual y el héroe tiene que superar sus pruebas, empezando por atravesar anillos en el aire. Basado en la serie animada de 1996.
+sinopsisEn: Lex Luthor traps Superman’s friends in a virtual Metropolis and the hero has to pass his tests, starting with flying through rings. Based on the 1996 animated series.
+destacado: Famoso por ser uno de los peores juegos de la historia, y por eso mismo una pieza de culto.
+destacadoEn: Famous as one of the worst games ever made, and a cult piece for that very reason.
+personajes:
+  - superman
+  - lex-luthor
+  - lois-lane
+  - jimmy-olsen
+wiki:
+  - metropolis

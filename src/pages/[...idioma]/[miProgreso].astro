@@ -12,9 +12,12 @@ import Base from '../../layouts/Base.astro';
 import Progreso from '../../components/Progreso.astro';
 import { universosActivos, titulosDe, huecosDeSeccion, huecosPorCarpetas, estiloUniverso, localizar, type Titulo } from '../../lib/datos';
 import { seccionLoc } from '../../i18n/datos';
+import { todosLosJuegos } from '../../lib/videojuegos';
 
 const tx = textos(Astro.url);
 const idioma = idiomaDe(Astro.url);
+const juegos = (await todosLosJuegos(idioma)).filter((j) => !j.proximamente);
+const plantillaJugados = `${tx.videojuegos.titulo}: ${tx.videojuegos.jugados(-1, -2).replace(/^./, (c) => c.toLowerCase())}`.replace('-1', '{n}').replace('-2', '{total}');
 const universos = await Promise.all(
   (await universosActivos()).map(async (u) => {
     const titulos = await titulosDe(u.id);
@@ -51,6 +54,7 @@ const universos = await Promise.all(
             </h2>
             <Progreso ids={secciones.flatMap((x) => x.orden.map((t) => t.id))} />
           </div>
+          <p class="jugados" hidden data-jugados data-plantilla={plantillaJugados} data-ids={juegos.filter((j) => j.universo === u.id).map((j) => j.id).join(' ')}></p>
           <ul class="secciones">
             {secciones.map(({ s, orden }) => (
               <li class="seccion panel" data-seccion>
@@ -93,6 +97,8 @@ const universos = await Promise.all(
 </Base>
 
 <script>
+  import { iniciarJugados } from '../../lib/jugados';
+  iniciarJugados();
   import { leerVistos, guardarVistos, copiaDeVistos, importarVistos, EVENTO } from '../../lib/vistos';
 
   const raiz = document.querySelector<HTMLElement>('[data-mi-progreso]')!;
@@ -139,6 +145,11 @@ const universos = await Promise.all(
 </script>
 
 <style>
+  .jugados {
+    margin: 4px 0 12px;
+    font-weight: 600;
+    color: var(--visto-txt);
+  }
   .mi-progreso {
     padding-block: clamp(20px, 4vw, 36px) 48px;
   }

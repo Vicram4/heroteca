@@ -1,0 +1,19 @@
+titulo: LEGO Marvel Super Heroes 2
+universo: marvel
+igdb: 28815
+anio: 2017
+saga: lego-marvel
+sinopsis: "Kang el Conquistador junta trozos de muchas épocas y realidades en una ciudad imposible, Chronopolis, y los héroes viajan por ella: del Salvaje Oeste a Wakanda, Asgard o la Nueva York de 2099."
+sinopsisEn: "Kang the Conqueror stitches pieces of many eras and realities into an impossible city, Chronopolis, and the heroes travel through it: from the Old West to Wakanda, Asgard or the New York of 2099."
+personajes:
+  - kang
+  - star-lord
+  - iron-man
+  - spider-man
+  - capitan-america
+  - hulk
+  - thor
+  - black-panther
+wiki:
+  - guardianes-de-la-galaxia
+  - wakanda

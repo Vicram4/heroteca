@@ -9,6 +9,7 @@
  *   contenido/visionados/<universo>/<id>.yaml   → órdenes capítulo a capítulo entre series (Crossover de DC)
  *   contenido/wiki/<universo>/<id>.md           → Wiki: equipos, lugares, objetos y conceptos
  *   contenido/en/{personajes,wiki}/<universo>/<id>.md → versión inglesa de los textos de la Wiki
+ *   contenido/videojuegos/<universo>/<id>.yaml   → un videojuego (lo demás lo trae scripts/sincronizar_videojuegos.mjs de IGDB)
  *
  * El identificador de cada entrada es el nombre del archivo, o el de la carpeta
  * si el archivo se llama `index.md` (p. ej. `iron-man`). También es el final de su URL.
@@ -20,6 +21,7 @@ import { defineCollection, reference } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 import { CALIDADES, CLAVES_TIPO, ORDENES_SECCION, PAPELES, TIPOS_SAGA, TIPOS_WIKI } from './config/tipos';
+import { IDS_SAGA_JUEGO } from './config/videojuegos';
 
 /** El id es el nombre del archivo (o de su carpeta si es index.md), sin extensión. */
 const idPorNombreDeArchivo = ({ entry }: { entry: string }) => {
@@ -391,4 +393,43 @@ const visionados = defineCollection({
   }),
 });
 
-export const collections = { universos, sagas, personajes, wiki, textosEn, titulos, visionados };
+/* ------------------------------------------------------------------ */
+/* Videojuegos                                                         */
+/* ------------------------------------------------------------------ */
+const videojuegos = defineCollection({
+  loader: glob({ pattern: '**/*.{yaml,yml}', base: './contenido/videojuegos', generateId: idPorNombreDeArchivo }),
+  schema: z.object({
+    /** Título con el que se vende en España (casi siempre el original). */
+    titulo: z.string(),
+    /** Título en inglés, si es distinto. */
+    tituloEn: z.string().optional(),
+    universo: reference('universos'),
+    /** Id del juego en IGDB (https://www.igdb.com): de ahí salen portada, capturas, plataformas, estudio y nota. */
+    igdb: z.number().int(),
+    /** Año de salida (lo usa la estantería aunque aún no se haya sincronizado). Sin año: sin fecha anunciada. */
+    anio: z.number().int().min(1970).max(2100).optional(),
+    /** Aún no ha salido: va en Próximamente y en la estantería aparte. */
+    proximamente: z.boolean().default(false),
+    saga: z.enum(IDS_SAGA_JUEGO).optional(),
+    /** Sinopsis propia, sin spoilers, en español e inglés. */
+    sinopsis: z.string(),
+    sinopsisEn: z.string(),
+    /** Por qué es importante (una frase). */
+    destacado: z.string().optional(),
+    destacadoEn: z.string().optional(),
+    personajes: z.array(reference('personajes')).default([]),
+    wiki: z.array(reference('wiki')).default([]),
+    /** Películas o series relacionadas de la colección. */
+    titulos: z.array(reference('titulos')).default([]),
+    /** Id de la app en Steam si IGDB no lo trae (para el enlace y los precios). */
+    steam: z.number().int().optional(),
+    /** Plataformas que IGDB pone en otra edición (remasters…): ids de plataforma de IGDB (6 = PC, 167 = PS5…). */
+    masPlataformas: z.array(z.number().int()).default([]),
+    /** Ya no se vende en tiendas digitales (licencias caducadas): se avisa en la ficha. */
+    retirado: z.boolean().default(false),
+    notas: z.string().optional(),
+    notasEn: z.string().optional(),
+  }),
+});
+
+export const collections = { universos, sagas, personajes, wiki, textosEn, titulos, visionados, videojuegos };

@@ -2,6 +2,7 @@
 # Después prepara un resumen de la semana y, si hay algo relevante, lo publica como «issue»: GitHub lo manda por correo.
 # Al subirse, Vercel vuelve a publicar la web sola.
 # Necesita el secreto TMDB_API_TOKEN en GitHub: Settings → Secrets and variables → Actions.
+# Videojuegos y precios (opcional): TWITCH_CLIENT_ID, TWITCH_CLIENT_SECRET e ITAD_API_KEY. Sin ellos ese paso se salta.
 name: Actualizar «Dónde ver» y «Próximamente»
 
 on:
@@ -38,15 +39,27 @@ jobs:
           python scripts/sincronizar_donde_ver.py
           python scripts/sincronizar_proximamente.py
           node scripts/fechas_trailers.mjs
+      - name: Videojuegos y precios (IGDB e IsThereAnyDeal)
+        env:
+          TWITCH_CLIENT_ID: ${{ secrets.TWITCH_CLIENT_ID }}
+          TWITCH_CLIENT_SECRET: ${{ secrets.TWITCH_CLIENT_SECRET }}
+          ITAD_API_KEY: ${{ secrets.ITAD_API_KEY }}
+        run: |
+          if [ -z "$TWITCH_CLIENT_ID" ]; then
+            echo "Sin claves de IGDB en los secretos: se salta"
+            exit 0
+          fi
+          npm ci --ignore-scripts
+          node scripts/sincronizar_videojuegos.mjs
       - name: Subir los cambios
         run: |
-          if git diff --quiet -- datos/donde-ver.json datos/donde-ver-us.json datos/proximamente.json datos/novedades-plataformas.json datos/trailers-fechas.json; then
+          if git diff --quiet -- datos/donde-ver.json datos/donde-ver-us.json datos/proximamente.json datos/novedades-plataformas.json datos/trailers-fechas.json datos/videojuegos.json; then
             echo "Sin cambios"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add datos/donde-ver.json datos/donde-ver-us.json datos/proximamente.json datos/novedades-plataformas.json datos/trailers-fechas.json
+          git add datos/donde-ver.json datos/donde-ver-us.json datos/proximamente.json datos/novedades-plataformas.json datos/trailers-fechas.json datos/videojuegos.json
           git commit -m "Dónde ver y Próximamente: datos actualizados ($(date -u +%Y-%m-%d))"
           git pull --rebase
           git push

@@ -1,0 +1,12 @@
+titulo: "Batman: The Video Game"
+universo: dc
+igdb: 49226
+anio: 1989
+saga: batman-clasicos
+sinopsis: "La adaptación de Sunsoft de la película de Tim Burton para NES: plataformas de acción, saltos en la pared y una dificultad de las de antes, con una de las mejores bandas sonoras de la consola."
+sinopsisEn: "Sunsoft’s NES take on Tim Burton’s film: action platforming, wall jumps and old-school difficulty, with one of the console’s best soundtracks."
+personajes:
+  - batman
+  - joker
+wiki:
+  - gotham

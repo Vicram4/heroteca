@@ -1,0 +1,16 @@
+titulo: "Scribblenauts Unmasked: A DC Comics Adventure"
+universo: dc
+igdb: 5033
+anio: 2013
+sinopsis: "Maxwell y su hermana Lily viajan al universo de DC armados con un cuaderno mágico: cualquier cosa que escribas aparece en pantalla. Miles de personajes y objetos para resolver los problemas de la Liga como quieras."
+sinopsisEn: "Maxwell and his sister Lily travel to the DC universe armed with a magic notebook: whatever you write appears on screen. Thousands of characters and objects to solve the League’s problems any way you like."
+personajes:
+  - batman
+  - superman
+  - wonder-woman
+  - flash
+  - linterna-verde
+  - joker
+wiki:
+  - gotham
+  - metropolis

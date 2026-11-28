@@ -1,0 +1,23 @@
+titulo: "Batman: Arkham Asylum"
+universo: dc
+igdb: 500
+steam: 35140
+anio: 2009
+saga: arkham
+sinopsis: El Joker se deja atrapar para tomar el control del Asilo Arkham y soltar a sus internos. Batman queda encerrado en la isla con ellos y tiene que sobrevivir a una noche entera combinando sigilo, combate y trabajo de detective.
+sinopsisEn: The Joker lets himself be caught so he can seize Arkham Asylum and free its inmates. Locked on the island with them, Batman has to survive one long night using stealth, combat and detective work.
+destacado: "Cambió para siempre los juegos de superhéroes: su combate «Freeflow» y su mezcla de sigilo y exploración se copiaron durante una década."
+destacadoEn: "It changed superhero games for good: its Freeflow combat and its mix of stealth and exploration were copied for a decade."
+personajes:
+  - batman
+  - joker
+  - harley-quinn
+  - killer-croc
+  - espantapajaros
+  - hiedra-venenosa
+  - bane
+  - james-gordon
+  - enigma
+wiki:
+  - arkham
+  - gotham

@@ -1,0 +1,15 @@
+titulo: Spider-Man 2
+universo: marvel
+igdb: 6285
+anio: 2004
+saga: spider-man-clasicos
+sinopsis: El juego de la película de Sam Raimi convirtió Manhattan en un mundo abierto por el que balancearse de verdad, con la telaraña enganchada a los edificios. Peter se enfrenta al Doctor Octopus.
+sinopsisEn: The game of Sam Raimi’s film turned Manhattan into an open world to swing through for real, with the web attached to the buildings. Peter faces Doctor Octopus.
+destacado: Su balanceo físico sirvió de modelo para todos los juegos de Spider-Man posteriores.
+destacadoEn: Its physics-based swinging became the model for every later Spider-Man game.
+personajes:
+  - spider-man
+  - doctor-octopus
+  - mary-jane
+  - tia-may
+  - j-jonah-jameson

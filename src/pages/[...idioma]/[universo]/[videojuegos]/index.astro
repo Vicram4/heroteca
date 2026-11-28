@@ -1,0 +1,234 @@
+---
+import { conIdiomas } from '../../../../i18n';
+/** Estantería de videojuegos de un universo: filtros por plataforma, década y saga, y orden por salida, nota o título. */
+import Base from '../../../../layouts/Base.astro';
+import SubNav from '../../../../components/SubNav.astro';
+import TarjetaJuego from '../../../../components/TarjetaJuego.astro';
+import { universosActivos } from '../../../../lib/datos';
+import { juegosDe } from '../../../../lib/videojuegos';
+import { FAMILIAS, SAGAS_JUEGO } from '../../../../config/videojuegos';
+
+export async function getStaticPaths() {
+  const rutas = [];
+  for (const universo of await universosActivos()) {
+    if ((await juegosDe(universo.id, 'es')).length) rutas.push({ params: { universo: universo.id, videojuegos: 'videojuegos' }, props: { universo } });
+  }
+  return conIdiomas(rutas, () => ({ videojuegos: 'video-games' }));
+}
+import { textos, idiomaDe } from '../../../../i18n';
+import { universoLoc } from '../../../../i18n/datos';
+const tx = textos(Astro.url);
+const idioma = idiomaDe(Astro.url);
+const universo = universoLoc(Astro.props.universo, idioma);
+const todos = await juegosDe(universo.id, idioma);
+const publicados = todos.filter((j) => !j.proximamente);
+const proximos = todos.filter((j) => j.proximamente);
+const familias = FAMILIAS.filter((f) => publicados.some((j) => j.familias.includes(f.id)));
+const decadas = [...new Set(publicados.map((j) => (j.anio ? Math.floor(j.anio / 10) * 10 : 0)).filter(Boolean))].sort();
+const sagas = SAGAS_JUEGO.filter((s) => publicados.some((j) => j.saga?.id === s.id));
+const en = idioma === 'en';
+---
+
+<Base
+  titulo={tx.videojuegos.tituloSeoUniverso(universo.data.nombre)}
+  descripcion={tx.videojuegos.descripcionUniverso(universo.data.nombre, publicados.length)}
+  universo={universo}
+  migas={[{ nombre: 'Heroteca', url: '/' }, { nombre: universo.data.nombre, url: `/${universo.id}/` }, { nombre: tx.videojuegos.titulo, url: `/${universo.id}/videojuegos/` }]}
+  datos={{
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: tx.videojuegos.tituloUniverso(universo.data.nombre),
+    numberOfItems: publicados.length,
+  }}
+>
+  <SubNav slot="subnav" universo={universo} activo="videojuegos" />
+  <div class="contenedor pagina-juegos">
+    <header class="cab">
+      <h1>{tx.videojuegos.tituloUniverso(universo.data.nombre)}</h1>
+      <p>{tx.videojuegos.intro(publicados.length)}</p>
+      <p class="jugados" data-jugados data-ids={publicados.map((j) => j.id).join(' ')} data-plantilla={tx.videojuegos.jugados(-1, -2).replace('-1', '{n}').replace('-2', '{total}')} hidden></p>
+    </header>
+
+    <form class="filtros" aria-label={tx.videojuegos.filtros} data-filtros-juegos>
+      <label>
+        <span>{tx.videojuegos.plataforma}</span>
+        <select name="familia">
+          <option value="">{tx.videojuegos.todas}</option>
+          {familias.map((f) => <option value={f.id}>{en ? f.nombreEn : f.nombre}</option>)}
+        </select>
+      </label>
+      <label>
+        <span>{tx.videojuegos.decada}</span>
+        <select name="decada">
+          <option value="">{tx.videojuegos.todas}</option>
+          {decadas.map((d) => <option value={d}>{tx.videojuegos.decadaTexto(d)}</option>)}
+        </select>
+      </label>
+      {
+        sagas.length > 0 && (
+          <label>
+            <span>{tx.videojuegos.saga}</span>
+            <select name="saga">
+              <option value="">{tx.videojuegos.todas}</option>
+              {sagas.map((s) => <option value={s.id}>{en ? s.nombreEn : s.nombre}</option>)}
+            </select>
+          </label>
+        )
+      }
+      <label>
+        <span>{tx.videojuegos.orden}</span>
+        <select name="orden">
+          <option value="salida">{tx.videojuegos.ordenSalida}</option>
+          <option value="nota">{tx.videojuegos.ordenNota}</option>
+          <option value="titulo">{tx.videojuegos.ordenTitulo}</option>
+        </select>
+      </label>
+      <p class="contador" aria-live="polite" data-contador data-total={publicados.length} data-plantilla={tx.videojuegos.contador(-1, publicados.length).replace('-1', '{n}')}>
+        {tx.videojuegos.contador(publicados.length, publicados.length)}
+      </p>
+    </form>
+
+    <ol class="rejilla" data-rejilla-juegos>
+      {publicados.map((j, i) => <TarjetaJuego j={j} prioridad={i < 6} />)}
+    </ol>
+    <p class="ninguno" data-ninguno hidden>{tx.videojuegos.ninguno}</p>
+
+    {
+      proximos.length > 0 && (
+        <section class="proximos" aria-labelledby="t-proximos">
+          <h2 id="t-proximos">{tx.videojuegos.proximos}</h2>
+          <p>{tx.videojuegos.proximosIntro}</p>
+          <ol class="rejilla">
+            {proximos.map((j) => <TarjetaJuego j={j} />)}
+          </ol>
+        </section>
+      )
+    }
+    <p class="fuente">{tx.videojuegos.fuente}</p>
+  </div>
+</Base>
+
+<script>
+  import { iniciarJugados } from '../../../../lib/jugados';
+  iniciarJugados();
+  const form = document.querySelector<HTMLFormElement>('[data-filtros-juegos]');
+  const rejilla = document.querySelector<HTMLElement>('[data-rejilla-juegos]');
+  if (form && rejilla) {
+    const tarjetas = [...rejilla.querySelectorAll<HTMLElement>('[data-juego]')];
+    const contador = form.querySelector<HTMLElement>('[data-contador]')!;
+    const ninguno = document.querySelector<HTMLElement>('[data-ninguno]')!;
+    const aplicar = () => {
+      const f = new FormData(form);
+      const familia = String(f.get('familia') ?? '');
+      const decada = String(f.get('decada') ?? '');
+      const saga = String(f.get('saga') ?? '');
+      const orden = String(f.get('orden') ?? 'salida');
+      let n = 0;
+      for (const t of tarjetas) {
+        const ok =
+          (!familia || (t.dataset.familias ?? '').split(' ').includes(familia)) &&
+          (!decada || t.dataset.decada === decada) &&
+          (!saga || t.dataset.saga === saga);
+        t.hidden = !ok;
+        if (ok) n++;
+      }
+      const ordenadas = [...tarjetas].sort((a, b) =>
+        orden === 'nota'
+          ? Number(b.dataset.nota) - Number(a.dataset.nota)
+          : orden === 'titulo'
+            ? (a.dataset.tituloOrden ?? '').localeCompare(b.dataset.tituloOrden ?? '')
+            : Number(a.dataset.anio) - Number(b.dataset.anio),
+      );
+      rejilla.append(...ordenadas);
+      contador.textContent = n === tarjetas.length ? (form.dataset.textoTotal ?? '') : (contador.dataset.plantilla ?? '').replace('{n}', String(n));
+      ninguno.hidden = n > 0;
+      // Los filtros quedan en la dirección para poder compartirlos
+      const q = new URLSearchParams();
+      if (familia) q.set('plataforma', familia);
+      if (decada) q.set('decada', decada);
+      if (saga) q.set('saga', saga);
+      if (orden !== 'salida') q.set('orden', orden);
+      history.replaceState(null, '', q.size ? `?${q}` : location.pathname);
+    };
+    form.dataset.textoTotal = contador.textContent?.trim();
+    const q = new URLSearchParams(location.search);
+    const poner = (nombre: string, valor: string | null) => {
+      const s = form.elements.namedItem(nombre) as HTMLSelectElement | null;
+      if (s && valor && [...s.options].some((o) => o.value === valor)) s.value = valor;
+    };
+    poner('familia', q.get('plataforma'));
+    poner('decada', q.get('decada'));
+    poner('saga', q.get('saga'));
+    poner('orden', q.get('orden'));
+    form.addEventListener('change', aplicar);
+    form.addEventListener('submit', (e) => e.preventDefault());
+    if (q.size) aplicar();
+  }
+</script>
+
+<style>
+  .pagina-juegos {
+    padding-bottom: 48px;
+  }
+  .cab {
+    padding-top: clamp(20px, 4vw, 36px);
+  }
+  .cab p {
+    max-width: 70ch;
+    color: var(--txt-2);
+  }
+  .jugados {
+    font-weight: 700;
+    color: var(--visto-txt) !important;
+  }
+  .filtros {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 16px;
+    align-items: end;
+    margin: 18px 0 24px;
+  }
+  .filtros label {
+    display: grid;
+    gap: 4px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--txt-2);
+  }
+  select {
+    font: inherit;
+    font-size: 0.95rem;
+    padding: 7px 10px;
+    border-radius: var(--radio-s);
+    border: 1px solid var(--borde);
+    background: var(--sup);
+    color: var(--txt);
+  }
+  .contador {
+    margin: 0 0 8px auto;
+    font-size: 0.9rem;
+    color: var(--txt-2);
+  }
+  .rejilla {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 26px 18px;
+  }
+  .rejilla :global([hidden]) {
+    display: none;
+  }
+  .proximos {
+    margin-top: 48px;
+  }
+  .proximos > p {
+    color: var(--txt-2);
+  }
+  .fuente {
+    margin-top: 36px;
+    font-size: 0.82rem;
+    color: var(--txt-2);
+  }
+</style>

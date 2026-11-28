@@ -87,6 +87,11 @@ La web convierte ese archivo en algo navegable y respeta **su propia organizaci�
 - **Bilingüe (español e inglés)**: interfaz, datos (títulos, sinopsis, capítulos y carteles en inglés) y direcciones
   traducidas (`/en/marvel/captain-america-the-first-avenger/`), con `hreflang` para los buscadores.
 - **Spoilers ocultos** hasta pulsarlos, aviso de escenas post-créditos y "ver antes / ver después".
+- **Videojuegos**: 58 juegos imprescindibles de Marvel y DC (y 3 anunciados en Próximamente) en una pestaña de cada
+  universo, con filtros por plataforma, década y saga. Cada ficha tiene sinopsis propia, plataformas, estudio, valoración,
+  tráiler, capturas, personajes enlazados y **dónde jugar hoy**: precios de PC en tiendas oficiales (IsThereAnyDeal, en euros
+  o dólares según el idioma) y enlaces a PlayStation Store, Xbox y eShop. Se puede marcar cada juego como «jugado». Los datos
+  vienen de IGDB y se actualizan cada semana. El hueco para enlaces de afiliado está preparado, pero apagado.
 - **Modo claro y oscuro** (sigue al sistema y recuerda la elección), adaptada a móvil; las estanterías recuerdan
   los filtros al volver desde una ficha.
 
@@ -149,11 +154,11 @@ en español y una integración de Astro los traduce al compilar las páginas ing
 ## Estructura
 
 ```
-contenido/   Fichas, personajes, sagas, universos y órdenes de visionado (Markdown + YAML)
+contenido/   Fichas, personajes, sagas, universos, videojuegos y órdenes de visionado (Markdown + YAML)
 datos/       Datos de TMDB ya procesados y correcciones manuales
 scripts/     Extracción de documentos, emparejado con TMDB y generación de fichas (Python)
 src/         Web en Astro: páginas, componentes, esquema, lógica de orden e idiomas (src/i18n)
-.github/     Tarea semanal que actualiza «dónde ver»
+.github/     Tarea semanal que actualiza «dónde ver», Próximamente y los videojuegos
 docs/        Manual de uso y capturas
 ```
 
@@ -171,5 +176,7 @@ Hecho por [Víctor Ramos](https://victorramos.vercel.app/es).
 
 Proyecto de fans sin ánimo de lucro y no oficial. No tiene relación con Marvel, DC, Disney ni Warner Bros.
 Todos los personajes y marcas pertenecen a sus respectivos propietarios.
+
+Datos de videojuegos: [IGDB.com](https://www.igdb.com). Precios de PC: [IsThereAnyDeal](https://isthereanydeal.com).
 
 <img src="public/tmdb.svg" alt="TMDB" height="14"> This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.
