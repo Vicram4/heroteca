@@ -115,6 +115,11 @@ function coincide(nombreSerie, nombres) {
   });
 }
 
+/** Guarda lo que haya; también a mitad, para que una ejecución larga no pierda nada si se corta. */
+function guardar() {
+  writeFileSync(SALIDA, JSON.stringify({ fecha: hoy, fuente: 'Grand Comics Database (comics.org), CC BY-SA 4.0', series, editoriales, detectadas, revisado }, null, 1) + '\n');
+}
+
 /* ---------------------------------------------------------------- Trabajo */
 // Si se han afinado los nombres de una ficha, fuera las ediciones detectadas que ya no encajan (o de cómics que ya no están)
 for (const [id, lista] of Object.entries(detectadas)) {
@@ -136,6 +141,7 @@ try {
     if (s) await guardarSerie(s);
     else console.warn(`  ✗ la serie ${id} no existe en el GCD`);
   }
+  guardar();
   // 2. Detección, por turnos
   const turno = fichas.filter((c) => c.gcdBuscar).sort((a, b) => (TODO ? 0 : (revisado[a.id] ?? '').localeCompare(revisado[b.id] ?? '')));
   for (const c of turno) {
@@ -167,15 +173,13 @@ try {
     if (!detectadas[c.id].length) delete detectadas[c.id];
     revisado[c.id] = hoy;
     revisados++;
+    guardar();
   }
 } catch (e) {
   if (!(e instanceof Cortado)) throw e;
   console.warn(`Parada: ${e.message}. Se guarda lo hecho; la siguiente ejecución sigue por aquí.`);
 }
 
-writeFileSync(
-  SALIDA,
-  JSON.stringify({ fecha: hoy, fuente: 'Grand Comics Database (comics.org), CC BY-SA 4.0', series, editoriales, detectadas, revisado }, null, 1) + '\n',
-);
+guardar();
 const sinRevisar = fichas.filter((c) => c.gcdBuscar && !revisado[c.id]).length;
 console.log(`${peticiones} peticiones · ${revisados} cómics revisados · ${nuevas} ediciones nuevas · ${sinRevisar} cómics sin revisar aún`);
