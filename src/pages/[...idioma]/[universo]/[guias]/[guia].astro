@@ -32,6 +32,8 @@ import { universoLoc, sagaLoc, personajeLoc } from '../../../../i18n/datos';
 import { dondeVer, plataformasIncluidas, paisDe } from '../../../../lib/dondever';
 import { plataformaDeNombre } from '../../../../config/plataformas';
 import { getCollection } from 'astro:content';
+import { especialDe } from '../../../../config/especiales';
+import { todosLosEstrenos, enlaceEstreno } from '../../../../lib/proximamente';
 
 export async function getStaticPaths() {
   const en = await tablasEn();
@@ -327,6 +329,10 @@ const indice = [
   ...(animadas.length ? [{ id: 'animacion', texto: tp.animacion }] : []),
   ...rutas.map((r) => ({ id: r.id, texto: r.titulo })), ...bloques.map((b) => ({ id: b.id, texto: b.titulo })), ...comparaciones.map((c) => ({ id: c.id, texto: c.titulo })), ...(preguntas.length ? [{ id: 'preguntas', texto: tx.guias.faq.titulo }] : []), ...carpetas.map((c) => ({ id: c.id, texto: `${tx.general.carpeta(c.numero)} · ${c.etapa}` }))];
 const colores = (c: BloqueCarpeta) => [...new Set((c.orden ?? []).map((o) => o.t?.id))];
+// Guía de un gran estreno con especial (config/especiales.ts): enlaces a «Todo lo que sabemos» y a su pasatiempo
+const idAntes = GUIAS.find((g) => g.id === guia.id)?.antesDe;
+const especialGuia = especialDe(idAntes);
+const estrenoGuia = idAntes ? todosLosEstrenos().find((e) => e.tmdb.id === idAntes) : undefined;
 ---
 
 <Base
@@ -351,6 +357,14 @@ const colores = (c: BloqueCarpeta) => [...new Set((c.orden ?? []).map((o) => o.t
       </BotonVolver>
       <h1>{guia.titulo}</h1>
       {guia.intro.map((p) => <p class="intro">{p}</p>)}
+      {
+        especialGuia && estrenoGuia && (
+          <p class="intro">
+            <a href={enlaceEstreno(estrenoGuia)}>{tx.especial.sabemos(especialGuia.titulo[idioma])} →</a>
+            {especialGuia.juego && <>{' · '}<a href={especialGuia.juego}>{tx.juegos.doomsday} →</a></>}
+          </p>
+        )
+      }
     </header>
 
     {

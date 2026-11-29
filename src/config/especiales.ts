@@ -67,6 +67,10 @@ export interface Especial {
   fechas: FechaPais[];
   reparto: GrupoReparto[];
   videos: VideoOficial[];
+  /** Pasatiempo del estreno (dirección española), para «Para llegar preparado» */
+  juego?: string;
+  /** Más enlaces para «Para llegar preparado» (direcciones españolas) */
+  preparado?: { url: string; texto: Bilingue }[];
   /** ¿Cuándo llega a la plataforma? (respuesta prudente si no hay fecha) */
   plataforma: { pregunta: Bilingue; respuesta: Bilingue };
   /** Qué viene después: texto y enlaces (direcciones españolas; la versión inglesa se traduce sola) */
@@ -111,7 +115,7 @@ export const ESPECIALES: Record<number, Especial> = {
         en: 'Robert Downey Jr., Iron Man from 2008 to 2019, returns to the MCU in a very different role: Victor von Doom, the Doctor Doom of the comics.',
       },
       {
-        es: 'Reúne a héroes de tres universos: el principal del UMC (Vengadores, Wakanda y los Thunderbolts*, ahora Nuevos Vengadores), el de Los 4 Fantásticos: Primeros pasos y el de los X-Men de las películas de Fox.',
+        es: 'Reúne a héroes de tres universos: el principal del UMC (Vengadores, Wakanda y los Thunderbolts*, ahora Nuevos Vengadores), el de Los Cuatro Fantásticos: Primeros pasos y el de los X-Men de las películas de Fox.',
         en: 'It brings together heroes from three universes: the main MCU one (the Avengers, Wakanda and the Thunderbolts*, now the New Avengers), the one from The Fantastic Four: First Steps and the one from Fox’s X-Men films.',
       },
       {
@@ -259,7 +263,7 @@ export const ESPECIALES: Record<number, Especial> = {
       {
         titulo: { es: 'Los 4 Fantásticos', en: 'The Fantastic Four' },
         texto: {
-          es: 'De su propio universo, el de Los 4 Fantásticos: Primeros pasos.',
+          es: 'De su propio universo, el de Los Cuatro Fantásticos: Primeros pasos.',
           en: 'From their own universe, the one in The Fantastic Four: First Steps.',
         },
         vienen: ['los-cuatro-fantasticos-primeros-pasos'],
@@ -304,6 +308,11 @@ export const ESPECIALES: Record<number, Especial> = {
         ],
       },
     ],
+    juego: '/pasatiempos/llegas-preparado-a-doomsday/',
+    preparado: [
+      { url: '/comics/rutas-de-lectura/#antes-de-doomsday', texto: { es: 'Cómics de Doctor Doom para leer antes', en: 'Doctor Doom comics to read first' } },
+      { url: '/marvel/personajes/doctor-doom/', texto: { es: 'Doctor Doom en el cine y en los cómics', en: 'Doctor Doom on screen and in the comics' } },
+    ],
     videos: [
       { fecha: '2025-12-23', titulo: { es: 'Avance: Steve Rogers volverá', en: 'Teaser: Steve Rogers will return' }, youtube: { es: 'K0Fr7n19SPU', en: 'UiMg566PREA' } },
       { fecha: '2025-12-30', titulo: { es: 'Avance: Thor volverá', en: 'Teaser: Thor will return' }, youtube: { es: 'CijeC0RTpbA', en: '1clWprLC5Ak' } },
@@ -320,7 +329,7 @@ export const ESPECIALES: Record<number, Especial> = {
     plataforma: {
       pregunta: { es: '¿Cuándo llega Vengadores: Doomsday a Disney+?', en: 'When is Avengers: Doomsday coming to Disney+?' },
       respuesta: {
-        es: 'Disney no ha anunciado la fecha: primero se estrena solo en cines. Como referencia, Thunderbolts* y Los 4 Fantásticos: Primeros pasos llegaron a Disney+ unos tres o cuatro meses después de su estreno en cines, pero no es una fecha confirmada. Esta página se actualizará cuando se anuncie.',
+        es: 'Disney no ha anunciado la fecha: primero se estrena solo en cines. Como referencia, Thunderbolts* y Los Cuatro Fantásticos: Primeros pasos llegaron a Disney+ unos tres o cuatro meses después de su estreno en cines, pero no es una fecha confirmada. Esta página se actualizará cuando se anuncie.',
         en: 'Disney hasn’t announced a date: it opens in cinemas only. For reference, Thunderbolts* and The Fantastic Four: First Steps reached Disney+ about three to four months after their theatrical release, but that is not a confirmed date. This page will be updated once it’s announced.',
       },
     },

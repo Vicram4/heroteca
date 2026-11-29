@@ -25,6 +25,7 @@ import { comicsDeTitulo } from '../lib/comics';
 import TarjetaComic from './TarjetaComic.astro';
 import EspecialEstreno from './EspecialEstreno.astro';
 import { especialDe } from '../config/especiales';
+import { todosLosEstrenos, estadoEstreno, enlaceEstreno, fechaDe as fechaEstreno } from '../lib/proximamente';
 import { textos, idiomaDe, nombreTipo, LOCALE } from '../i18n';
 
 interface Props {
@@ -189,6 +190,17 @@ const preguntas: { p: string; r: Parte[] }[] = [];
   if (tmdbEs?.nota && (tmdbEs.votos ?? 0) >= 50) preguntas.push({ p: r.qNota(q), r: [r.nota(tmdbEs.nota.toLocaleString(LOCALE[idioma], { minimumFractionDigits: 1 }))] });
 }
 const acentoTipo = d.tipo === 'pelicula' ? 'oro' : d.tipo === 'serie' ? 'plata' : 'ninguno';
+// «La historia continúa en…»: si este título está en la guía de un gran estreno que aún no ha llegado (o en el
+// «de dónde vienen» de su reparto), enlaza a su especial. Desaparece solo cuando se estrena.
+const paisFicha = paisDe(idioma);
+const continua = todosLosEstrenos()
+  .map((e) => ({ e, x: especialDe(e.tmdb.id) }))
+  .filter(({ e, x }) => x && estadoEstreno(e, paisFicha) === 'proximo' && e.tmdb.id !== d.tmdb?.id)
+  .find(({ e, x }) => {
+    const enGuia = GUIAS.some((g) => g.antesDe === e.tmdb.id && (g.rutas ?? []).some((r) => r.ids.includes(t.id)));
+    return enGuia || x!.reparto.some((g) => g.vienen?.includes(t.id));
+  });
+const continuaGuia = continua && GUIAS.find((g) => g.antesDe === continua.e.tmdb.id);
 ---
 
 <article class:list={['ficha', `t-${t.tipo}`, `brillo-${acentoTipo}`]}>
@@ -310,8 +322,21 @@ const acentoTipo = d.tipo === 'pelicula' ? 'oro' : d.tipo === 'serie' ? 'plata' 
         )
       }
 
+      {
+        continua && (
+          <section class="panel continua" aria-labelledby="titulo-continua">
+            <h2 class="h-panel" id="titulo-continua">{tx.especial.continuaTitulo}</h2>
+            <p>{tx.especial.continua(continua.x!.titulo[idioma], new Date(`${fechaEstreno(continua.e, paisFicha)}T00:00:00Z`).toLocaleDateString(LOCALE[idioma], { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }))}</p>
+            <p>
+              <a href={enlaceEstreno(continua.e)}>{tx.especial.sabemos(continua.x!.titulo[idioma])} →</a>
+              {continuaGuia && <>{' · '}<a href={`/${continuaGuia.universo}/guias/${continuaGuia.id}/`}>{guiaLoc(continuaGuia, idioma).titulo} →</a></>}
+            </p>
+          </section>
+        )
+      }
+
       {/* Especial de gran estreno (config/especiales.ts): sigue en la ficha cuando Próximamente ya redirige aquí */}
-      {especialDe(d.tmdb?.id) && <EspecialEstreno especial={especialDe(d.tmdb?.id)!} sinTrailer />}
+      {especialDe(d.tmdb?.id) && <EspecialEstreno especial={especialDe(d.tmdb?.id)!} id={d.tmdb!.id} sinTrailer />}
 
       <DondeVer id={t.id} titulo={t.corto} busqueda={d.titulo} />
 

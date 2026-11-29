@@ -11,15 +11,21 @@ import { textos, idiomaDe, LOCALE } from '../i18n';
 import { paginaDeActor, claveActor } from '../lib/actores';
 import { titulosDe, localizar } from '../lib/datos';
 import Trailer from './Trailer.astro';
+import { partesDe } from '../lib/datos';
+import { aDireccion, OPCIONES_INICIALES, textoDuracion } from '../lib/maraton';
+import { GUIAS, guiaLoc } from '../config/guias';
+import { JUEGOS, textoJuego } from '../config/juegos';
 
 interface Props {
   especial: Especial;
+  /** Id de TMDB: para su guía «Qué ver antes de…» (antesDe en config/guias.ts) */
+  id: number;
   /** Imagen de fondo de TMDB para el tráiler destacado */
   fondo?: string;
   /** Qué partes pintar (la ficha no repite el tráiler, que ya tiene) */
   sinTrailer?: boolean;
 }
-const { especial: x, fondo, sinTrailer = false } = Astro.props;
+const { especial: x, id, fondo, sinTrailer = false } = Astro.props;
 const tx = textos(Astro.url);
 const t = tx.especial;
 const idioma = idiomaDe(Astro.url);
@@ -40,6 +46,14 @@ const videos = [...x.videos].sort((a, b) => b.fecha.localeCompare(a.fecha));
 const [destacado, ...anteriores] = videos;
 const conDoblaje = x.doblaje && (x.doblaje.castellano.length > 0 || x.doblaje.latino.length > 0);
 const finalPublicado = x.final?.publicado === true;
+
+// «Para llegar preparado»: la guía, un maratón de su primera ruta ya montado (/maraton/#t=…) y el pasatiempo
+const guiaBase = GUIAS.find((g) => g.antesDe === id);
+const guia = guiaBase && guiaLoc(guiaBase, idioma);
+const imprescindible = (guiaBase?.rutas?.[0]?.ids ?? []).filter((i) => titulos.has(i));
+const minutos = imprescindible.reduce((n, i) => n + partesDe(titulos.get(i)!).reduce((a, b) => a + b, 0), 0);
+const maraton = imprescindible.length ? `/maraton/${aDireccion(imprescindible, OPCIONES_INICIALES)}` : undefined;
+const juego = x.juego ? JUEGOS.find((j) => x.juego!.includes(j.id)) : undefined;
 ---
 
 <section class="panel especial" aria-labelledby="t-sabemos">
@@ -59,6 +73,25 @@ const finalPublicado = x.final?.publicado === true;
     </ul>
   </details>
 </section>
+
+{
+  (guia || maraton || juego) && (
+    <section class="panel" aria-labelledby="t-preparado">
+      <h2 class="h-panel" id="t-preparado">{t.preparado}</h2>
+      <ul class="enlaces">
+        {guia && guiaBase && (
+          <li>
+            <a href={`/${guiaBase.universo}/guias/${guiaBase.id}/`}>{guia.titulo} →</a>
+            <span class="nota-m"> {guia.descripcion}</span>
+          </li>
+        )}
+        {maraton && <li><a href={maraton}>{t.maraton(textoDuracion(minutos))} →</a></li>}
+        {juego && <li><a href={x.juego}>{t.juego(textoJuego(tx.juegos, juego.clave).nombre)} →</a></li>}
+        {(x.preparado ?? []).map((e) => <li><a href={e.url}>{e.texto[idioma]} →</a></li>)}
+      </ul>
+    </section>
+  )
+}
 
 {
   finalPublicado && (
@@ -199,6 +232,10 @@ const finalPublicado = x.final?.publicado === true;
 </section>
 
 <style>
+  /* Las secciones son hijas de la rejilla de la página: sin esto, la tabla ensancha toda la columna en el móvil */
+  section {
+    min-width: 0;
+  }
   .especial h3,
   .grupo h3,
   .panel h3 {
@@ -270,6 +307,35 @@ const finalPublicado = x.final?.publicado === true;
     color: var(--txt-2);
     font-size: 0.88rem;
   }
+  /* Móvil: cada país en un bloque (país y fecha arriba, detalle debajo) */
+  @media (max-width: 600px) {
+    .fechas thead {
+      display: none;
+    }
+    .fechas,
+    .fechas tbody,
+    .fechas tr {
+      display: block;
+    }
+    .fechas tr {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 2px 12px;
+      padding: 8px 10px;
+      border-bottom: 1px solid var(--borde);
+    }
+    .fechas th,
+    .fechas td {
+      padding: 0;
+      border: 0;
+    }
+    .fechas td:nth-child(2) {
+      text-align: right;
+    }
+    .fechas td.detalle {
+      grid-column: 1 / -1;
+    }
+  }
   .chip.duda {
     margin-left: 6px;
     font-size: 0.75rem;
@@ -279,7 +345,7 @@ const finalPublicado = x.final?.publicado === true;
     margin: 0;
     padding: 0;
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 165px), 1fr));
     gap: 8px;
   }
   .reparto li {

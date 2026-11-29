@@ -121,47 +121,6 @@ const actualizado = larga(fechaProximamente().toISOString().slice(0, 10));
     </section>
 
     {
-      guiaAntes && (
-        <section class="panel">
-          <h2 class="h-panel">{p.antesDeVerla}</h2>
-          <p><a href={`/${guiaAntes.universo}/guias/${guiaAntes.id}/`}>{guiaAntes.titulo} →</a></p>
-          <p class="nota">{guiaAntes.descripcion}</p>
-        </section>
-      )
-    }
-
-    {especial && <EspecialEstreno especial={especial} fondo={x.fondo ?? undefined} />}
-
-    {
-      x.trailer && !especial && (
-        <section class="panel">
-          <h2 class="h-panel">{p.trailer}</h2>
-          <Trailer id={x.trailer} titulo={x.titulo} fondo={x.fondo ?? undefined} />
-        </section>
-      )
-    }
-
-    <section class="panel">
-      <h2 class="h-panel">{p.datos}</h2>
-      <dl class="datos">
-        {u && <><dt>{p.universoDato}</dt><dd>{u.data.nombre}</dd></>}
-        <dt>{p.tipoDato}</dt><dd>{tipoTexto}</dd>
-        {
-          e.cines?.ES || e.cines?.US ? (
-            <>
-              {e.cines?.ES && <><dt>{p.cinesEspana}</dt><dd><time datetime={e.cines.ES}>{larga(e.cines.ES)}</time></dd></>}
-              {e.cines?.US && <><dt>{p.cinesEeuu}</dt><dd><time datetime={e.cines.US}>{larga(e.cines.US)}</time></dd></>}
-            </>
-          ) : (
-            <><dt>{estado === 'sinFecha' ? p.fechaUltima : p.fechaDato}</dt><dd><time datetime={dia}>{larga(dia)}</time></dd></>
-          )
-        }
-      </dl>
-      <p class="nota">{p.nota(actualizado)}</p>
-      <p class="nota"><a href={enlaceTmdb(e, idioma)} rel="noopener">{p.enTmdb} ↗</a></p>
-    </section>
-
-    {
       esPeli && estado !== 'sinFecha' && (
         <section class="panel faq">
           <h2 class="h-panel">{p.faq}</h2>
@@ -197,6 +156,47 @@ const actualizado = larga(fechaProximamente().toISOString().slice(0, 10));
         </section>
       )
     }
+
+    {
+      guiaAntes && !especial && (
+        <section class="panel">
+          <h2 class="h-panel">{p.antesDeVerla}</h2>
+          <p><a href={`/${guiaAntes.universo}/guias/${guiaAntes.id}/`}>{guiaAntes.titulo} →</a></p>
+          <p class="nota">{guiaAntes.descripcion}</p>
+        </section>
+      )
+    }
+
+    {especial && <EspecialEstreno especial={especial} id={e.tmdb.id} fondo={x.fondo ?? undefined} />}
+
+    {
+      x.trailer && !especial && (
+        <section class="panel">
+          <h2 class="h-panel">{p.trailer}</h2>
+          <Trailer id={x.trailer} titulo={x.titulo} fondo={x.fondo ?? undefined} />
+        </section>
+      )
+    }
+
+    <section class="panel">
+      <h2 class="h-panel">{p.datos}</h2>
+      <dl class="datos">
+        {u && <><dt>{p.universoDato}</dt><dd>{u.data.nombre}</dd></>}
+        <dt>{p.tipoDato}</dt><dd>{tipoTexto}</dd>
+        {
+          e.cines?.ES || e.cines?.US ? (
+            <>
+              {e.cines?.ES && <><dt>{p.cinesEspana}</dt><dd><time datetime={e.cines.ES}>{larga(e.cines.ES)}</time></dd></>}
+              {e.cines?.US && <><dt>{p.cinesEeuu}</dt><dd><time datetime={e.cines.US}>{larga(e.cines.US)}</time></dd></>}
+            </>
+          ) : (
+            <><dt>{estado === 'sinFecha' ? p.fechaUltima : p.fechaDato}</dt><dd><time datetime={dia}>{larga(dia)}</time></dd></>
+          )
+        }
+      </dl>
+      <p class="nota">{p.nota(actualizado)}</p>
+      <p class="nota"><a href={enlaceTmdb(e, idioma)} rel="noopener">{p.enTmdb} ↗</a></p>
+    </section>
 
     {estado === 'proximo' && <AvisosCalendario e={e} />}
 
