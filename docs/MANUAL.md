@@ -415,7 +415,12 @@ lo que ya se haya estrenado desde la última actualización.
   - **Escenas poscréditos, a mano, el día del estreno:** en `src/config/estrenos.ts`, con el id de TMDB de la película,
     `postCreditos: { escenas: n, es: [...], en: [...] }` (un texto por escena; salen ocultos tras aviso de spoiler).
     `escenas: 0` dice que no tiene. Sin escribir, antes del estreno dice «Se sabrá el día del estreno» y después «Todavía
-    no hay datos confirmados». Para Doomsday (id 1003596) la entrada ya está preparada.
+    no hay datos confirmados». Si el estreno tiene especial con el final explicado publicado, las escenas salen de ahí.
+  - **Correcciones a TMDB** en el mismo archivo, que `src/lib/proximamente.ts` aplica al cargar los datos (la
+    sincronización semanal no las pisa): `cines: { ES: 'AAAA-MM-DD' }` cuando TMDB va retrasado con la fecha de un país, y
+    `duracion: { minutos, oficial: false, fuente: { es, en } }` para una duración aproximada, que se presenta como «unas
+    2 h 30 min, según…» y no va a los datos estructurados. Doomsday las usa: España el 17 de diciembre (TMDB decía el 18) y
+    unos 150 minutos según Joe Russo. Cuando TMDB tenga el dato bueno, se borran (`scripts/comprobar_estreno.mjs` avisa).
   - No se indexan en buscadores las que no tienen sinopsis en ese idioma ni las que redirigen a una ficha.
   - **«Ponlo en tu web»:** cada estreno por llegar ofrece un código `<iframe>` para que blogs y foros pongan su cuenta
     atrás (vista previa y botón «Copiar código» en la propia página). La cuenta atrás está en `/insertar/<ruta>/` (inglés:
@@ -438,22 +443,65 @@ lo que ya se haya estrenado desde la última actualización.
   se calculan al compilar; la web se compila a diario). La cuenta atrás grande también enlaza la guía cuando el estreno
   destacado la tiene (`CuentaAtras.astro`).
 
-### Día del estreno de Vengadores: Doomsday (18 de diciembre de 2026)
+### Especiales de gran estreno
 
-La ficha está preparada como borrador en `docs/borradores/vengadores-doomsday/index.md` (número 102 del UMC, fase 6,
-`verAntes` con lo imprescindible de su guía). Fuera de `contenido/` no se publica, así que la página de cuenta atrás
-`/proximamente/vengadores-doomsday/`, que ya recibe visitas, sigue igual hasta el estreno. Pasos:
+Para los estrenos que más se buscan hay un especial en `src/config/especiales.ts` (clave: id de TMDB). Lo pinta
+`src/components/EspecialEstreno.astro` en la página de Próximamente y, cuando ya hay ficha, en la ficha (así no se pierde
+cuando Próximamente pasa a redirigir). El primero es Vengadores: Doomsday (1003596). Contiene:
 
-1. **El mismo día 18:** escenas poscréditos en `src/config/estrenos.ts` (id 1003596) a partir de críticas fiables. La
-   página de Próximamente las muestra enseguida. Publicar.
-2. **Cuando TMDB tenga reparto y datos (uno o dos días después):** mover el borrador a
+- **Todo lo que sabemos**: frases con datos confirmados por el estudio o medios fiables, **lo que no está confirmado**
+  dicho como tal, la fecha de revisión (`revisado`, se muestra) y las fuentes. Nunca se presenta un rumor como dato.
+- **Para llegar preparado**: la guía con `antesDe`, un maratón de su primera ruta ya montado (`/maraton/#t=…`, con las
+  horas calculadas), el pasatiempo del estreno (`juego`) y más enlaces (`preparado`).
+- **Fecha de estreno por país** (`fechas`): país, fecha, `confirmada` o `sinConfirmar` (las fuentes no coinciden o solo lo
+  dice una), nota y fuente. La fila del país del idioma se resalta; en el móvil cada país es un bloque.
+- **Quién es quién** (`reparto`): grupos con actor y personaje, enlazados a sus páginas si existen, una nota opcional y
+  `vienen` (fichas de las que viene ese grupo). Reparto y dirección (`direccion`) van también a los datos estructurados.
+- **Tráileres y avances oficiales** (`videos`): claves de YouTube de cada idioma, sacadas de los vídeos oficiales de TMDB
+  (`/movie/<id>/videos` con `language=es-ES` y `en-US`). El más reciente se ve con la fachada de siempre; los demás, en lista.
+- **¿Cuándo llega a la plataforma?** (`plataforma`): en «Preguntas rápidas». Sin fecha anunciada, se dice así y se da la
+  referencia de las últimas películas sin presentarla como fecha.
+- **¿Qué viene después?** (`despues`) y, opcional, **doblaje** (`doblaje`, en castellano y latino, con fuente).
+- **Final explicado** (`final`): ver abajo.
+
+Además, mientras el estreno está por llegar, las fichas que salen en su guía o en el `vienen` del reparto muestran «La
+historia continúa» con enlaces al especial y a la guía; la guía enlaza «Todo lo que sabemos» y el pasatiempo; y la
+portada añade «Todo lo que sabemos» al aviso de la guía. Con el final publicado y hasta 45 días después del estreno, la
+portada muestra «Ya en cines» con el final explicado.
+
+**Final explicado:** `/<universo>/<ruta>/final-explicado/` (en inglés `/en/<universo>/<ruta en>/ending-explained/`,
+`src/pages/[...idioma]/[universo]/[clave]/[final].astro`). Solo se genera con `final.publicado: true`. Lleva las escenas
+poscréditos (`momento` durante o después), cómo acaba, los cameos y qué significa, cada parte oculta tras un aviso de
+spoiler; y las fuentes. Se escribe con textos propios a partir de **al menos dos críticas fiables** publicadas ese día.
+
+### Día del estreno de Vengadores: Doomsday (jueves 17 de diciembre de 2026 en España)
+
+Estrena el 16 en Reino Unido, el 17 en España y casi toda Latinoamérica, y el 18 en EE. UU. La ficha está preparada como
+borrador en `docs/borradores/vengadores-doomsday/index.md` (número 102 del UMC, fase 6, `verAntes` con lo imprescindible
+de su guía). Fuera de `contenido/` no se publica, así que `/proximamente/vengadores-doomsday/`, que ya recibe visitas,
+sigue igual hasta el estreno.
+
+`node scripts/comprobar_estreno.mjs` dice en cada momento qué falta (✓ hecho, ! revisar, ✗ falta) y termina con error si
+falta algo después del estreno. Pasos:
+
+1. **Antes (días 14-16):** con el estreno mundial (14) y el de Reino Unido (16) salen las primeras críticas. Revisar el
+   especial: reparto confirmado, duración (si ya es oficial, `oficial: true` o borrar la corrección cuando TMDB la tenga),
+   doblaje si se ha publicado, fechas por país y `revisado`.
+2. **El día 17, por la mañana:** con al menos dos críticas fiables, rellenar `final` en `src/config/especiales.ts`
+   (escenas poscréditos, cómo acaba, cameos, qué significa y fuentes, en español e inglés) y poner `publicado: true`. Quitar
+   de `sinConfirmar` lo que ya se sabe. Las escenas pasan solas a «Preguntas rápidas»; la portada muestra «Ya en cines».
+   Comprobar, compilar y publicar.
+3. **Cuando TMDB tenga reparto y datos (uno o dos días después):** mover el borrador a
    `contenido/titulos/marvel/vengadores-doomsday/index.md` y borrar sus dos líneas de aviso; copiar las escenas en
    `conexiones.postCreditos` (con `momento`, `texto` y `textoEn`); buscar su `epoca` (la compilación avisa si falta).
-3. Sincronizar: `.venv/Scripts/python.exe scripts/sincronizar_tmdb.py marvel` y lo mismo con `--ingles` (sin los datos
-   ingleses la ficha inglesa sale en `/en/marvel/vengadores-doomsday/` en lugar de `/en/marvel/avengers-doomsday/`), luego
-   `node scripts/fechas_trailers.mjs` y, si hay actores nuevos con página, `scripts/sincronizar_actores.py` tras compilar.
-4. Al compilar, la página de Próximamente pasa a redirigir a la ficha (la marca `ficha` la pone la sincronización semanal
-   de Próximamente; también se puede esperar al lunes).
+4. Sincronizar: `.venv/Scripts/python.exe scripts/sincronizar_tmdb.py marvel` y lo mismo con `--ingles` (sin los datos
+   ingleses la ficha inglesa sale en `/en/marvel/vengadores-doomsday/` en lugar de `/en/marvel/avengers-doomsday/`, y el
+   final explicado inglés no coincidiría con ella), luego `node scripts/fechas_trailers.mjs` y, si hay actores nuevos con
+   página, `scripts/sincronizar_actores.py` tras compilar.
+5. Al compilar, la página de Próximamente pasa a redirigir a la ficha (la marca `ficha` la pone la sincronización semanal
+   de Próximamente; también se puede esperar al lunes). La ficha conserva el especial.
+6. Después: cuando Disney anuncie la fecha de Disney+, actualizar `plataforma`. Pasadas unas semanas, mover el pasatiempo
+   al final de la lista en `src/config/juegos.ts`.
 
 ## Instalar como aplicación
 
@@ -654,14 +702,14 @@ Página `/estadisticas/` (`/en/stats/`), enlazada en el pie. Todo se calcula al 
 ## Pasatiempos
 
 **Compartir resultado:** Heroedle, Trivia diaria, Cartel pixelado, Adivina el personaje, Conecta a los actores (solo al
-ganar) y ¿Qué héroe eres? tienen el botón «Compartir resultado». Usa `src/lib/compartir.ts`: en pantallas táctiles abre
+ganar), ¿Qué héroe eres? y ¿Llegas preparado a Doomsday? tienen el botón «Compartir resultado». Usa `src/lib/compartir.ts`: en pantallas táctiles abre
 el menú de compartir del sistema (WhatsApp, Telegram…) y, si no lo hay o en el ordenador, copia el texto y muestra
 «Resultado copiado.». El texto lleva el nombre del juego, la puntuación, cuadraditos por ronda (🟩 acierto con 4-5
 puntos, 🟨 acierto con menos, ⬛ fallo) y el enlace.
 
 Página `/pasatiempos/` (`/en/games/`), siempre a la vista: botón **«Juegos»** en la cabecera (en el móvil, solo el icono) y
-bloque **«¿Jugamos?»** en la portada con los cuatro primeros. Once juegos que funcionan en el navegador con los datos de
-la web, sin cuentas:
+bloque **«¿Jugamos?»** en la portada con los cuatro primeros. Doce juegos que funcionan en el navegador, sin cuentas; once
+se montan con los datos de la web:
 
 - **Heroedle** (`JuegoHeroedle.astro`): el personaje del día, el mismo para todo el mundo (se calcula con la fecha). Seis
   intentos que comparan universo, primera aparición, títulos e intérpretes, con flechas. La partida del día se guarda en el
@@ -682,6 +730,11 @@ la web, sin cuentas:
 - **Trivia diaria** (`JuegoTrivia.astro`): cinco preguntas al día, iguales para todos y en los dos idiomas (año, dirección,
   duración, la más larga de cuatro y escena de créditos), con películas de al menos 300 votos y la dirección según TMDB. La pregunta de escenas solo usa
   datos seguros: dos momentos confirmados o una escena con fuente en la ficha. Guarda la partida y la racha en el navegador.
+- **¿Llegas preparado a Doomsday?** (`JuegoQuiz.astro`): diez preguntas escritas a mano en `src/config/quiz.ts`, sin
+  spoilers del estreno, cada una con su explicación y la ficha de la respuesta (`buena` es la posición de la respuesta
+  correcta; las opciones se barajan en cada partida). Al final, la puntuación, la guía «Qué ver antes de…», «Compartir
+  resultado» y «Jugar otra vez». Va segundo en la lista mientras dure el estreno. Para otro estreno: otra lista en
+  `quiz.ts`, otra entrada en `JUEGOS` y sus textos.
 - **Bingo de maratón** (`JuegoBingo.astro`): cartón de 5×5 al azar con el centro libre; los momentos están en
   `src/config/bingo.ts` (añade los nuevos al final, porque el cartón se guarda por posición). Avisa de línea y de bingo.
 

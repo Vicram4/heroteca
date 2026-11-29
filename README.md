@@ -36,7 +36,8 @@ La web convierte ese archivo en algo navegable y respeta **su propia organizaci�
 - **Dónde ver**: plataformas de suscripción, alquiler y compra de cada título (España en la versión española,
   EE. UU. en la inglesa), con datos de JustWatch que se **actualizan solos cada semana**. Además, una página por
   plataforma (Disney+, HBO Max, Netflix y Prime Video) con todo lo que incluye su suscripción (`/donde-ver/`).
-- **Pasatiempos**: once juegos hechos con los datos de la colección, entre ellos Heroedle (un personaje al día), trivia
+- **Pasatiempos**: doce juegos, once hechos con los datos de la colección y un test para un gran estreno («¿Llegas
+  preparado a Doomsday?», preguntas escritas a mano sin spoilers), entre ellos Heroedle (un personaje al día), trivia
   diaria, conecta a los actores, bingo de maratón, cartel pixelado y ¿qué héroe eres? Seis de ellos tienen botón «Compartir
   resultado» (en el móvil abre el menú de compartir del teléfono; en el ordenador copia el texto). Cada juego explica
   «Cómo se juega» y enlaza a otros cuatro, con títulos pensados para buscadores.
@@ -50,6 +51,12 @@ La web convierte ese archivo en algo navegable y respeta **su propia organizaci�
   Las películas responden a «cuándo se estrena», «cuánto dura» y «¿tiene escenas poscréditos?», y hay una página de
   estrenos por mes (`/estrenos/diciembre-2026/`) y otra por año (`/estrenos/2027/`, de 1966 a 2028), que junta lo ya
   estrenado de la colección con lo que viene.
+- **Especiales de gran estreno** (el primero, Vengadores: Doomsday): en su página de Próximamente, todo lo que se
+  sabe con fuentes y fecha de revisión, lo que no está confirmado dicho como tal, **fechas de estreno por país**
+  (España, Latinoamérica, EE. UU. y Reino Unido), quién es quién en el reparto enlazado a actores y personajes,
+  tráileres oficiales, cuándo llega a la plataforma y qué viene después. Las fichas de lo que lleva al estreno lo
+  anuncian, y el día del estreno se publica una página de **final explicado y escenas poscréditos** con avisos de
+  spoiler. Un script (`scripts/comprobar_estreno.mjs`) dice qué falta ese día.
 - **¿Qué veo?**: encuesta de 7 preguntas (universo, tiempo, tono, imagen real o animación, plataformas, personaje
   favorito y nivel) que recomienda títulos con la nota de TMDB, la calificación por edades y lo que ya has visto.
   Funciona entera en el navegador.
@@ -95,11 +102,11 @@ La web convierte ese archivo en algo navegable y respeta **su propia organizaci�
   tráiler, capturas, personajes enlazados y **dónde jugar hoy**: precios de PC en tiendas oficiales (IsThereAnyDeal, en euros
   y en dólares) y enlaces a PlayStation Store, Xbox y eShop. Se puede marcar cada juego como «jugado». Los datos
   vienen de IGDB y se actualizan cada semana. El hueco para enlaces de afiliado está preparado, pero apagado.
-- **Cómics**: 80 cómics clave de Marvel y DC (sagas, etapas, eventos y novelas gráficas) en una página general
+- **Cómics**: 83 cómics clave de Marvel y DC (sagas, etapas, eventos y novelas gráficas) en una página general
   (`/comics/`) y en una pestaña de cada universo, con filtros por universo, tipo, década, personaje, grupo y si tienen
   película o serie. Cada ficha tiene sinopsis propia, por qué importa, autores, **ediciones en España** (la recomendada
   primero y las anteriores) y las películas y series que inspiró; esas fichas muestran a su vez «Basada en el cómic».
-  Diez **rutas de lectura** ordenadas (`/comics/rutas-de-lectura/`) con anterior y siguiente en cada ficha. Se puede marcar
+  Once **rutas de lectura** ordenadas (`/comics/rutas-de-lectura/`) con anterior y siguiente en cada ficha. Se puede marcar
   cada cómic como «leído». Sin portadas (sus derechos son de las editoriales). Cada semana se buscan solas en el
   Grand Comics Database ediciones españolas nuevas de cada cómic, que aparecen en su ficha marcadas «GCD». Cada ficha
   muestra también el precio de portada original en EE. UU. de su primer número (Metron) y enlaza a su **precio de reventa**

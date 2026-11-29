@@ -234,8 +234,8 @@ export const SEO_JUEGOS: Record<Juego['clave'], Record<'es' | 'en', TextoSeo>> =
   },
   doomsday: {
     es: {
-      titulo: 'Test de Vengadores: Doomsday: ¿llegas preparado? (sin spoilers)',
-      descripcion: 'Diez preguntas sobre Endgame, Thunderbolts*, Los Cuatro Fantásticos, Wakanda y los X-Men para saber si llegas preparado a Vengadores: Doomsday. Sin spoilers y gratis.',
+      titulo: 'Test de Vengadores: Doomsday: ¿llegas preparado?',
+      descripcion: 'Diez preguntas sobre Endgame, Thunderbolts*, los 4 Fantásticos, Wakanda y los X-Men para saber si llegas preparado a Vengadores: Doomsday. Sin spoilers.',
       pasos: [
         'Responde diez preguntas sobre las películas que llevan a Doomsday y lo que ha anunciado Marvel.',
         'Cada respuesta explica el porqué y enlaza la ficha de la película.',
