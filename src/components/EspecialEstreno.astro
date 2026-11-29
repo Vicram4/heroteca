@@ -1,0 +1,343 @@
+---
+/**
+ * Especial de un gran estreno (src/config/especiales.ts): todo lo que se sabe, fechas por país, quién es quién,
+ * tráileres oficiales, qué viene después y, si ya está publicado, el enlace al final explicado.
+ * Se pinta en la página de Próximamente del estreno y, cuando ya tiene ficha, en la ficha (así el contenido no se
+ * pierde cuando Próximamente pasa a redirigir). Los enlaces van en español: en /en/ los traduce la integración.
+ */
+import { getCollection } from 'astro:content';
+import type { Especial } from '../config/especiales';
+import { textos, idiomaDe, LOCALE } from '../i18n';
+import { paginaDeActor, claveActor } from '../lib/actores';
+import { titulosDe, localizar } from '../lib/datos';
+import Trailer from './Trailer.astro';
+
+interface Props {
+  especial: Especial;
+  /** Imagen de fondo de TMDB para el tráiler destacado */
+  fondo?: string;
+  /** Qué partes pintar (la ficha no repite el tráiler, que ya tiene) */
+  sinTrailer?: boolean;
+}
+const { especial: x, fondo, sinTrailer = false } = Astro.props;
+const tx = textos(Astro.url);
+const t = tx.especial;
+const idioma = idiomaDe(Astro.url);
+const larga = (dia: string) => new Date(`${dia}T00:00:00Z`).toLocaleDateString(LOCALE[idioma], { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const titulo = x.titulo[idioma];
+
+// Fechas: por fecha y, a igual fecha, la del país del idioma primero
+const miPais = idioma === 'en' ? 'US' : 'ES';
+const fechas = [...x.fechas].sort((a, b) => a.fecha.localeCompare(b.fecha) || (a.codigo === miPais ? -1 : b.codigo === miPais ? 1 : 0));
+
+// Enlaces del reparto: página de personaje (si existe) y de actor (si tiene)
+const personajes = new Set((await getCollection('personajes')).filter((p) => p.data.universo.id === x.universo).map((p) => p.id));
+const actores = await paginaDeActor();
+const titulos = new Map((await titulosDe(x.universo)).map((u) => [u.id, localizar(u, idioma)]));
+const totalReparto = x.reparto.reduce((n, g) => n + g.miembros.length, 0);
+
+const videos = [...x.videos].sort((a, b) => b.fecha.localeCompare(a.fecha));
+const [destacado, ...anteriores] = videos;
+const conDoblaje = x.doblaje && (x.doblaje.castellano.length > 0 || x.doblaje.latino.length > 0);
+const finalPublicado = x.final?.publicado === true;
+---
+
+<section class="panel especial" aria-labelledby="t-sabemos">
+  <h2 class="h-panel" id="t-sabemos">{t.sabemos(titulo)}</h2>
+  <ul class="hechos">
+    {x.hechos.map((h) => <li>{h[idioma]}</li>)}
+  </ul>
+  <h3>{t.sinConfirmar}</h3>
+  <ul class="hechos dudas">
+    {x.sinConfirmar.map((h) => <li>{h[idioma]}</li>)}
+  </ul>
+  <p class="nota">{t.revisado(larga(x.revisado))}</p>
+  <details class="fuentes">
+    <summary>{t.fuentes}</summary>
+    <ul>
+      {x.fuentes.map((f) => <li><a href={f.url} rel="noopener">{f.nombre}</a></li>)}
+    </ul>
+  </details>
+</section>
+
+{
+  finalPublicado && (
+    <section class="panel aviso-final">
+      <h2 class="h-panel">{t.finalTitulo}</h2>
+      <p>{t.finalAviso}</p>
+      <p><a class="pastilla" href={`/${x.universo}/${x.ruta.es}/final-explicado/`}>{t.finalTitulo} →</a></p>
+    </section>
+  )
+}
+
+<section class="panel" aria-labelledby="t-fechas">
+  <h2 class="h-panel" id="t-fechas">{t.fechas}</h2>
+  <p class="nota arriba">{t.fechasAyuda}</p>
+  <div class="tabla-scroll">
+    <table class="fechas">
+      <thead>
+        <tr><th scope="col">{t.pais}</th><th scope="col">{t.fecha}</th><th scope="col">{t.detalle}</th></tr>
+      </thead>
+      <tbody>
+        {
+          fechas.map((f) => (
+            <tr class:list={[{ mio: f.codigo === miPais }]}>
+              <th scope="row">{f.pais[idioma]}</th>
+              <td>
+                <time datetime={f.fecha}>{larga(f.fecha)}</time>
+                {f.estado === 'sinConfirmar' && <span class="chip duda">{t.porConfirmar}</span>}
+              </td>
+              <td class="detalle">
+                {f.nota && <>{f.nota[idioma]} · </>}
+                <a href={f.fuente.url} rel="noopener">{f.fuente.nombre}</a>
+              </td>
+            </tr>
+          ))
+        }
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="panel" aria-labelledby="t-reparto">
+  <h2 class="h-panel" id="t-reparto">{t.reparto}</h2>
+  <p class="nota arriba">{t.repartoAyuda(totalReparto)}</p>
+  {
+    x.reparto.map((g) => (
+      <div class="grupo">
+        <h3>{g.titulo[idioma]}</h3>
+        {g.texto && <p class="nota">{g.texto[idioma]}</p>}
+        <ul class="reparto">
+          {g.miembros.map((m) => {
+            const actor = actores.get(claveActor(m.actor));
+            return (
+              <li>
+                <span class="actor">{actor ? <a href={`/actores/${actor}/`}>{m.actor}</a> : m.actor}</span>
+                <span class="personaje">
+                  {m.pagina && personajes.has(m.pagina) ? <a href={`/${x.universo}/personajes/${m.pagina}/`}>{m.personaje[idioma]}</a> : m.personaje[idioma]}
+                </span>
+                {m.nota && <span class="nota-m">{m.nota[idioma]}</span>}
+              </li>
+            );
+          })}
+        </ul>
+        {
+          g.vienen && g.vienen.some((id) => titulos.has(id)) && (
+            <p class="vienen">
+              {t.vienen}{' '}
+              {g.vienen
+                .filter((id) => titulos.has(id))
+                .map((id, i) => (
+                  <>
+                    {i > 0 && ' · '}
+                    <a href={`/${x.universo}/${id}/`}>{titulos.get(id)!.corto}</a>
+                  </>
+                ))}
+            </p>
+          )
+        }
+      </div>
+    ))
+  }
+</section>
+
+{
+  conDoblaje && x.doblaje && (
+    <section class="panel" aria-labelledby="t-doblaje">
+      <h2 class="h-panel" id="t-doblaje">{t.doblaje}</h2>
+      <div class="dos-col">
+        {[
+          [t.doblajeCastellano, x.doblaje.castellano],
+          [t.doblajeLatino, x.doblaje.latino],
+        ].map(([nombre, lista]) =>
+          (lista as { personaje: string; voz: string }[]).length > 0 ? (
+            <div>
+              <h3>{nombre as string}</h3>
+              <ul class="reparto">
+                {(lista as { personaje: string; voz: string }[]).map((v) => (
+                  <li><span class="actor">{v.voz}</span><span class="personaje">{v.personaje}</span></li>
+                ))}
+              </ul>
+            </div>
+          ) : null,
+        )}
+      </div>
+      <p class="nota"><a href={x.doblaje.fuente.url} rel="noopener">{x.doblaje.fuente.nombre}</a></p>
+    </section>
+  )
+}
+
+{
+  destacado && (
+    <section class="panel" aria-labelledby="t-videos">
+      <h2 class="h-panel" id="t-videos">{t.videos}</h2>
+      <p class="nota arriba">{t.videosAyuda}</p>
+      {!sinTrailer && (
+        <>
+          <h3>{destacado.titulo[idioma]} · <time datetime={destacado.fecha}>{larga(destacado.fecha)}</time></h3>
+          <Trailer id={destacado.youtube[idioma]} titulo={`${titulo}: ${destacado.titulo[idioma]}`} fondo={fondo} />
+        </>
+      )}
+      <ol class="videos">
+        {(sinTrailer ? videos : anteriores).map((v) => (
+          <li>
+            <time datetime={v.fecha}>{larga(v.fecha)}</time>
+            <a href={`https://www.youtube.com/watch?v=${v.youtube[idioma]}`} rel="noopener">{v.titulo[idioma]} ↗</a>
+          </li>
+        ))}
+      </ol>
+    </section>
+  )
+}
+
+<section class="panel" aria-labelledby="t-despues">
+  <h2 class="h-panel" id="t-despues">{t.despues}</h2>
+  <p>{x.despues.texto[idioma]}</p>
+  <ul class="enlaces">
+    {x.despues.enlaces.map((e) => <li><a href={e.url}>{e.texto[idioma]} →</a></li>)}
+  </ul>
+</section>
+
+<style>
+  .especial h3,
+  .grupo h3,
+  .panel h3 {
+    margin: 18px 0 6px;
+    font: 700 1.05rem var(--f-titulo);
+  }
+  .hechos {
+    margin: 0;
+    padding-left: 1.2em;
+    display: grid;
+    gap: 8px;
+    max-width: 75ch;
+  }
+  .dudas li::marker {
+    content: '? ';
+    color: var(--txt-2);
+  }
+  .nota {
+    margin: 12px 0 0;
+    font-size: 0.88rem;
+    color: var(--txt-2);
+    max-width: 75ch;
+  }
+  .nota.arriba {
+    margin: 0 0 12px;
+  }
+  .fuentes {
+    margin-top: 10px;
+    font-size: 0.88rem;
+  }
+  .fuentes summary {
+    cursor: pointer;
+    color: var(--txt-2);
+  }
+  .fuentes ul {
+    margin: 8px 0 0;
+    padding-left: 1.2em;
+  }
+  .tabla-scroll {
+    overflow-x: auto;
+  }
+  .fechas {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+  }
+  .fechas th,
+  .fechas td {
+    text-align: left;
+    padding: 8px 10px;
+    border-bottom: 1px solid var(--borde);
+    vertical-align: top;
+  }
+  .fechas thead th {
+    color: var(--txt-2);
+    font-weight: 600;
+  }
+  .fechas tbody th {
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .fechas tr.mio {
+    background: color-mix(in srgb, var(--acento, #e62429) 10%, transparent);
+  }
+  .fechas td time {
+    white-space: nowrap;
+  }
+  .detalle {
+    color: var(--txt-2);
+    font-size: 0.88rem;
+  }
+  .chip.duda {
+    margin-left: 6px;
+    font-size: 0.75rem;
+  }
+  .reparto {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 8px;
+  }
+  .reparto li {
+    display: grid;
+    gap: 2px;
+    padding: 9px 12px;
+    border: 1px solid var(--borde);
+    border-radius: 10px;
+    background: var(--sup);
+  }
+  .actor {
+    font-weight: 600;
+  }
+  .personaje {
+    color: var(--txt-2);
+    font-size: 0.92rem;
+  }
+  .nota-m {
+    font-size: 0.82rem;
+    color: var(--txt-2);
+    font-style: italic;
+  }
+  .vienen {
+    margin: 10px 0 0;
+    font-size: 0.9rem;
+  }
+  .grupo + .grupo {
+    margin-top: 8px;
+  }
+  .dos-col {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 16px;
+  }
+  .videos {
+    list-style: none;
+    margin: 14px 0 0;
+    padding: 0;
+    display: grid;
+    gap: 6px;
+  }
+  .videos li {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 12px;
+  }
+  .videos time {
+    color: var(--txt-2);
+    min-width: 12ch;
+    font-size: 0.9rem;
+  }
+  .enlaces {
+    margin: 10px 0 0;
+    padding-left: 1.2em;
+    display: grid;
+    gap: 6px;
+  }
+  .aviso-final {
+    border-color: var(--acento, #e62429);
+  }
+</style>

@@ -29,6 +29,8 @@ import { EXTRAS_ESTRENOS } from '../../../config/estrenos';
 import Spoiler from '../../../components/Spoiler.astro';
 import { SITE } from '../../../config/site';
 import AvisosCalendario from '../../../components/AvisosCalendario.astro';
+import EspecialEstreno from '../../../components/EspecialEstreno.astro';
+import { especialDe } from '../../../config/especiales';
 
 const { e } = Astro.props as { e: Estreno };
 const idioma = idiomaDe(Astro.url);
@@ -66,6 +68,9 @@ const respuestaDura = e.duracion && e.duracionAprox && extra.duracion?.fuente
 // «Ponlo en tu web»: código <iframe> de la cuenta atrás insertable ([insertar]/[estreno].astro)
 const rutaInsertar = idioma === 'en' ? `/en/embed/${e.ruta.en}/` : `/insertar/${e.ruta.es}/`;
 const codigoInsertar = `<iframe src="${new URL(rutaInsertar, SITE.url).href}" title="${p.insertarIframe(x.titulo).replace(/"/g, '&quot;')}" width="100%" height="200" style="border:0;max-width:560px;border-radius:14px" loading="lazy"></iframe>`;
+// Especial de gran estreno (config/especiales.ts): todo lo que se sabe, fechas por país, reparto, tráileres…
+const especial = especialDe(e.tmdb?.id);
+const reparto = especial?.reparto.flatMap((g) => g.miembros.map((m) => ({ '@type': 'Person', name: m.actor })));
 const actualizado = larga(fechaProximamente().toISOString().slice(0, 10));
 ---
 
@@ -86,6 +91,7 @@ const actualizado = larga(fechaProximamente().toISOString().slice(0, 10));
     ...(estado === 'sinFecha' ? {} : { datePublished: dia }),
     ...(e.duracion && !e.duracionAprox ? { duration: `PT${Math.floor(e.duracion / 60)}H${e.duracion % 60}M` } : {}),
     ...(video ? { trailer: video } : {}),
+    ...(reparto ? { actor: reparto, director: especial!.direccion.map((name) => ({ '@type': 'Person', name })) } : {}),
   }}
 >
   <div class="contenedor estreno-pagina" style={estiloUniverso(uBase)}>
@@ -118,8 +124,10 @@ const actualizado = larga(fechaProximamente().toISOString().slice(0, 10));
       )
     }
 
+    {especial && <EspecialEstreno especial={especial} fondo={x.fondo ?? undefined} />}
+
     {
-      x.trailer && (
+      x.trailer && !especial && (
         <section class="panel">
           <h2 class="h-panel">{p.trailer}</h2>
           <Trailer id={x.trailer} titulo={x.titulo} fondo={x.fondo ?? undefined} />
@@ -162,6 +170,14 @@ const actualizado = larga(fechaProximamente().toISOString().slice(0, 10));
               <p>{texto}</p>
             </Spoiler>
           ))}
+          {
+            especial && (
+              <>
+                <h3>{especial.plataforma.pregunta[idioma]}</h3>
+                <p>{especial.plataforma.respuesta[idioma]}</p>
+              </>
+            )
+          }
           {
             guiaAntes && (
               <>
