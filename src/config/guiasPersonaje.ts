@@ -180,6 +180,74 @@ export const GUIAS_PERSONAJE: Guia[] = [
   {
     ...base,
     universo: 'marvel',
+    id: 'peliculas-de-los-4-fantasticos-en-orden',
+    idEn: 'fantastic-four-movies-in-order',
+    peliculasDe: 'de los 4 Fantásticos',
+    personajes: ['mr-fantastico', 'mujer-invisible', 'antorcha-humana', 'la-cosa', 'doctor-doom', 'silver-surfer'],
+    titulo: 'Todas las películas de los 4 Fantásticos en orden',
+    tituloSeo: 'Películas de los 4 Fantásticos en orden: de 1994 a Primeros pasos',
+    descripcion:
+      'Las cinco películas de los 4 Fantásticos en orden de estreno y por versiones, de la inédita de 1994 a Primeros pasos, que lleva a Vengadores: Doomsday.',
+    intro: [
+      'Los 4 Fantásticos han tenido cuatro versiones en el cine y ninguna continúa a la anterior: la inédita de 1994, las dos de Tim Story de 2005 y 2007, el reinicio de 2015 y Los Cuatro Fantásticos: Primeros pasos, de 2025, la primera dentro del Universo Marvel Cinematográfico (UMC).',
+      'El equipo de Primeros pasos vuelve en Vengadores: Doomsday (diciembre de 2026), frente a Doctor Doom, su gran enemigo de los cómics.',
+    ],
+    consejo:
+      'No. Cada versión empieza de cero y se entiende sola. Para Vengadores: Doomsday solo cuenta Primeros pasos.',
+    versiones: [
+      {
+        titulo: 'La película inédita de 1994',
+        texto: 'Producida por Roger Corman con muy poco presupuesto y nunca estrenada oficialmente; se ha visto sobre todo en copias piratas.',
+        ids: ['the-fantastic-four-1994'],
+        en: {
+          titulo: 'The unreleased 1994 film',
+          texto: 'Produced by Roger Corman on a tiny budget and never officially released; most people have seen it through bootleg copies.',
+        },
+      },
+      {
+        titulo: 'Las películas de Tim Story (Ioan Gruffudd y Jessica Alba)',
+        texto: 'Con Chris Evans como Antorcha Humana, años antes de ser Capitán América. La segunda presenta a Silver Surfer y a Galactus.',
+        ids: ['los-4-fantasticos-2005', 'los-4-fantasticos-y-silver-surfer'],
+        en: {
+          titulo: 'Tim Story’s films (Ioan Gruffudd and Jessica Alba)',
+          texto: 'With Chris Evans as the Human Torch, years before he became Captain America. The second one introduces the Silver Surfer and Galactus.',
+        },
+      },
+      {
+        titulo: 'El reinicio de 2015 (Miles Teller)',
+        texto: 'Una versión más seria y juvenil, con Miles Teller, Kate Mara, Michael B. Jordan y Jamie Bell.',
+        ids: ['cuatro-fantasticos'],
+        en: {
+          titulo: 'The 2015 reboot (Miles Teller)',
+          texto: 'A more serious, younger take, with Miles Teller, Kate Mara, Michael B. Jordan and Jamie Bell.',
+        },
+      },
+      {
+        titulo: 'En el Universo Marvel Cinematográfico (Pedro Pascal)',
+        texto: 'Primeros pasos transcurre en una Tierra de estética retrofuturista de los años sesenta, distinta de la del resto del UMC. El equipo sigue en Vengadores: Doomsday.',
+        ids: ['los-cuatro-fantasticos-primeros-pasos'],
+        en: {
+          titulo: 'In the Marvel Cinematic Universe (Pedro Pascal)',
+          texto: 'First Steps takes place on a retro-futuristic sixties Earth, separate from the rest of the MCU. The team returns in Avengers: Doomsday.',
+        },
+      },
+    ],
+    en: {
+      peliculasDe: 'the Fantastic Four',
+      titulo: 'Every Fantastic Four movie in order',
+      tituloSeo: 'Fantastic Four movies in order: from 1994 to First Steps',
+      descripcion:
+        'The five Fantastic Four films in release order and by version, from the unreleased 1994 film to First Steps, which leads into Avengers: Doomsday.',
+      intro: [
+        'The Fantastic Four have had four film versions and none continues the previous one: the unreleased 1994 film, Tim Story’s two films from 2005 and 2007, the 2015 reboot and The Fantastic Four: First Steps, from 2025, the first inside the Marvel Cinematic Universe (MCU).',
+        'The First Steps team returns in Avengers: Doomsday (December 2026), facing Doctor Doom, their great comics foe.',
+      ],
+      consejo: 'No. Each version starts from scratch and stands on its own. For Avengers: Doomsday, only First Steps matters.',
+    },
+  },
+  {
+    ...base,
+    universo: 'marvel',
     id: 'peliculas-de-hulk-en-orden',
     idEn: 'hulk-movies-in-order',
     peliculasDe: 'de Hulk',

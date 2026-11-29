@@ -312,6 +312,7 @@ export const ESPECIALES: Record<number, Especial> = {
     preparado: [
       { url: '/comics/rutas-de-lectura/#antes-de-doomsday', texto: { es: 'Cómics de Doctor Doom para leer antes', en: 'Doctor Doom comics to read first' } },
       { url: '/marvel/personajes/doctor-doom/', texto: { es: 'Doctor Doom en el cine y en los cómics', en: 'Doctor Doom on screen and in the comics' } },
+      { url: '/marvel/guias/peliculas-de-los-4-fantasticos-en-orden/', texto: { es: 'Todas las películas de los 4 Fantásticos en orden', en: 'Every Fantastic Four movie in order' } },
     ],
     videos: [
       { fecha: '2025-12-23', titulo: { es: 'Avance: Steve Rogers volverá', en: 'Teaser: Steve Rogers will return' }, youtube: { es: 'K0Fr7n19SPU', en: 'UiMg566PREA' } },
