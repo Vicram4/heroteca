@@ -33,7 +33,7 @@ La web convierte ese archivo en algo navegable y respeta **su propia organizaci�
 - **Preguntas rápidas**: cada ficha responde a las dudas típicas de los buscadores (dónde verla, cuánto dura, si tiene escena poscréditos, en qué orden va, qué ver antes, cuándo transcurre y cuándo se estrenó), solo cuando el dato se conoce.
 - **«Si te gustó…»**: cada ficha propone hasta 6 títulos parecidos del mismo universo, puntuados por personajes en común (pesados por rareza), saga, dirección, formato y géneros, con el motivo a la vista.
 - **Banda sonora**: compositor en la ficha técnica, álbum de la banda sonora (y de la partitura) para escuchar en la propia ficha con Apple Music o abrir en Spotify y YouTube Music, y las canciones conocidas que suenan en títulos como Guardianes de la Galaxia o Deadpool.
-- **Dónde ver**: plataformas de suscripción, alquiler y compra de cada título (España en la versión española,
+- **Dónde ver**: plataformas de suscripción, alquiler y compra de cada título (España y México en la versión española,
   EE. UU. en la inglesa), con datos de JustWatch que se **actualizan solos cada semana**. Además, una página por
   plataforma (Disney+, HBO Max, Netflix y Prime Video) con todo lo que incluye su suscripción (`/donde-ver/`).
 - **Pasatiempos**: doce juegos, once hechos con los datos de la colección y un test para un gran estreno («¿Llegas

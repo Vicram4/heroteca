@@ -44,6 +44,8 @@ reparto:
 tmdb:
   id: 505642
   tipo: movie
+personajes:
+- { personaje: namora, actor: Mabel Cadena }
 fuente: 002 Fichas PELÍCULAS UMC.pptx · diapositiva 31; 001 Índices.pptx · diapositiva 11
 imagenes:
 - src: ./portada.jpg
