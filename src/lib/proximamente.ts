@@ -8,6 +8,7 @@
  */
 import archivo from '../../datos/proximamente.json';
 import type { Idioma } from '../i18n';
+import { EXTRAS_ESTRENOS } from '../config/estrenos';
 
 interface Textos {
   titulo: string;
@@ -28,6 +29,8 @@ export interface Estreno {
   cines?: Partial<Record<'ES' | 'US', string>>;
   /** Películas: duración en minutos, cuando TMDB ya la conoce */
   duracion?: number;
+  /** La duración no es oficial (corregida a mano en config/estrenos.ts) */
+  duracionAprox?: boolean;
   temporada?: number | null;
   episodio?: number | null;
   /** «universo/ficha» si ya está en la colección */
@@ -39,6 +42,19 @@ export interface Estreno {
 }
 
 const datos = archivo as unknown as { fecha: string; estrenos: Estreno[]; archivo?: Estreno[] };
+
+/** Correcciones a mano de config/estrenos.ts (fecha de cines por país y duración), que ganan a TMDB. */
+function corregir(e: Estreno): Estreno {
+  const x = EXTRAS_ESTRENOS[e.tmdb?.id];
+  if (!x || e.tipo !== 'pelicula') return e;
+  return {
+    ...e,
+    ...(x.cines ? { cines: { ...e.cines, ...x.cines } } : {}),
+    ...(x.duracion ? { duracion: x.duracion.minutos, duracionAprox: !x.duracion.oficial } : {}),
+  };
+}
+datos.estrenos = datos.estrenos.map(corregir);
+datos.archivo = datos.archivo?.map(corregir);
 const estrenos = datos.estrenos;
 const archivados = new Set((datos.archivo ?? []).map((e) => e.clave));
 

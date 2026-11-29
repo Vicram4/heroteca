@@ -1190,6 +1190,8 @@ export const ES = {
     faqDuraR: (h: number, m: number, total: number, prevista: boolean) =>
       prevista ? `Según TMDB, unas ${h} h ${m} min (${total} minutos). Es una duración prevista y puede cambiar hasta el estreno.` : `${h} h ${m} min (${total} minutos), según TMDB.`,
     faqDuraNo: 'Todavía no se ha publicado la duración oficial.',
+    faqDuraAprox: (h: number, m: number, total: number, fuente: string) =>
+      `Unas ${h} h${m ? ` ${m} min` : ''} (${total} minutos), según ${fuente}. Todavía no hay duración oficial, así que puede variar un poco.`,
     faqPos: (t: string) => `¿Tiene ${t} escenas poscréditos?`,
     faqPosNo: 'No tiene escenas poscréditos: no hace falta esperar al final de los créditos.',
     faqPosSi: (n: number) => (n === 1 ? 'Sí, tiene 1 escena poscréditos: conviene quedarse hasta el final.' : `Sí, tiene ${n} escenas poscréditos: conviene quedarse hasta el final.`),
@@ -2370,6 +2372,8 @@ export const EN: Textos = {
     faqDuraR: (h, m, total, prevista) =>
       prevista ? `According to TMDB, about ${h} h ${m} min (${total} minutes). It’s an expected runtime and may change before release.` : `${h} h ${m} min (${total} minutes), according to TMDB.`,
     faqDuraNo: 'The official runtime has not been published yet.',
+    faqDuraAprox: (h, m, total, fuente) =>
+      `About ${h} h${m ? ` ${m} min` : ''} (${total} minutes), according to ${fuente}. There’s no official runtime yet, so it may vary slightly.`,
     faqPos: (t) => `Does ${t} have post-credits scenes?`,
     faqPosNo: 'It has no post-credits scenes: no need to wait until the end of the credits.',
     faqPosSi: (n) => (n === 1 ? 'Yes, it has 1 post-credits scene: stay until the end.' : `Yes, it has ${n} post-credits scenes: stay until the end.`),

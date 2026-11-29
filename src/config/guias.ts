@@ -164,11 +164,11 @@ export const GUIAS: Guia[] = [
       },
       {
         titulo: 'Los X-Men de siempre',
-        texto: 'Patrick Stewart, Ian McKellen, James Marsden, Rebecca Romijn y Alan Cumming vuelven a sus papeles. Días del futuro pasado cambia el final de la trilogía original, así que conviene verla al final.',
+        texto: 'Patrick Stewart (1940-2026), Ian McKellen, James Marsden, Kelsey Grammer, Rebecca Romijn y Alan Cumming vuelven a sus papeles. Días del futuro pasado cambia el final de la trilogía original, así que conviene verla al final.',
         ids: ['x-men', 'x-men-2', 'x-men-la-decision-final', 'x-men-dias-del-futuro-pasado'],
         en: {
           titulo: 'The original X-Men',
-          texto: 'Patrick Stewart, Ian McKellen, James Marsden, Rebecca Romijn and Alan Cumming return to their roles. Days of Future Past changes the original trilogy’s ending, so it’s best watched last.',
+          texto: 'Patrick Stewart (1940-2026), Ian McKellen, James Marsden, Kelsey Grammer, Rebecca Romijn and Alan Cumming return to their roles. Days of Future Past changes the original trilogy’s ending, so it’s best watched last.',
         },
       },
     ],

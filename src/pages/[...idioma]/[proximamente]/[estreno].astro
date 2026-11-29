@@ -60,7 +60,9 @@ const escenasPos = pos ? (idioma === 'en' ? pos.en : pos.es) ?? [] : [];
 const respuestaPos = pos ? (pos.escenas === 0 ? p.faqPosNo : p.faqPosSi(pos.escenas)) : estado === 'proximo' ? p.faqPosAntes : p.faqPosSinDatos;
 const cuando = p.faqCuandoR(e.cines?.ES ? larga(e.cines.ES) : '', e.cines?.US ? larga(e.cines.US) : '') ;
 const respuestaCuando = e.cines?.ES || e.cines?.US ? cuando : p.faqCuandoR(larga(dia), '');
-const respuestaDura = e.duracion ? p.faqDuraR(Math.floor(e.duracion / 60), e.duracion % 60, e.duracion, estado === 'proximo') : p.faqDuraNo;
+const respuestaDura = e.duracion && e.duracionAprox && extra.duracion?.fuente
+  ? p.faqDuraAprox(Math.floor(e.duracion / 60), e.duracion % 60, e.duracion, extra.duracion.fuente[idioma])
+  : e.duracion ? p.faqDuraR(Math.floor(e.duracion / 60), e.duracion % 60, e.duracion, estado === 'proximo') : p.faqDuraNo;
 // «Ponlo en tu web»: código <iframe> de la cuenta atrás insertable ([insertar]/[estreno].astro)
 const rutaInsertar = idioma === 'en' ? `/en/embed/${e.ruta.en}/` : `/insertar/${e.ruta.es}/`;
 const codigoInsertar = `<iframe src="${new URL(rutaInsertar, SITE.url).href}" title="${p.insertarIframe(x.titulo).replace(/"/g, '&quot;')}" width="100%" height="200" style="border:0;max-width:560px;border-radius:14px" loading="lazy"></iframe>`;
@@ -82,7 +84,7 @@ const actualizado = larga(fechaProximamente().toISOString().slice(0, 10));
     ...(x.sinopsis ? { description: x.sinopsis } : {}),
     ...(x.poster ? { image: imagenTmdb(x.poster, 'w780') } : {}),
     ...(estado === 'sinFecha' ? {} : { datePublished: dia }),
-    ...(e.duracion ? { duration: `PT${Math.floor(e.duracion / 60)}H${e.duracion % 60}M` } : {}),
+    ...(e.duracion && !e.duracionAprox ? { duration: `PT${Math.floor(e.duracion / 60)}H${e.duracion % 60}M` } : {}),
     ...(video ? { trailer: video } : {}),
   }}
 >
