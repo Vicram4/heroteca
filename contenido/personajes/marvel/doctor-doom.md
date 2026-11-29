@@ -22,11 +22,11 @@ Stan Lee y Jack Kirby lo crean para *The Fantastic Four* #5, de julio de 1962. E
 ## Momentos clave en los cómics
 
 - **[Las Guerras Secretas](/marvel/comics/las-guerras-secretas-1984/)** (1984): el Todopoderoso reúne a héroes y villanos en un planeta lejano, y Doom acaba robándole su poder casi infinito.
-- **Emperador Doom** (1987): en esta novela gráfica consigue controlar la mente de toda la humanidad y descubre que gobernar el mundo lo aburre.
-- **Triunfo y tormento** (1989): se alía con [Doctor Strange](/marvel/personajes/doctor-strange/) para rescatar el alma de su madre del infierno, una de sus historias más humanas.
-- **Los libros de Doom** (2005-2006): Ed Brubaker y Pablo Raimondi cuentan su vida desde la infancia, contada por él mismo.
+- **Emperador Muerte** (1987): en esta novela gráfica consigue controlar la mente de toda la humanidad y descubre que gobernar el mundo lo aburre.
+- **[Triunfo y tormento](/marvel/comics/triunfo-y-tormento/)** (1989): se alía con [Doctor Strange](/marvel/personajes/doctor-strange/) para rescatar el alma de su madre del infierno, una de sus historias más humanas.
+- **[Los libros de Muerte](/marvel/comics/los-libros-de-muerte/)** (2005-2006): Ed Brubaker y Pablo Raimondi cuentan su vida desde la infancia, contada por él mismo.
 - **[Secret Wars](/marvel/comics/secret-wars-2015/)** (2015): cuando el multiverso se destruye, Doom salva lo que puede y se convierte en el dios emperador de Mundo de Batalla.
-- **One World Under Doom** (2025): se convierte en Hechicero Supremo y se declara gobernante de toda la Tierra.
+- **[Un mundo bajo Muerte](/marvel/comics/un-mundo-bajo-muerte/)** (2025): se convierte en Hechicero Supremo y se declara gobernante de toda la Tierra.
 
 ## En pantalla
 
@@ -36,7 +36,7 @@ Joseph Culp lo interpreta en la inédita [The Fantastic Four](/marvel/the-fantas
 
 ### Universo Cinematográfico
 
-Marvel anunció en la Comic-Con de San Diego de julio de 2024 que Robert Downey Jr., el Iron Man de 2008 a 2019, sería Doctor Doom. ||Asoma en la escena poscréditos de [Los 4 Fantásticos: Primeros pasos](/marvel/los-cuatro-fantasticos-primeros-pasos/), con el rostro oculto.|| Es el villano de [Vengadores: Doomsday](/proximamente/vengadores-doomsday/), que dirigen Anthony y Joe Russo.
+Marvel anunció en la Comic-Con de San Diego de julio de 2024 que Robert Downey Jr., el Iron Man de 2008 a 2019, sería Doctor Doom. ||Asoma en la escena poscréditos de [Los Cuatro Fantásticos: Primeros pasos](/marvel/los-cuatro-fantasticos-primeros-pasos/), con el rostro oculto.|| Es el villano de [Vengadores: Doomsday](/proximamente/vengadores-doomsday/), que dirigen Anthony y Joe Russo.
 
 ### Animación
 

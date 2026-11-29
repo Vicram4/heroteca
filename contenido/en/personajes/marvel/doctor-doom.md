@@ -8,10 +8,10 @@ Stan Lee and Jack Kirby create him for *The Fantastic Four* #5, from July 1962. 
 
 - **[Secret Wars](/marvel/comics/las-guerras-secretas-1984/)** (1984): the Beyonder gathers heroes and villains on a distant planet, and Doom ends up stealing his nearly infinite power.
 - **Emperor Doom** (1987): in this graphic novel he takes control of every human mind and discovers that ruling the world bores him.
-- **Triumph and Torment** (1989): he teams up with [Doctor Strange](/marvel/personajes/doctor-strange/) to rescue his mother's soul from hell, one of his most human stories.
-- **Books of Doom** (2005-2006): Ed Brubaker and Pablo Raimondi tell his life from childhood, narrated by Doom himself.
+- **[Triumph and Torment](/marvel/comics/triunfo-y-tormento/)** (1989): he teams up with [Doctor Strange](/marvel/personajes/doctor-strange/) to rescue his mother's soul from hell, one of his most human stories.
+- **[Books of Doom](/marvel/comics/los-libros-de-muerte/)** (2005-2006): Ed Brubaker and Pablo Raimondi tell his life from childhood, narrated by Doom himself.
 - **[Secret Wars](/marvel/comics/secret-wars-2015/)** (2015): when the multiverse is destroyed, Doom saves what he can and becomes the God Emperor of Battleworld.
-- **One World Under Doom** (2025): he becomes Sorcerer Supreme and declares himself ruler of the whole Earth.
+- **[One World Under Doom](/marvel/comics/un-mundo-bajo-muerte/)** (2025): he becomes Sorcerer Supreme and declares himself ruler of the whole Earth.
 
 ## On screen
 

@@ -1,0 +1,33 @@
+titulo: One World Under Doom
+tituloEs: Un mundo bajo Muerte
+universo: marvel
+tipo: evento
+anio: 2025
+anioFin: 2026
+numeros: "One World Under Doom #1-9"
+guion:
+  - Ryan North
+dibujo:
+  - R. B. Silva
+sinopsis: Convertido en Hechicero Supremo, Doom se declara gobernante de toda la Tierra, con la promesa de un mundo mejor. Muchos aceptan el trato, y los Vengadores y los 4 Fantásticos tienen que decidir cómo se enfrenta uno a un tirano que cumple lo que promete.
+sinopsisEn: Now Sorcerer Supreme, Doom declares himself ruler of the whole Earth, promising a better world. Many accept the deal, and the Avengers and the Fantastic Four have to decide how you fight a tyrant who keeps his promises.
+destacado: El gran evento de Marvel de 2025, con Doom en el centro justo antes de su llegada al cine.
+destacadoEn: Marvel’s big 2025 event, with Doom at its centre just before his move to the big screen.
+personajes:
+  - doctor-doom
+  - mr-fantastico
+  - doctor-strange
+wiki:
+  - vengadores
+  - cuatro-fantasticos
+gcdBuscar:
+  consulta:
+    - Un mundo bajo Muerte
+  nombres:
+    - Un mundo bajo Muerte
+ediciones:
+  - editorial: Panini
+    titulo: Un mundo bajo Muerte
+    anio: 2025
+    formato: 9 números (grapa)
+    formatoEn: 9 issues

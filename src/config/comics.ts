@@ -30,6 +30,16 @@ export interface RutaLectura {
 
 export const RUTAS_LECTURA: RutaLectura[] = [
   {
+    id: 'antes-de-doomsday',
+    idEn: 'before-doomsday',
+    universo: 'marvel',
+    nombre: 'Doctor Doom antes de Doomsday',
+    nombreEn: 'Doctor Doom before Doomsday',
+    intro: 'Cinco lecturas para conocer al villano de Vengadores: Doomsday: su origen, sus dos Secret Wars, su historia más humana y su golpe más reciente.',
+    introEn: 'Five reads to get to know the villain of Avengers: Doomsday: his origin, his two Secret Wars, his most human story and his latest power grab.',
+    pasos: ['los-libros-de-muerte', 'las-guerras-secretas-1984', 'triunfo-y-tormento', 'secret-wars-2015', 'un-mundo-bajo-muerte'],
+  },
+  {
     id: 'empezar-con-marvel',
     idEn: 'start-with-marvel',
     universo: 'marvel',

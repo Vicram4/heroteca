@@ -1,0 +1,36 @@
+titulo: Books of Doom
+tituloEs: Doctor Muerte. Los libros de Muerte
+universo: marvel
+tipo: miniserie
+anio: 2005
+anioFin: 2006
+numeros: "Books of Doom #1-6"
+guion:
+  - Ed Brubaker
+dibujo:
+  - Pablo Raimondi
+sinopsis: Victor von Doom cuenta su propia vida, de niño romaní perseguido en Latveria a estudiante brillante en Estados Unidos, el accidente que lo marca y el camino hasta el trono. Es él quien narra, y no siempre es de fiar.
+sinopsisEn: Victor von Doom tells his own life story, from a persecuted Romani boy in Latveria to a brilliant student in America, the accident that scars him and the road to the throne. He is the narrator, and not always a reliable one.
+destacado: El origen de Doom contado de principio a fin, la mejor puerta de entrada al personaje antes de Doomsday.
+destacadoEn: Doom’s origin told from start to finish, the best way into the character before Doomsday.
+personajes:
+  - doctor-doom
+  - mr-fantastico
+wiki:
+  - cuatro-fantasticos
+gcdBuscar:
+  consulta:
+    - Libros de Muerte
+  nombres:
+    - Los libros de Muerte
+ediciones:
+  - editorial: Panini
+    titulo: Marvel Essentials. Doctor Muerte. Los libros de Muerte
+    anio: 2025
+    formato: Bolsillo
+    formatoEn: Pocket paperback
+  - editorial: Panini
+    titulo: Doctor Muerte. Los libros de Muerte
+    anio: 2007
+    formato: Rústica
+    formatoEn: Paperback
