@@ -84,7 +84,7 @@ const actualizado = larga(fechaProximamente().toISOString().slice(0, 10));
   titulo={esPeli ? p.tituloEstrenoPeli(x.titulo) : p.tituloEstreno(x.titulo)}
   descripcion={x.sinopsis || p.descEstreno(x.titulo, larga(dia))}
   universo={uBase}
-  imagen={x.poster ? imagenTmdb(x.poster, 'w780') : undefined}
+  imagen={idioma === 'en' ? `/en/coming-soon/${e.ruta.en}/og.png` : `/proximamente/${e.ruta.es}/og.png`}
   tipoOg={e.tipo === 'pelicula' ? 'video.movie' : 'video.tv_show'}
   noIndexar={!x.sinopsis || estado === 'sinFecha'}
   migas={[{ nombre: 'Heroteca', url: '/' }, { nombre: p.titulo, url: '/proximamente/' }, { nombre: x.titulo, url: enlaceEstreno(e) }]}
