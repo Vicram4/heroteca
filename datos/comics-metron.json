@@ -1,5 +1,5 @@
 {
- "fecha": "2026-11-28",
+ "fecha": "2026-11-29",
  "fuente": "Metron (metron.cloud), CC BY-SA 4.0",
  "numeros": {
   "261": {
@@ -162,6 +162,13 @@
    "moneda": "USD",
    "fecha": "1983-11-01",
    "url": "https://metron.cloud/issue/thor-1966-337/"
+  },
+  "16341": {
+   "numero": "Books of Doom #1",
+   "precio": 2.99,
+   "moneda": "USD",
+   "fecha": "2006-01-01",
+   "url": "https://metron.cloud/issue/books-of-doom-2006-1/"
   },
   "17887": {
    "numero": "The X-Men #129",
@@ -541,6 +548,13 @@
    "fecha": "2008-08-01",
    "url": "https://metron.cloud/issue/wolverine-2003-66/"
   },
+  "129795": {
+   "numero": "Dr. Strange and Dr. Doom: Triumph and Torment #1",
+   "precio": 17.95,
+   "moneda": "USD",
+   "fecha": "1989-01-01",
+   "url": "https://metron.cloud/issue/doctor-strange-doctor-doom-triumph-and-torment-1989-1/"
+  },
   "130557": {
    "numero": "The Punisher #1",
    "precio": 2.99,
@@ -554,6 +568,13 @@
    "moneda": "USD",
    "fecha": "2004-03-01",
    "url": "https://metron.cloud/issue/dc-the-new-frontier-2004-1/"
+  },
+  "134390": {
+   "numero": "One World Under Doom #1",
+   "precio": 5.99,
+   "moneda": "USD",
+   "fecha": "2025-04-01",
+   "url": "https://metron.cloud/issue/one-world-under-doom-2025-1/"
   },
   "152712": {
    "numero": "Superman: Red Son #1",
