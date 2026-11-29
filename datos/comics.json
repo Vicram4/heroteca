@@ -13,6 +13,17 @@
    "formato": "7-issue limited series",
    "fecha": "2026-11-29"
   },
+  "29099": {
+   "nombre": "Dinastía De M",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "Panini España",
+   "desde": 2006,
+   "hasta": 2006,
+   "numeros": 4,
+   "formato": null,
+   "fecha": "2026-11-29"
+  },
   "29785": {
    "nombre": "Crisis en Tierras Infinitas",
    "pais": "es",
@@ -21,6 +32,72 @@
    "desde": 1987,
    "hasta": 1988,
    "numeros": 12,
+   "formato": null,
+   "fecha": "2026-11-29"
+  },
+  "33505": {
+   "nombre": "V de Vendetta",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "Zinco",
+   "desde": 1990,
+   "hasta": 1990,
+   "numeros": 10,
+   "formato": "limited series",
+   "fecha": "2026-11-29"
+  },
+  "34545": {
+   "nombre": "Sandman",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "Zinco",
+   "desde": 1991,
+   "hasta": 1993,
+   "numeros": 19,
+   "formato": "was ongoing series",
+   "fecha": "2026-11-29"
+  },
+  "34738": {
+   "nombre": "Watchmen",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "Zinco",
+   "desde": 1987,
+   "hasta": 1988,
+   "numeros": 12,
+   "formato": "limited series",
+   "fecha": "2026-11-29"
+  },
+  "35583": {
+   "nombre": "El Guantelete del Infinito",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "Planeta DeAgostini",
+   "desde": 1998,
+   "hasta": 1998,
+   "numeros": 2,
+   "formato": null,
+   "fecha": "2026-11-29"
+  },
+  "36244": {
+   "nombre": "100% Marvel. Iron Man: Extremis",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "Panini España",
+   "desde": 2006,
+   "hasta": 2006,
+   "numeros": 1,
+   "formato": "one-shot",
+   "fecha": "2026-11-29"
+  },
+  "36295": {
+   "nombre": "Aniquilación",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "Panini España",
+   "desde": 2007,
+   "hasta": 2007,
+   "numeros": 4,
    "formato": null,
    "fecha": "2026-11-29"
   },
@@ -33,6 +110,50 @@
    "hasta": 2007,
    "numeros": 7,
    "formato": null,
+   "fecha": "2026-11-29"
+  },
+  "38899": {
+   "nombre": "Marvel Deluxe. Dinastía de M",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "Panini España",
+   "desde": 2009,
+   "hasta": 2009,
+   "numeros": 1,
+   "formato": "one-shot",
+   "fecha": "2026-11-29"
+  },
+  "44959": {
+   "nombre": "The Sandman",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "Planeta DeAgostini",
+   "desde": 2006,
+   "hasta": 2007,
+   "numeros": 18,
+   "formato": "Fue Serie Regular",
+   "fecha": "2026-11-29"
+  },
+  "45645": {
+   "nombre": "Marvel Gold: Iron Man: El Demonio En Una Botella",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "Panini España",
+   "desde": 2010,
+   "hasta": 2010,
+   "numeros": 1,
+   "formato": null,
+   "fecha": "2026-11-29"
+  },
+  "50031": {
+   "nombre": "Marvel Deluxe. Daredevil: Born Again",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "Panini España",
+   "desde": 2010,
+   "hasta": 2010,
+   "numeros": 1,
+   "formato": "one-shot",
    "fecha": "2026-11-29"
   },
   "56254": {
@@ -56,6 +177,17 @@
    "numeros": 1,
    "formato": "one-shot",
    "fecha": "2026-11-28"
+  },
+  "64774": {
+   "nombre": "The Sandman",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "Planeta DeAgostini",
+   "desde": 2010,
+   "hasta": 2011,
+   "numeros": 8,
+   "formato": "Fue Serie Regular",
+   "fecha": "2026-11-29"
   },
   "64792": {
    "nombre": "Marvel Gold. Los 4 Fantásticos",
@@ -167,6 +299,17 @@
    "formato": null,
    "fecha": "2026-11-28"
   },
+  "72622": {
+   "nombre": "V de Vendetta",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "ECC Ediciones",
+   "desde": 2013,
+   "hasta": null,
+   "numeros": 1,
+   "formato": "Número Único",
+   "fecha": "2026-11-29"
+  },
   "73536": {
    "nombre": "Superman: Hijo Rojo",
    "pais": "es",
@@ -189,6 +332,17 @@
    "formato": "Número Único",
    "fecha": "2026-11-28"
   },
+  "73543": {
+   "nombre": "Y, el Último Hombre",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "ECC Ediciones",
+   "desde": 2013,
+   "hasta": null,
+   "numeros": 10,
+   "formato": "Serie Limitada",
+   "fecha": "2026-11-29"
+  },
   "75184": {
    "nombre": "All Star Superman",
    "pais": "es",
@@ -209,6 +363,28 @@
    "hasta": 2013,
    "numeros": 1,
    "formato": "Número Único",
+   "fecha": "2026-11-29"
+  },
+  "76339": {
+   "nombre": "Sandman",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "ECC Ediciones",
+   "desde": 2013,
+   "hasta": 2014,
+   "numeros": 10,
+   "formato": "Serie Limitada",
+   "fecha": "2026-11-29"
+  },
+  "78659": {
+   "nombre": "Sandman",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "Zinco",
+   "desde": 1993,
+   "hasta": 1996,
+   "numeros": 16,
+   "formato": "Fue Serie Regular",
    "fecha": "2026-11-29"
   },
   "78739": {
@@ -240,6 +416,28 @@
    "editorial": "ECC Ediciones",
    "desde": 2014,
    "hasta": 2014,
+   "numeros": 1,
+   "formato": "Número Único",
+   "fecha": "2026-11-29"
+  },
+  "79779": {
+   "nombre": "Marvel Integral. Capitán América: El Soldado de Invierno",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "Panini España",
+   "desde": 2014,
+   "hasta": 2014,
+   "numeros": 1,
+   "formato": "número único",
+   "fecha": "2026-11-29"
+  },
+  "80277": {
+   "nombre": "Spider-Man: Amazing Fantasy",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "Planeta DeAgostini",
+   "desde": 1996,
+   "hasta": 1996,
    "numeros": 1,
    "formato": "Número Único",
    "fecha": "2026-11-29"
@@ -288,6 +486,17 @@
    "formato": "Número Único",
    "fecha": "2026-11-29"
   },
+  "82647": {
+   "nombre": "Watchmen",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "ECC Ediciones",
+   "desde": 2013,
+   "hasta": 2013,
+   "numeros": 1,
+   "formato": "Número Único",
+   "fecha": "2026-11-29"
+  },
   "84985": {
    "nombre": "Liga de la Justicia: Origen",
    "pais": "es",
@@ -298,6 +507,17 @@
    "numeros": 1,
    "formato": "Número Único",
    "fecha": "2026-11-28"
+  },
+  "97297": {
+   "nombre": "Marvel Integral. Civil War",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "Panini España",
+   "desde": 2016,
+   "hasta": 2016,
+   "numeros": 1,
+   "formato": "Número Único",
+   "fecha": "2026-11-29"
   },
   "109919": {
    "nombre": "JLA: La Nueva Frontera",
@@ -364,6 +584,17 @@
    "numeros": 1,
    "formato": "edición deluxe",
    "fecha": "2026-11-29"
+  },
+  "211482": {
+   "nombre": "Batman: Una muerte en la familia",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "ECC Ediciones",
+   "desde": 2024,
+   "hasta": 2024,
+   "numeros": 1,
+   "formato": "número único",
+   "fecha": "2026-11-29"
   }
  },
  "editoriales": {
@@ -376,34 +607,17 @@
  },
  "detectadas": {
   "all-star-superman": [
-   "75185",
-   "75184"
-  ],
-  "bajo-la-capucha-roja": [
-   "81629"
+   "75185"
   ],
   "batman-ano-uno": [
-   "65047",
    "64840"
   ],
   "crisis-en-tierras-infinitas": [
-   "79140",
    "29785"
-  ],
-  "doom-patrol-de-morrison": [
-   "142429"
   ],
   "el-largo-halloween": [
    "182288",
-   "68055",
-   "67951",
-   "56254"
-  ],
-  "el-regreso-del-caballero-oscuro": [
-   "65048"
-  ],
-  "el-trono-de-atlantis": [
-   "82635"
+   "67951"
   ],
   "flashpoint": [
    "73538",
@@ -419,27 +633,63 @@
    "81628"
   ],
   "la-cosa-del-pantano-alan-moore": [
-   "78742",
    "68245",
    "67157"
   ],
   "la-muerte-de-superman": [
    "60719"
   ],
-  "la-nueva-frontera": [
-   "109919"
-  ],
   "liga-de-la-justicia-origen": [
    "84985"
   ],
-  "linterna-verde-flecha-verde": [
-   "114883"
+  "the-sandman": [
+   "76339",
+   "64774",
+   "44959",
+   "78659",
+   "34545"
   ],
-  "preacher": [
-   "81007"
+  "una-muerte-en-la-familia": [
+   "211482"
   ],
-  "superman-hijo-rojo": [
-   "73536"
+  "v-de-vendetta": [
+   "72622",
+   "33505"
+  ],
+  "watchmen": [
+   "82647",
+   "34738"
+  ],
+  "y-el-ultimo-hombre": [
+   "73543"
+  ],
+  "amazing-fantasy-15": [
+   "80277"
+  ],
+  "aniquilacion": [
+   "36295"
+  ],
+  "civil-war": [
+   "97297"
+  ],
+  "daredevil-born-again": [
+   "50031"
+  ],
+  "dinastia-de-m": [
+   "38899",
+   "29099"
+  ],
+  "el-demonio-en-una-botella": [
+   "45645"
+  ],
+  "el-guantelete-del-infinito": [
+   "35583"
+  ],
+  "el-soldado-de-invierno": [
+   "79779"
+  ],
+  "extremis": [
+   "36244"
   ]
  },
  "revisado": {
@@ -477,6 +727,27 @@
   "supergirl-mujer-del-manana": "2026-11-28",
   "superman-hijo-rojo": "2026-11-28",
   "sweet-tooth": "2026-11-28",
-  "the-boys": "2026-11-28"
+  "the-boys": "2026-11-28",
+  "the-sandman": "2026-11-29",
+  "una-muerte-en-la-familia": "2026-11-29",
+  "v-de-vendetta": "2026-11-29",
+  "watchmen": "2026-11-29",
+  "wonder-woman-dioses-y-mortales": "2026-11-29",
+  "y-el-ultimo-hombre": "2026-11-29",
+  "amazing-fantasy-15": "2026-11-29",
+  "aniquilacion": "2026-11-29",
+  "caballero-luna-lemire": "2026-11-29",
+  "capitana-marvel-deconnick": "2026-11-29",
+  "castigador-bienvenido-frank": "2026-11-29",
+  "civil-war": "2026-11-29",
+  "daredevil-born-again": "2026-11-29",
+  "dias-del-futuro-pasado": "2026-11-29",
+  "dinastia-de-m": "2026-11-29",
+  "el-demonio-en-una-botella": "2026-11-29",
+  "el-guantelete-del-infinito": "2026-11-29",
+  "el-soldado-de-invierno": "2026-11-29",
+  "el-thor-de-walt-simonson": "2026-11-29",
+  "el-viejo-logan": "2026-11-29",
+  "extremis": "2026-11-29"
  }
 }

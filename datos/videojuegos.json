@@ -579,7 +579,7 @@
       {
        "tienda": "GamesPlanet UK",
        "precio": 2.38,
-       "normal": 17.94,
+       "normal": 17.93,
        "rebaja": 87,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-2d99-7129-a442-e85923578fde/?app=j6dn76"
@@ -676,7 +676,7 @@
       {
        "tienda": "GamesPlanet DE",
        "precio": 2.86,
-       "normal": 21.88,
+       "normal": 21.89,
        "rebaja": 87,
        "moneda": "USD",
        "url": "https://itad.link/018d9386-2d99-7129-a442-e859239616d5/?app=j6dn76"
@@ -835,7 +835,7 @@
       {
        "tienda": "GamesPlanet UK",
        "precio": 3.15,
-       "normal": 17.94,
+       "normal": 17.93,
        "rebaja": 82,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-2d9a-7022-90dc-3fc242ef7f20/?app=j6dn76"
@@ -1113,7 +1113,7 @@
      "ofertas": [
       {
        "tienda": "WinGameStore",
-       "precio": 3.65,
+       "precio": 3.64,
        "normal": 18.26,
        "rebaja": 80,
        "moneda": "EUR",
@@ -1389,7 +1389,7 @@
      "ofertas": [
       {
        "tienda": "WinGameStore",
-       "precio": 3.65,
+       "precio": 3.64,
        "normal": 18.26,
        "rebaja": 80,
        "moneda": "EUR",
@@ -1783,7 +1783,7 @@
       {
        "tienda": "GamesPlanet UK",
        "precio": 2.38,
-       "normal": 17.94,
+       "normal": 17.93,
        "rebaja": 87,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-2da2-7128-ba28-60b06a4602d3/?app=j6dn76"
@@ -3201,18 +3201,10 @@
       {
        "tienda": "GamesPlanet UK",
        "precio": 4.93,
-       "normal": 14.35,
+       "normal": 14.34,
        "rebaja": 66,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-2da3-7121-b021-5d286154f60d/?app=j6dn76"
-      },
-      {
-       "tienda": "Playsum",
-       "precio": 4.98,
-       "normal": 14.99,
-       "rebaja": 67,
-       "moneda": "EUR",
-       "url": "https://itad.link/0198aa08-8ab8-7245-b65c-1f92cae23e9d/?app=j6dn76"
       },
       {
        "tienda": "GamesPlanet FR",
@@ -3229,6 +3221,14 @@
        "rebaja": 66,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-2da3-7121-b021-5d2861bb8dd2/?app=j6dn76"
+      },
+      {
+       "tienda": "Gamesporium",
+       "precio": 5.99,
+       "normal": 14.99,
+       "rebaja": 60,
+       "moneda": "EUR",
+       "url": "https://itad.link/01a14029-0a51-7204-95b8-c707dda3d622/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -3239,14 +3239,6 @@
     "US": {
      "fecha": "2026-11-29",
      "ofertas": [
-      {
-       "tienda": "Playsum",
-       "precio": 4.98,
-       "normal": 14.99,
-       "rebaja": 67,
-       "moneda": "USD",
-       "url": "https://itad.link/0198aa08-8ab8-7245-b65c-1f92cae23e9d/?app=j6dn76"
-      },
       {
        "tienda": "GamesPlanet US",
        "precio": 5.09,
@@ -3286,6 +3278,14 @@
        "rebaja": 60,
        "moneda": "USD",
        "url": "https://itad.link/01a14029-0a51-7204-95b8-c707dda3d622/?app=j6dn76"
+      },
+      {
+       "tienda": "Nuuvem",
+       "precio": 5.99,
+       "normal": 14.99,
+       "rebaja": 60,
+       "moneda": "USD",
+       "url": "https://itad.link/018d9386-2da3-7121-b021-5d2862cf8d0f/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -3374,7 +3374,7 @@
     "LCG Entertainment"
    ],
    "nota": 74,
-   "votos": 410,
+   "votos": 411,
    "notaCritica": 75,
    "generos": [
     "Point-and-click",
@@ -3416,7 +3416,7 @@
       {
        "tienda": "GamesPlanet UK",
        "precio": 6.09,
-       "normal": 14.35,
+       "normal": 14.34,
        "rebaja": 58,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-2da3-7121-b021-5d287e995621/?app=j6dn76"
@@ -3455,14 +3455,6 @@
        "url": "https://itad.link/019adeeb-996b-708b-b85e-18df53b0e88d/?app=j6dn76"
       },
       {
-       "tienda": "Playsum",
-       "precio": 5.98,
-       "normal": 14.99,
-       "rebaja": 60,
-       "moneda": "USD",
-       "url": "https://itad.link/0198aa08-8aba-7203-a3ce-b46df430bd12/?app=j6dn76"
-      },
-      {
        "tienda": "AllYouPlay",
        "precio": 5.99,
        "normal": 14.99,
@@ -3493,6 +3485,14 @@
        "rebaja": 58,
        "moneda": "USD",
        "url": "https://itad.link/018d9386-2da3-7121-b021-5d287f11da59/?app=j6dn76"
+      },
+      {
+       "tienda": "GamesPlanet DE",
+       "precio": 6.91,
+       "normal": 16.41,
+       "rebaja": 58,
+       "moneda": "USD",
+       "url": "https://itad.link/018d9386-2da3-7121-b021-5d287f283d31/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -5884,7 +5884,7 @@
       {
        "tienda": "GamesPlanet US",
        "precio": 7.8,
-       "normal": 54.8,
+       "normal": 54.79,
        "rebaja": 86,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-6e1b-70df-9b6f-6cabe4012922/?app=j6dn76"
@@ -5900,7 +5900,7 @@
       {
        "tienda": "WinGameStore",
        "precio": 8.21,
-       "normal": 54.8,
+       "normal": 54.79,
        "rebaja": 85,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-6e1b-70df-9b6f-6cabeb555f0d/?app=j6dn76"
@@ -6465,15 +6465,15 @@
       {
        "tienda": "WinGameStore",
        "precio": 4.56,
-       "normal": 45.67,
+       "normal": 45.65,
        "rebaja": 90,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-7e2f-73d5-8de1-305ee7754106/?app=j6dn76"
       },
       {
        "tienda": "Zapagames",
-       "precio": 4.89,
-       "normal": 49.99,
+       "precio": 4.9,
+       "normal": 50.06,
        "rebaja": 90,
        "moneda": "EUR",
        "url": "https://itad.link/01a08df7-c263-72c8-ae6c-c8b786c3f3e9/?app=j6dn76"
@@ -7902,7 +7902,7 @@
       {
        "tienda": "GamesPlanet UK",
        "precio": 3.15,
-       "normal": 17.94,
+       "normal": 17.93,
        "rebaja": 82,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-8b2e-73ef-b6b1-de7e459c6333/?app=j6dn76"
@@ -7983,7 +7983,7 @@
       {
        "tienda": "GamesPlanet DE",
        "precio": 3.79,
-       "normal": 21.88,
+       "normal": 21.89,
        "rebaja": 83,
        "moneda": "USD",
        "url": "https://itad.link/018d9386-8b2e-73ef-b6b1-de7e46a6c400/?app=j6dn76"
@@ -8138,8 +8138,8 @@
       },
       {
        "tienda": "Zapagames",
-       "precio": 4.89,
-       "normal": 19.99,
+       "precio": 4.9,
+       "normal": 20.02,
        "rebaja": 76,
        "moneda": "EUR",
        "url": "https://itad.link/01a08df7-bf12-713f-bd87-f35dd01defe5/?app=j6dn76"
@@ -8381,16 +8381,16 @@
      "ofertas": [
       {
        "tienda": "GamesPlanet US",
-       "precio": 41.58,
-       "normal": 63.94,
+       "precio": 41.57,
+       "normal": 63.92,
        "rebaja": 35,
        "moneda": "EUR",
        "url": "https://itad.link/019d1591-c2de-72fc-8aaf-ef33614fbee2/?app=j6dn76"
       },
       {
        "tienda": "WinGameStore",
-       "precio": 44.75,
-       "normal": 63.94,
+       "precio": 44.74,
+       "normal": 63.92,
        "rebaja": 30,
        "moneda": "EUR",
        "url": "https://itad.link/019bfbad-8a13-72ed-b3b9-36956287f3eb/?app=j6dn76"
@@ -8421,8 +8421,8 @@
       },
       {
        "tienda": "GamesPlanet UK",
-       "precio": 46.66,
-       "normal": 71.79,
+       "precio": 46.64,
+       "normal": 71.77,
        "rebaja": 35,
        "moneda": "EUR",
        "url": "https://itad.link/019d1591-36f6-71c8-820d-a38be5007e82/?app=j6dn76"
@@ -8635,7 +8635,7 @@
       {
        "tienda": "GamesPlanet UK",
        "precio": 2.38,
-       "normal": 17.94,
+       "normal": 17.93,
        "rebaja": 87,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-8b31-72af-a6df-c5ff46f42fea/?app=j6dn76"
@@ -8724,7 +8724,7 @@
       {
        "tienda": "GamesPlanet DE",
        "precio": 2.86,
-       "normal": 21.88,
+       "normal": 21.89,
        "rebaja": 87,
        "moneda": "USD",
        "url": "https://itad.link/018d9386-8b31-72af-a6df-c5ff47da1e84/?app=j6dn76"
@@ -8732,7 +8732,7 @@
       {
        "tienda": "GamesPlanet FR",
        "precio": 2.86,
-       "normal": 21.88,
+       "normal": 21.89,
        "rebaja": 87,
        "moneda": "USD",
        "url": "https://itad.link/018d9386-8b31-72af-a6df-c5ff48df1d6e/?app=j6dn76"
@@ -8852,7 +8852,7 @@
       {
        "tienda": "GamesPlanet US",
        "precio": 4.71,
-       "normal": 36.53,
+       "normal": 36.52,
        "rebaja": 87,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-8b33-72b8-91af-e4f44e34b6bc/?app=j6dn76"
@@ -8892,7 +8892,7 @@
       {
        "tienda": "GamesPlanet UK",
        "precio": 5.44,
-       "normal": 41.87,
+       "normal": 41.86,
        "rebaja": 87,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-8b33-72b8-91af-e4f44dcd33c4/?app=j6dn76"
@@ -8948,8 +8948,8 @@
       },
       {
        "tienda": "GamesPlanet DE",
-       "precio": 5.6,
-       "normal": 43.77,
+       "precio": 5.61,
+       "normal": 43.79,
        "rebaja": 87,
        "moneda": "USD",
        "url": "https://itad.link/018d9386-8b33-72b8-91af-e4f44dd2b7c6/?app=j6dn76"
@@ -9074,6 +9074,14 @@
      "fecha": "2026-11-29",
      "ofertas": [
       {
+       "tienda": "Muve",
+       "precio": 2.9,
+       "normal": 2.9,
+       "rebaja": 0,
+       "moneda": "EUR",
+       "url": "https://itad.link/019ff5e2-ea82-701e-981b-40540f6a1d2b/?app=j6dn76"
+      },
+      {
        "tienda": "Playsum",
        "precio": 2.96,
        "normal": 19.99,
@@ -9084,7 +9092,7 @@
       {
        "tienda": "GamesPlanet UK",
        "precio": 3.15,
-       "normal": 17.94,
+       "normal": 17.93,
        "rebaja": 82,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-8be2-7234-accc-7e9cdf7cc419/?app=j6dn76"
@@ -9112,14 +9120,6 @@
        "rebaja": 83,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-8be2-7234-accc-7e9ce003bb90/?app=j6dn76"
-      },
-      {
-       "tienda": "GamesPlanet FR",
-       "precio": 3.46,
-       "normal": 19.99,
-       "rebaja": 83,
-       "moneda": "EUR",
-       "url": "https://itad.link/018d9386-8be2-7234-accc-7e9ce16862e4/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -9283,8 +9283,8 @@
       },
       {
        "tienda": "Zapagames",
-       "precio": 5.65,
-       "normal": 29.99,
+       "precio": 5.66,
+       "normal": 30.03,
        "rebaja": 81,
        "moneda": "EUR",
        "url": "https://itad.link/01a08df7-c227-725e-8bbb-fa0adc506ee6/?app=j6dn76"
@@ -9592,7 +9592,7 @@
       {
        "tienda": "GamesPlanet UK",
        "precio": 5.19,
-       "normal": 29.91,
+       "normal": 29.9,
        "rebaja": 83,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-8bdf-70cd-820b-8ed0aa4cee85/?app=j6dn76"
@@ -11846,8 +11846,8 @@
      "ofertas": [
       {
        "tienda": "WinGameStore",
-       "precio": 38.18,
-       "normal": 59.37,
+       "precio": 38.16,
+       "normal": 59.35,
        "rebaja": 36,
        "moneda": "EUR",
        "url": "https://itad.link/01a0448a-acd2-70dd-8a36-e62efdd8017a/?app=j6dn76"
@@ -11886,8 +11886,8 @@
       },
       {
        "tienda": "GamesPlanet UK",
-       "precio": 46.66,
-       "normal": 71.79,
+       "precio": 46.64,
+       "normal": 71.77,
        "rebaja": 35,
        "moneda": "EUR",
        "url": "https://itad.link/019c9a00-064a-700d-ac74-2b7ef737c670/?app=j6dn76"
@@ -12582,8 +12582,8 @@
      "ofertas": [
       {
        "tienda": "Zapagames",
-       "precio": 7.17,
-       "normal": 39.99,
+       "precio": 7.18,
+       "normal": 40.04,
        "rebaja": 82,
        "moneda": "EUR",
        "url": "https://itad.link/01a08df7-c4ab-71a7-8ca0-c2228b30d925/?app=j6dn76"
@@ -12591,7 +12591,7 @@
       {
        "tienda": "WinGameStore",
        "precio": 7.3,
-       "normal": 36.53,
+       "normal": 36.52,
        "rebaja": 80,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-9339-70d1-b3a8-cf0f34112341/?app=j6dn76"
@@ -13076,8 +13076,8 @@
      "ofertas": [
       {
        "tienda": "WinGameStore",
-       "precio": 5.02,
-       "normal": 54.8,
+       "precio": 5.01,
+       "normal": 54.79,
        "rebaja": 91,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-9332-70e0-80f5-d04d96305cb8/?app=j6dn76"
@@ -13099,14 +13099,6 @@
        "url": "https://itad.link/018d9386-9332-70e0-80f5-d04d8d93a831/?app=j6dn76"
       },
       {
-       "tienda": "Playsum",
-       "precio": 9,
-       "normal": 59.99,
-       "rebaja": 85,
-       "moneda": "EUR",
-       "url": "https://itad.link/019a5540-8073-71c6-bb17-32650189638b/?app=j6dn76"
-      },
-      {
        "tienda": "Dreamgame",
        "precio": 9,
        "normal": 59.99,
@@ -13121,6 +13113,14 @@
        "rebaja": 85,
        "moneda": "EUR",
        "url": "https://itad.link/01a12125-3af6-7362-b1b5-21a11ac96f6a/?app=j6dn76"
+      },
+      {
+       "tienda": "AllYouPlay",
+       "precio": 9,
+       "normal": 59.99,
+       "rebaja": 85,
+       "moneda": "EUR",
+       "url": "https://itad.link/01920e9c-1641-7336-8bcd-c5725b6ca6fd/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -13148,14 +13148,6 @@
        "url": "https://itad.link/01a20e1a-a41e-70cb-948a-3a588096890b/?app=j6dn76"
       },
       {
-       "tienda": "Playsum",
-       "precio": 8.64,
-       "normal": 59.99,
-       "rebaja": 86,
-       "moneda": "USD",
-       "url": "https://itad.link/019a5540-8073-71c6-bb17-32650189638b/?app=j6dn76"
-      },
-      {
        "tienda": "Steam",
        "precio": 8.99,
        "normal": 59.99,
@@ -13178,6 +13170,14 @@
        "rebaja": 85,
        "moneda": "USD",
        "url": "https://itad.link/01a1f922-ebf9-7303-8dde-26cc799bd132/?app=j6dn76"
+      },
+      {
+       "tienda": "Humble Store",
+       "precio": 9,
+       "normal": 59.99,
+       "rebaja": 85,
+       "moneda": "USD",
+       "url": "https://itad.link/018d9386-9332-70e0-80f5-d04d8bbe18ad/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -13473,7 +13473,7 @@
     "2K Games"
    ],
    "nota": 80,
-   "votos": 78,
+   "votos": 79,
    "notaCritica": 86,
    "generos": [
     "Role-playing (RPG)",
@@ -13499,8 +13499,8 @@
       },
       {
        "tienda": "WinGameStore",
-       "precio": 7.76,
-       "normal": 54.8,
+       "precio": 7.75,
+       "normal": 54.79,
        "rebaja": 86,
        "moneda": "EUR",
        "url": "https://itad.link/018fa171-9ee4-7226-aaa7-7bb4f5bc893d/?app=j6dn76"
@@ -13508,7 +13508,7 @@
       {
        "tienda": "GamesPlanet US",
        "precio": 7.8,
-       "normal": 54.8,
+       "normal": 54.79,
        "rebaja": 86,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-9333-7086-a5a3-aca828e1579d/?app=j6dn76"
@@ -13532,7 +13532,7 @@
       {
        "tienda": "GamesPlanet UK",
        "precio": 8.57,
-       "normal": 59.82,
+       "normal": 59.8,
        "rebaja": 86,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-9333-7086-a5a3-aca8272ae6a2/?app=j6dn76"
@@ -13736,7 +13736,7 @@
       {
        "tienda": "GamesPlanet US",
        "precio": 20.45,
-       "normal": 54.8,
+       "normal": 54.79,
        "rebaja": 63,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-9338-71ed-919d-23250b185761/?app=j6dn76"
@@ -13751,8 +13751,8 @@
       },
       {
        "tienda": "GamesPlanet UK",
-       "precio": 22.39,
-       "normal": 59.82,
+       "precio": 22.38,
+       "normal": 59.8,
        "rebaja": 63,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-9338-71ed-919d-2325091ef880/?app=j6dn76"
@@ -13969,8 +13969,8 @@
      "ofertas": [
       {
        "tienda": "WinGameStore",
-       "precio": 33.52,
-       "normal": 54.8,
+       "precio": 33.51,
+       "normal": 54.79,
        "rebaja": 39,
        "moneda": "EUR",
        "url": "https://itad.link/0194dbbd-a122-7285-a6b3-f07bdcdcb7a8/?app=j6dn76"
@@ -13985,8 +13985,8 @@
       },
       {
        "tienda": "GamesPlanet UK",
-       "precio": 37.09,
-       "normal": 59.82,
+       "precio": 37.07,
+       "normal": 59.8,
        "rebaja": 38,
        "moneda": "EUR",
        "url": "https://itad.link/0194b80c-e8ad-704b-bca3-80d5157e8459/?app=j6dn76"
@@ -14168,7 +14168,7 @@
    "modos": [
     "Single player"
    ],
-   "steam": 2306990,
+   "steam": 1817190,
    "precios": {
     "itad": "https://isthereanydeal.com/search/?q=Marvel's%20Spider-Man%3A%20Miles%20Morales",
     "ES": {
@@ -14176,8 +14176,8 @@
      "ofertas": [
       {
        "tienda": "WinGameStore",
-       "precio": 16.71,
-       "normal": 45.67,
+       "precio": 16.7,
+       "normal": 45.65,
        "rebaja": 63,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-9338-71ed-919d-2324ffca6fcd/?app=j6dn76"
@@ -14185,15 +14185,15 @@
       {
        "tienda": "GamesPlanet US",
        "precio": 17.09,
-       "normal": 45.67,
+       "normal": 45.65,
        "rebaja": 63,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-9337-72c7-b96f-ecf0621c6f88/?app=j6dn76"
       },
       {
        "tienda": "GamesPlanet UK",
-       "precio": 17.94,
-       "normal": 47.86,
+       "precio": 17.93,
+       "normal": 47.84,
        "rebaja": 63,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-9337-72c7-b96f-ecf0616fad14/?app=j6dn76"
@@ -17256,7 +17256,7 @@
       {
        "tienda": "GamesPlanet US",
        "precio": 3.13,
-       "normal": 63.94,
+       "normal": 63.92,
        "rebaja": 95,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-d629-7249-ad1f-1c15d45310fb/?app=j6dn76"
@@ -17264,7 +17264,7 @@
       {
        "tienda": "WinGameStore",
        "precio": 3.19,
-       "normal": 63.94,
+       "normal": 63.92,
        "rebaja": 95,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-d629-7249-ad1f-1c15d0a9a5bf/?app=j6dn76"
@@ -18169,7 +18169,7 @@
    "nombre": "Superman: The Mysterious Mr. Mist",
    "url": "https://www.igdb.com/games/superman-the-mysterious-mr-mist",
    "fecha": "1996-12-31",
-   "portada": "mkwle3rrzduqu25xh9p9",
+   "portada": "codlvr",
    "capturas": [
     "sc61jy",
     "sc61jx",
@@ -20453,8 +20453,8 @@
      "ofertas": [
       {
        "tienda": "Zapagames",
-       "precio": 6.83,
-       "normal": 24.99,
+       "precio": 6.82,
+       "normal": 24.93,
        "rebaja": 73,
        "moneda": "EUR",
        "url": "https://itad.link/01a08df7-dda3-725e-a519-148c32650142/?app=j6dn76"
@@ -20462,7 +20462,7 @@
       {
        "tienda": "WinGameStore",
        "precio": 6.84,
-       "normal": 22.83,
+       "normal": 22.82,
        "rebaja": 70,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-eb45-7061-bc92-223ddff1d120/?app=j6dn76"
