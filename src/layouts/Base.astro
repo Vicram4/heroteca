@@ -84,7 +84,8 @@ const verBotonIdioma = SITE.inglesPublicado || idioma === 'en';
     <link rel="dns-prefetch" href="https://image.tmdb.org" />
     <title>{tituloPagina}</title>
     <meta name="description" content={descripcion} />
-    {ocultar ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonica} />}
+    {/* Indexables: permiso para mostrar imágenes grandes y fragmentos largos (Google Discover y resultados enriquecidos) */}
+    {ocultar ? <meta name="robots" content="noindex" /> : <><link rel="canonical" href={canonica} /><meta name="robots" content="max-image-preview:large, max-snippet:-1, max-video-preview:-1" /></>}
     {
       SITE.inglesPublicado && !noIndexar && (
         <>
