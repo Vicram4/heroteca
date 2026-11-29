@@ -59,15 +59,23 @@ jobs:
         run: |
           [ -d node_modules ] || npm ci --ignore-scripts
           node scripts/sincronizar_comics.mjs --peticiones 50
+      - name: Cómics, precios de portada (Metron)
+        # Solo pide los cómics nuevos (los precios de portada no cambian). Necesita el secreto METRON_API_TOKEN; sin él se salta.
+        continue-on-error: true
+        env:
+          METRON_API_TOKEN: ${{ secrets.METRON_API_TOKEN }}
+        run: |
+          [ -d node_modules ] || npm ci --ignore-scripts
+          node scripts/precios_comics.mjs
       - name: Subir los cambios
         run: |
-          if git diff --quiet -- datos/donde-ver.json datos/donde-ver-us.json datos/proximamente.json datos/novedades-plataformas.json datos/trailers-fechas.json datos/videojuegos.json datos/comics.json; then
+          if git diff --quiet -- datos/donde-ver.json datos/donde-ver-us.json datos/proximamente.json datos/novedades-plataformas.json datos/trailers-fechas.json datos/videojuegos.json datos/comics.json datos/comics-metron.json; then
             echo "Sin cambios"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add datos/donde-ver.json datos/donde-ver-us.json datos/proximamente.json datos/novedades-plataformas.json datos/trailers-fechas.json datos/videojuegos.json datos/comics.json
+          git add datos/donde-ver.json datos/donde-ver-us.json datos/proximamente.json datos/novedades-plataformas.json datos/trailers-fechas.json datos/videojuegos.json datos/comics.json datos/comics-metron.json
           git commit -m "Dónde ver y Próximamente: datos actualizados ($(date -u +%Y-%m-%d))"
           git pull --rebase
           git push

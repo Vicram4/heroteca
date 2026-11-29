@@ -4,6 +4,7 @@
  */
 import { getCollection, type CollectionEntry } from 'astro:content';
 import sincronizado from '../../datos/comics.json';
+import metron from '../../datos/comics-metron.json';
 import { GCD, NOMBRES_TIPO_COMIC, RUTAS_LECTURA, type RutaLectura, type TipoComic } from '../config/comics';
 import type { Idioma } from '../i18n';
 
@@ -11,6 +12,8 @@ export type FichaComic = CollectionEntry<'comics'>;
 
 interface SerieGcd { nombre: string; pais: string; idioma: string; editorial: string; desde: number | null; hasta: number | null; numeros: number; formato: string | null }
 const DATOS = sincronizado as unknown as { fecha?: string | null; series: Record<string, SerieGcd>; detectadas?: Record<string, string[]> };
+
+const PORTADAS = (metron as unknown as { numeros?: Record<string, { numero: string; precio: number | null; moneda: string; fecha: string | null; url: string }> }).numeros ?? {};
 
 /** Para no repetir una edición escrita a mano que el GCD también trae: mismo nombre (sin signos) y año parecido. */
 const clave = (t: string) =>
@@ -57,6 +60,8 @@ export interface Comic {
   wiki: string[];
   adaptaciones: string[];
   gcdUrl?: string;
+  /** Precio de portada original en EE. UU. del primer número (Metron) */
+  portada?: { numero: string; precio: number; moneda: string; anio?: number; url: string };
   /** La primera es la más reciente */
   ediciones: EdicionComic[];
 }
@@ -110,9 +115,20 @@ export function comicLoc(f: FichaComic, idioma: Idioma): Comic {
     wiki: d.wiki.map((x) => x.id),
     adaptaciones: d.adaptaciones.map((x) => x.id),
     gcdUrl: d.gcd ? GCD.serie(d.gcd) : undefined,
+    portada: portadaDe(d.metron),
     ediciones,
   };
 }
+
+function portadaDe(id?: number) {
+  const p = id ? PORTADAS[String(id)] : undefined;
+  if (!p || p.precio == null) return undefined;
+  return { numero: p.numero, precio: p.precio, moneda: p.moneda, anio: p.fecha ? Number(p.fecha.slice(0, 4)) : undefined, url: p.url };
+}
+
+/** Precio con su moneda, en el formato de cada idioma: «0,10 US$» / «$0.10». */
+export const precioComic = (precio: number, moneda: string, idioma: Idioma) =>
+  new Intl.NumberFormat(idioma === 'en' ? 'en-US' : 'es-ES', { style: 'currency', currency: moneda, currencyDisplay: 'symbol' }).format(precio);
 
 const porAnio = (a: Comic, b: Comic) => a.anio - b.anio || a.titulo.localeCompare(b.titulo);
 

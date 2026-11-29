@@ -794,7 +794,8 @@ wiki: [arkham, gotham]        # ids de la Wiki
 `TWITCH_CLIENT_SECRET` (IGDB, desde dev.twitch.tv) e `ITAD_API_KEY` (IsThereAnyDeal). La tarea semanal de GitHub lo
 ejecuta si esos tres secretos están en Settings → Secrets and variables → Actions; si no, se lo salta.
 
-- **Precios**: solo de PC, en tiendas oficiales, en euros para España (versión española) y en dólares para EE. UU. (inglesa),
+- **Precios**: solo de PC, en tiendas oficiales, en euros para España y en dólares para EE. UU. La ficha muestra primero los
+  del idioma de la página y debajo los del otro país (hasta 4 tiendas y su mínimo histórico),
   con el mínimo histórico y la fecha. Las tiendas de consola no tienen API de precios: la ficha enlaza a la búsqueda del juego en
   PlayStation Store, Microsoft Store y Nintendo eShop, solo para las plataformas actuales (PS4/PS5, Xbox One/Series, Switch).
 - **Plataformas** y familias de los filtros: `PLATAFORMAS_JUEGO` en `src/config/videojuegos.ts` (las que no están van a «Otras»).
@@ -860,6 +861,18 @@ ediciones:                        # la PRIMERA es la recomendada; luego las ante
 **Ediciones**: cada una se comprobó en [Tebeosfera](https://www.tebeosfera.com) (el 28-XI-2026). La recomendada es una edición
 completa y reciente, no necesariamente la última. Desde 2025 DC la publica Panini en España (ECC quebró); la ficha de DC lo
 avisa. Panini y Whakoom no dejan leer su catálogo de forma automática, así que las ediciones nuevas se añaden a mano.
+
+**Precio de portada (EE. UU.)**: cada ficha lleva en `metron` el id en [Metron](https://metron.cloud) de su primer número
+(o del número clave). `node scripts/precios_comics.mjs` trae su precio de portada original a `datos/comics-metron.json` (solo los
+que faltan: no cambian) y la ficha lo muestra en «Ficha». Necesita `METRON_API_TOKEN` en `.env` (cabecera `Authorization: Bearer`);
+la tarea semanal lo ejecuta si existe el secreto con ese nombre. Metron no tiene casi tomos recopilatorios, por eso no hay precio
+actual del tomo en EE. UU. Para un cómic nuevo: busca el número en metron.cloud (el id sale en su dirección) y ponlo en `metron`.
+
+**Precio de reventa**: no guardamos cifras. No hay fuente gratuita que lo permita y se actualice sola: la API de ventas
+terminadas de eBay solo se concede a socios aprobados; la de anuncios obliga a refrescar los datos cada pocas horas, y las guías
+de precios (GoCollect, CovrPrice…) son de pago. La ficha enlaza a las búsquedas de **ventas terminadas en eBay** del número
+original (eBay España o EE. UU. según el idioma) y a **Todocolección** con el título de la edición recomendada. `REVENTA` en
+`src/config/comics.ts` tiene los afiliados apagados (`activo: false`); con eBay Partner Network se pondría `ebayCampana`.
 
 **Rutas de lectura**: `RUTAS_LECTURA` en `src/config/comics.ts` (id, id inglés, universo, nombre, introducción y `pasos`
 con los ids de los cómics en orden). Un cómic puede estar en varias rutas.

@@ -1,0 +1,566 @@
+{
+ "fecha": "2026-11-28",
+ "fuente": "Metron (metron.cloud), CC BY-SA 4.0",
+ "numeros": {
+  "261": {
+   "numero": "Fantastic Four #48",
+   "precio": 0.12,
+   "moneda": "USD",
+   "fecha": "1966-03-01",
+   "url": "https://metron.cloud/issue/fantastic-four-1961-48/"
+  },
+  "615": {
+   "numero": "Thor: God of Thunder #1",
+   "precio": 3.99,
+   "moneda": "USD",
+   "fecha": "2013-01-01",
+   "url": "https://metron.cloud/issue/thor-god-thunder-2013-1/"
+  },
+  "776": {
+   "numero": "The Eternals #1",
+   "precio": 0.25,
+   "moneda": "USD",
+   "fecha": "1976-07-01",
+   "url": "https://metron.cloud/issue/eternals-1976-1/"
+  },
+  "2825": {
+   "numero": "Annihilation #1",
+   "precio": 2.99,
+   "moneda": "USD",
+   "fecha": "2006-10-01",
+   "url": "https://metron.cloud/issue/annihilation-2006-1/"
+  },
+  "3261": {
+   "numero": "Iron Man #120",
+   "precio": 0.35,
+   "moneda": "USD",
+   "fecha": "1979-03-01",
+   "url": "https://metron.cloud/issue/iron-man-1968-120/"
+  },
+  "3347": {
+   "numero": "The Man of Steel #1",
+   "precio": 0.75,
+   "moneda": "USD",
+   "fecha": "1986-10-01",
+   "url": "https://metron.cloud/issue/man-steel-1986-1/"
+  },
+  "3726": {
+   "numero": "Civil War #1",
+   "precio": 3.99,
+   "moneda": "USD",
+   "fecha": "2006-07-01",
+   "url": "https://metron.cloud/issue/civil-war-2006-1/"
+  },
+  "4081": {
+   "numero": "Hawkeye #1",
+   "precio": 2.99,
+   "moneda": "USD",
+   "fecha": "2012-10-01",
+   "url": "https://metron.cloud/issue/hawkeye-2012-1/"
+  },
+  "4743": {
+   "numero": "Watchmen #1",
+   "precio": 1.5,
+   "moneda": "USD",
+   "fecha": "1986-09-01",
+   "url": "https://metron.cloud/issue/watchmen-1986-1/"
+  },
+  "5879": {
+   "numero": "Justice League #1",
+   "precio": 3.99,
+   "moneda": "USD",
+   "fecha": "2011-11-01",
+   "url": "https://metron.cloud/issue/justice-league-2011-1/"
+  },
+  "5885": {
+   "numero": "Justice League #7",
+   "precio": 3.99,
+   "moneda": "USD",
+   "fecha": "2012-05-01",
+   "url": "https://metron.cloud/issue/justice-league-2011-7/"
+  },
+  "5895": {
+   "numero": "Justice League #15",
+   "precio": 3.99,
+   "moneda": "USD",
+   "fecha": "2013-02-01",
+   "url": "https://metron.cloud/issue/justice-league-2011-15/"
+  },
+  "6296": {
+   "numero": "Tales of the Teen Titans #42",
+   "precio": 0.75,
+   "moneda": "USD",
+   "fecha": "1984-05-01",
+   "url": "https://metron.cloud/issue/tales-teen-titans-1984-42/"
+  },
+  "6795": {
+   "numero": "Batman: The Killing Joke #1",
+   "precio": 3.5,
+   "moneda": "USD",
+   "fecha": "1988-07-01",
+   "url": "https://metron.cloud/issue/batman-killing-joke-1988-1/"
+  },
+  "6798": {
+   "numero": "Batman #1",
+   "precio": 2.99,
+   "moneda": "USD",
+   "fecha": "2011-11-01",
+   "url": "https://metron.cloud/issue/batman-2011-1/"
+  },
+  "7728": {
+   "numero": "The Amazing Spider-Man #121",
+   "precio": 0.2,
+   "moneda": "USD",
+   "fecha": "1973-06-01",
+   "url": "https://metron.cloud/issue/amazing-spider-man-1963-121/"
+  },
+  "7977": {
+   "numero": "Blackest Night #1",
+   "precio": 3.99,
+   "moneda": "USD",
+   "fecha": "2009-09-01",
+   "url": "https://metron.cloud/issue/blackest-night-2009-1/"
+  },
+  "9075": {
+   "numero": "Batman: The Long Halloween #1",
+   "precio": 4.95,
+   "moneda": "USD",
+   "fecha": "1996-12-01",
+   "url": "https://metron.cloud/issue/batman-long-halloween-1996-1/"
+  },
+  "11068": {
+   "numero": "Green Lantern #76",
+   "precio": 0.15,
+   "moneda": "USD",
+   "fecha": "1970-04-01",
+   "url": "https://metron.cloud/issue/green-lantern-1960-76/"
+  },
+  "11518": {
+   "numero": "Crisis on Infinite Earths #1",
+   "precio": 0.75,
+   "moneda": "USD",
+   "fecha": "1985-04-01",
+   "url": "https://metron.cloud/issue/crisis-infinite-earths-1985-1/"
+  },
+  "12792": {
+   "numero": "Wonder Woman #1",
+   "precio": 0.75,
+   "moneda": "USD",
+   "fecha": "1987-02-01",
+   "url": "https://metron.cloud/issue/wonder-woman-1987-1/"
+  },
+  "13195": {
+   "numero": "Superman #75",
+   "precio": 2.5,
+   "moneda": "USD",
+   "fecha": "1993-01-01",
+   "url": "https://metron.cloud/issue/superman-1987-75/"
+  },
+  "14525": {
+   "numero": "Thor #337",
+   "precio": 0.6,
+   "moneda": "USD",
+   "fecha": "1983-11-01",
+   "url": "https://metron.cloud/issue/thor-1966-337/"
+  },
+  "17887": {
+   "numero": "The X-Men #129",
+   "precio": 0.4,
+   "moneda": "USD",
+   "fecha": "1980-01-01",
+   "url": "https://metron.cloud/issue/the-x-men-1963-129/"
+  },
+  "17899": {
+   "numero": "The X-Men #141",
+   "precio": 0.5,
+   "moneda": "USD",
+   "fecha": "1981-01-01",
+   "url": "https://metron.cloud/issue/the-x-men-1963-141/"
+  },
+  "17993": {
+   "numero": "The Avengers #89",
+   "precio": 0.15,
+   "moneda": "USD",
+   "fecha": "1971-06-01",
+   "url": "https://metron.cloud/issue/the-avengers-1963-89/"
+  },
+  "18674": {
+   "numero": "Daredevil #227",
+   "precio": 0.75,
+   "moneda": "USD",
+   "fecha": "1986-02-01",
+   "url": "https://metron.cloud/issue/daredevil-1964-227/"
+  },
+  "19544": {
+   "numero": "Incredible Hulk #92",
+   "precio": 2.99,
+   "moneda": "USD",
+   "fecha": "2006-04-01",
+   "url": "https://metron.cloud/issue/incredible-hulk-2000-92/"
+  },
+  "20568": {
+   "numero": "Captain America #1",
+   "precio": 2.99,
+   "moneda": "USD",
+   "fecha": "2005-01-01",
+   "url": "https://metron.cloud/issue/captain-america-2005-1/"
+  },
+  "20596": {
+   "numero": "Captain America #25",
+   "precio": 3.99,
+   "moneda": "USD",
+   "fecha": "2007-04-01",
+   "url": "https://metron.cloud/issue/captain-america-2005-25/"
+  },
+  "21884": {
+   "numero": "House of M #1",
+   "precio": 2.99,
+   "moneda": "USD",
+   "fecha": "2005-08-01",
+   "url": "https://metron.cloud/issue/house-of-m-2005-1/"
+  },
+  "23203": {
+   "numero": "Iron Man #1",
+   "precio": 3.5,
+   "moneda": "USD",
+   "fecha": "2005-01-01",
+   "url": "https://metron.cloud/issue/iron-man-2005-1/"
+  },
+  "26503": {
+   "numero": "Black Panther #1",
+   "precio": 4.99,
+   "moneda": "USD",
+   "fecha": "2016-06-01",
+   "url": "https://metron.cloud/issue/black-panther-2016-1/"
+  },
+  "27065": {
+   "numero": "Secret Wars #1",
+   "precio": 4.99,
+   "moneda": "USD",
+   "fecha": "2015-07-01",
+   "url": "https://metron.cloud/issue/secret-wars-2015-1/"
+  },
+  "29202": {
+   "numero": "Detective Comics #27",
+   "precio": 0.1,
+   "moneda": "USD",
+   "fecha": "1939-05-01",
+   "url": "https://metron.cloud/issue/detective-comics-1937-27/"
+  },
+  "30503": {
+   "numero": "Kingdom Come #1",
+   "precio": 4.95,
+   "moneda": "USD",
+   "fecha": "1996-05-01",
+   "url": "https://metron.cloud/issue/kingdom-come-1996-1/"
+  },
+  "32018": {
+   "numero": "Marvels #1",
+   "precio": 5.95,
+   "moneda": "USD",
+   "fecha": "1994-01-01",
+   "url": "https://metron.cloud/issue/marvels-1994-1/"
+  },
+  "32149": {
+   "numero": "Supergirl: Woman of Tomorrow #1",
+   "precio": 4.99,
+   "moneda": "USD",
+   "fecha": "2021-08-01",
+   "url": "https://metron.cloud/issue/supergirl-woman-of-tomorrow-2021-1/"
+  },
+  "32218": {
+   "numero": "Captain Marvel #1",
+   "precio": 2.99,
+   "moneda": "USD",
+   "fecha": "2012-09-01",
+   "url": "https://metron.cloud/issue/captain-marvel-2012-1/"
+  },
+  "33374": {
+   "numero": "Moon Knight #1",
+   "precio": 4.99,
+   "moneda": "USD",
+   "fecha": "2016-06-01",
+   "url": "https://metron.cloud/issue/moon-knight-2016-1/"
+  },
+  "33761": {
+   "numero": "Suicide Squad #1",
+   "precio": 0.75,
+   "moneda": "USD",
+   "fecha": "1987-05-01",
+   "url": "https://metron.cloud/issue/suicide-squad-1987-1/"
+  },
+  "34497": {
+   "numero": "Batman #404",
+   "precio": 0.75,
+   "moneda": "USD",
+   "fecha": "1987-02-01",
+   "url": "https://metron.cloud/issue/batman-1940-404/"
+  },
+  "34519": {
+   "numero": "Batman #426",
+   "precio": 1.5,
+   "moneda": "USD",
+   "fecha": "1988-12-01",
+   "url": "https://metron.cloud/issue/batman-1940-426/"
+  },
+  "34585": {
+   "numero": "Batman #492",
+   "precio": 1.25,
+   "moneda": "USD",
+   "fecha": "1993-05-01",
+   "url": "https://metron.cloud/issue/batman-1940-492/"
+  },
+  "34702": {
+   "numero": "Batman #608",
+   "precio": 2.25,
+   "moneda": "USD",
+   "fecha": "2002-12-01",
+   "url": "https://metron.cloud/issue/batman-1940-608/"
+  },
+  "34729": {
+   "numero": "Batman #635",
+   "precio": 2.25,
+   "moneda": "USD",
+   "fecha": "2005-02-01",
+   "url": "https://metron.cloud/issue/batman-1940-635/"
+  },
+  "34837": {
+   "numero": "Action Comics #1",
+   "precio": 0.1,
+   "moneda": "USD",
+   "fecha": "1938-06-01",
+   "url": "https://metron.cloud/issue/action-comics-1938-1/"
+  },
+  "36038": {
+   "numero": "Flashpoint #1",
+   "precio": 3.99,
+   "moneda": "USD",
+   "fecha": "2011-07-01",
+   "url": "https://metron.cloud/issue/flashpoint-2011-1/"
+  },
+  "36777": {
+   "numero": "The Saga of Swamp Thing #20",
+   "precio": 0.75,
+   "moneda": "USD",
+   "fecha": "1984-01-01",
+   "url": "https://metron.cloud/issue/the-saga-of-swamp-thing-1982-20/"
+  },
+  "37980": {
+   "numero": "Guardians of the Galaxy #1",
+   "precio": 2.99,
+   "moneda": "USD",
+   "fecha": "2008-07-01",
+   "url": "https://metron.cloud/issue/guardians-of-the-galaxy-2008-1/"
+  },
+  "40417": {
+   "numero": "Marvel Super-Heroes Secret Wars #1",
+   "precio": 0.75,
+   "moneda": "USD",
+   "fecha": "1984-05-01",
+   "url": "https://metron.cloud/issue/marvel-super-heroes-secret-wars-1984-1/"
+  },
+  "42511": {
+   "numero": "The Infinity Gauntlet #1",
+   "precio": 2.5,
+   "moneda": "USD",
+   "fecha": "1991-07-01",
+   "url": "https://metron.cloud/issue/the-infinity-gauntlet-1991-1/"
+  },
+  "43789": {
+   "numero": "Secret Invasion #1",
+   "precio": 3.99,
+   "moneda": "USD",
+   "fecha": "2008-06-01",
+   "url": "https://metron.cloud/issue/secret-invasion-2008-1/"
+  },
+  "44144": {
+   "numero": "The Ultimates #1",
+   "precio": 2.25,
+   "moneda": "USD",
+   "fecha": "2002-03-01",
+   "url": "https://metron.cloud/issue/the-ultimates-2002-1/"
+  },
+  "46182": {
+   "numero": "Sandman #1",
+   "precio": 2,
+   "moneda": "USD",
+   "fecha": "1989-01-01",
+   "url": "https://metron.cloud/issue/sandman-1989-1/"
+  },
+  "49050": {
+   "numero": "Ms. Marvel #1",
+   "precio": 2.99,
+   "moneda": "USD",
+   "fecha": "2014-04-01",
+   "url": "https://metron.cloud/issue/ms-marvel-2014-1/"
+  },
+  "50449": {
+   "numero": "The Boys #1",
+   "precio": 2.99,
+   "moneda": "USD",
+   "fecha": "2006-10-01",
+   "url": "https://metron.cloud/issue/the-boys-2006-1/"
+  },
+  "50885": {
+   "numero": "Wolverine #1",
+   "precio": 0.6,
+   "moneda": "USD",
+   "fecha": "1982-09-01",
+   "url": "https://metron.cloud/issue/wolverine-1982-1/"
+  },
+  "53175": {
+   "numero": "All Star Superman #1",
+   "precio": 2.99,
+   "moneda": "USD",
+   "fecha": "2006-01-01",
+   "url": "https://metron.cloud/issue/all-star-superman-2006-1/"
+  },
+  "56396": {
+   "numero": "Hellblazer #41",
+   "precio": 1.5,
+   "moneda": "USD",
+   "fecha": "1991-05-01",
+   "url": "https://metron.cloud/issue/hellblazer-1988-41/"
+  },
+  "57425": {
+   "numero": "Vision #1",
+   "precio": 3.99,
+   "moneda": "USD",
+   "fecha": "2016-01-01",
+   "url": "https://metron.cloud/issue/vision-2016-1/"
+  },
+  "57887": {
+   "numero": "Web of Spider-Man #31",
+   "precio": 0.75,
+   "moneda": "USD",
+   "fecha": "1987-10-01",
+   "url": "https://metron.cloud/issue/web-of-spider-man-1985-31/"
+  },
+  "59718": {
+   "numero": "Spider-Verse #1",
+   "precio": 4.99,
+   "moneda": "USD",
+   "fecha": "2015-01-01",
+   "url": "https://metron.cloud/issue/spider-verse-2015-1-1/"
+  },
+  "61194": {
+   "numero": "Doom Patrol #19",
+   "precio": 1.5,
+   "moneda": "USD",
+   "fecha": "1989-02-01",
+   "url": "https://metron.cloud/issue/doom-patrol-1987-19/"
+  },
+  "62610": {
+   "numero": "Y: The Last Man #1",
+   "precio": 2.95,
+   "moneda": "USD",
+   "fecha": "2002-09-01",
+   "url": "https://metron.cloud/issue/y-the-last-man-2002-1/"
+  },
+  "62923": {
+   "numero": "Preacher #1",
+   "precio": 2.95,
+   "moneda": "USD",
+   "fecha": "1995-04-01",
+   "url": "https://metron.cloud/issue/preacher-1995-1/"
+  },
+  "73928": {
+   "numero": "Ultimate Comics Spider-Man #1",
+   "precio": 3.99,
+   "moneda": "USD",
+   "fecha": "2011-11-01",
+   "url": "https://metron.cloud/issue/ultimate-comics-spider-man-2011-1/"
+  },
+  "75275": {
+   "numero": "V for Vendetta #1",
+   "precio": 2,
+   "moneda": "USD",
+   "fecha": "1988-09-01",
+   "url": "https://metron.cloud/issue/v-for-vendetta-1988-1/"
+  },
+  "77937": {
+   "numero": "Marvel Comics Presents #72",
+   "precio": 1.25,
+   "moneda": "USD",
+   "fecha": "1991-03-01",
+   "url": "https://metron.cloud/issue/marvel-comics-presents-1988-72/"
+  },
+  "87669": {
+   "numero": "Amazing Fantasy #15",
+   "precio": 0.12,
+   "moneda": "USD",
+   "fecha": "1962-09-01",
+   "url": "https://metron.cloud/issue/amazing-fantasy-1962-15/"
+  },
+  "107214": {
+   "numero": "Batman: The Dark Knight #1",
+   "precio": 2.95,
+   "moneda": "USD",
+   "fecha": "1986-02-01",
+   "url": "https://metron.cloud/issue/batman-the-dark-knight-1986-1/"
+  },
+  "118075": {
+   "numero": "The Batman Adventures: Mad Love #1",
+   "precio": 3.95,
+   "moneda": "USD",
+   "fecha": "1994-02-01",
+   "url": "https://metron.cloud/issue/the-batman-adventures-mad-love-1994-1/"
+  },
+  "119025": {
+   "numero": "Venom: Lethal Protector #1",
+   "precio": null,
+   "moneda": "USD",
+   "fecha": "1993-02-01",
+   "url": "https://metron.cloud/issue/venom-lethal-protector-1993-1/"
+  },
+  "123053": {
+   "numero": "Lucifer #1",
+   "precio": 2.5,
+   "moneda": "USD",
+   "fecha": "2000-06-01",
+   "url": "https://metron.cloud/issue/lucifer-2000-1/"
+  },
+  "127383": {
+   "numero": "Arkham Asylum #1",
+   "precio": 24.95,
+   "moneda": "USD",
+   "fecha": "1989-11-01",
+   "url": "https://metron.cloud/issue/arkham-asylum-1989-1/"
+  },
+  "128247": {
+   "numero": "Sweet Tooth #1",
+   "precio": 1,
+   "moneda": "USD",
+   "fecha": "2009-11-01",
+   "url": "https://metron.cloud/issue/sweet-tooth-2009-1/"
+  },
+  "128310": {
+   "numero": "Wolverine #66",
+   "precio": 2.99,
+   "moneda": "USD",
+   "fecha": "2008-08-01",
+   "url": "https://metron.cloud/issue/wolverine-2003-66/"
+  },
+  "130557": {
+   "numero": "The Punisher #1",
+   "precio": 2.99,
+   "moneda": "USD",
+   "fecha": "2000-04-01",
+   "url": "https://metron.cloud/issue/the-punisher-2000-1/"
+  },
+  "132119": {
+   "numero": "DC: The New Frontier #1",
+   "precio": 6.95,
+   "moneda": "USD",
+   "fecha": "2004-03-01",
+   "url": "https://metron.cloud/issue/dc-the-new-frontier-2004-1/"
+  },
+  "152712": {
+   "numero": "Superman: Red Son #1",
+   "precio": 5.95,
+   "moneda": "USD",
+   "fecha": "2003-06-01",
+   "url": "https://metron.cloud/issue/superman-red-son-2003-1/"
+  }
+ }
+}

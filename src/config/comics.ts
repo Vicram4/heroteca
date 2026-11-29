@@ -139,3 +139,27 @@ export const GCD = {
   licenciaUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
   serie: (id: number) => `https://www.comics.org/series/${id}/`,
 };
+
+/**
+ * Precio de reventa: no guardamos cifras (no hay ninguna fuente gratuita que lo permita y se actualice sola).
+ * La ficha enlaza a las ventas reales: las terminadas de eBay (el número original de EE. UU.) y Todocolección
+ * (ediciones españolas de segunda mano). Así el precio que se ve siempre es el de hoy.
+ * Afiliados apagados: con `activo: true` y el identificador de eBay Partner Network, los enlaces de eBay llevarían el
+ * seguimiento y `rel="sponsored"`. Antes de activarlo, la web pasa a ser comercial (ver «Enlaces de afiliado» en el MANUAL).
+ */
+export const REVENTA = {
+  activo: false,
+  /** Campaña de eBay Partner Network (vacía mientras no haya programa). */
+  ebayCampana: '',
+  /** Búsqueda de ventas terminadas en eBay (eBay España en la versión española; eBay EE. UU. en la inglesa). */
+  ebay: (consulta: string, idioma: 'es' | 'en') => {
+    const u = new URL(idioma === 'en' ? 'https://www.ebay.com/sch/i.html' : 'https://www.ebay.es/sch/i.html');
+    u.searchParams.set('_nkw', consulta);
+    u.searchParams.set('LH_Sold', '1');
+    u.searchParams.set('LH_Complete', '1');
+    if (REVENTA.activo && REVENTA.ebayCampana) u.searchParams.set('campid', REVENTA.ebayCampana);
+    return u.toString();
+  },
+  /** Búsqueda en Todocolección (segunda mano en España). */
+  todocoleccion: (consulta: string) => `https://www.todocoleccion.net/buscador?bu=${encodeURIComponent(consulta)}`,
+};

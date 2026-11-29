@@ -12,8 +12,8 @@ import BotonVolver from '../../../../components/BotonVolver.astro';
 import TarjetaComic from '../../../../components/TarjetaComic.astro';
 import Caratula from '../../../../components/Caratula.astro';
 import { universosActivos, todosLosTitulos } from '../../../../lib/datos';
-import { comicLoc, comicsDe, fichasComic, rutasDeComic } from '../../../../lib/comics';
-import { GCD } from '../../../../config/comics';
+import { comicLoc, comicsDe, fichasComic, rutasDeComic, precioComic } from '../../../../lib/comics';
+import { GCD, REVENTA } from '../../../../config/comics';
 
 export async function getStaticPaths() {
   const en = await tablasEn();
@@ -47,6 +47,12 @@ const otros = (comparten.length >= 3 ? comparten : delUniverso.filter((x) => x.i
 const [reciente, ...anteriores] = c.ediciones;
 
 const autores = [...new Set([...c.guion, ...c.dibujo])];
+// Reventa: «Civil War (2006) #1» → «Civil War #1 2006» (año de portada, no el de inicio de la serie)
+const numeroReventa = c.portada ? c.portada.numero.replace(/\s*\(\d{4}\)\s*/, ' ').replace(/\s+/g, ' ').trim() : c.numeros.split(/[,;]/)[0].trim();
+const consultaEbay = `${numeroReventa} ${c.portada?.anio ?? c.anio}`;
+// Todocolección: el número para los números históricos; si no, el título con el que se publicó en España
+const consultaTodo = c.tipo === 'numero' ? numeroReventa : (Astro.props.ficha.data.tituloEs ?? Astro.props.ficha.data.titulo);
+const relReventa = REVENTA.activo ? 'sponsored nofollow noopener' : 'nofollow noopener';
 const datosSeo = {
   '@context': 'https://schema.org',
   '@type': 'ComicSeries',
@@ -131,6 +137,16 @@ const datosSeo = {
       }
     </section>
 
+    <section aria-labelledby="t-reventa">
+      <h2 id="t-reventa">{v.reventa}</h2>
+      <p class="texto">{v.reventaIntro(numeroReventa)}</p>
+      <p class="botones">
+        <a class="pastilla" href={REVENTA.ebay(consultaEbay, idioma)} rel={relReventa} target="_blank">{v.reventaEbay}</a>
+        <a class="pastilla" href={REVENTA.todocoleccion(consultaTodo)} rel={relReventa} target="_blank">{v.reventaTodo}</a>
+      </p>
+      <p class="nota-reventa">{v.reventaNota}</p>
+    </section>
+
     <section aria-labelledby="t-datos">
       <h2 id="t-datos">{v.datos}</h2>
       <dl class="datos">
@@ -139,6 +155,17 @@ const datosSeo = {
         <div><dt>{v.numeros}</dt><dd>{c.numeros}</dd></div>
         <div><dt>{v.guion}</dt><dd>{lista(c.guion)}</dd></div>
         <div><dt>{v.dibujo}</dt><dd>{lista(c.dibujo)}</dd></div>
+        {
+          c.portada && (
+            <div>
+              <dt>{v.precioPortada}</dt>
+              <dd>
+                {precioComic(c.portada.precio, c.portada.moneda, idioma)} <span class="dd-nota">· {c.portada.numero}</span>{' '}
+                <a href={c.portada.url} rel="noopener" target="_blank">{v.verMetron}</a>
+              </dd>
+            </div>
+          )
+        }
       </dl>
     </section>
 
@@ -334,6 +361,20 @@ const datosSeo = {
   }
   .datos dd {
     margin: 2px 0 0;
+  }
+  .botones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .nota-reventa {
+    max-width: 70ch;
+    font-size: 0.85rem;
+    color: var(--txt-2);
+  }
+  .dd-nota {
+    color: var(--txt-2);
+    font-size: 0.88rem;
   }
   .rutas {
     list-style: none;

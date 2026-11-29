@@ -488,6 +488,8 @@ const comics = defineCollection({
      * Detección automática de ediciones españolas en el GCD (scripts/sincronizar_comics.mjs): «consulta» es lo que se busca
      * en los nombres de las series, y «nombres», cómo termina el nombre de una edición válida (exacto o «Colección. Nombre»).
      */
+    /** Id en Metron (metron.cloud) del primer número original: de ahí sale su precio de portada en EE. UU. (scripts/precios_comics.mjs). */
+    metron: z.number().int().optional(),
     gcdBuscar: z.object({ consulta: z.array(z.string()).min(1), nombres: z.array(z.string()).min(1) }).optional(),
     /** Ediciones en España: la primera es la recomendada (completa y reciente); después, las anteriores. */
     ediciones: z.array(edicionComic).min(1),

@@ -93,7 +93,7 @@ La web convierte ese archivo en algo navegable y respeta **su propia organizaci�
   y series enlazan con los juegos basados en ellas. Cada ficha tiene tráiler (si existe) y sus ediciones especiales:
   coleccionista, deluxe, del año, remasterizadas… Cada ficha tiene sinopsis propia, plataformas, estudio, valoración,
   tráiler, capturas, personajes enlazados y **dónde jugar hoy**: precios de PC en tiendas oficiales (IsThereAnyDeal, en euros
-  o dólares según el idioma) y enlaces a PlayStation Store, Xbox y eShop. Se puede marcar cada juego como «jugado». Los datos
+  y en dólares) y enlaces a PlayStation Store, Xbox y eShop. Se puede marcar cada juego como «jugado». Los datos
   vienen de IGDB y se actualizan cada semana. El hueco para enlaces de afiliado está preparado, pero apagado.
 - **Cómics**: 80 cómics clave de Marvel y DC (sagas, etapas, eventos y novelas gráficas) en una página general
   (`/comics/`) y en una pestaña de cada universo, con filtros por universo, tipo, década, personaje, grupo y si tienen
@@ -101,7 +101,9 @@ La web convierte ese archivo en algo navegable y respeta **su propia organizaci�
   primero y las anteriores) y las películas y series que inspiró; esas fichas muestran a su vez «Basada en el cómic».
   Diez **rutas de lectura** ordenadas (`/comics/rutas-de-lectura/`) con anterior y siguiente en cada ficha. Se puede marcar
   cada cómic como «leído». Sin portadas (sus derechos son de las editoriales). Cada semana se buscan solas en el
-  Grand Comics Database ediciones españolas nuevas de cada cómic, que aparecen en su ficha marcadas «GCD».
+  Grand Comics Database ediciones españolas nuevas de cada cómic, que aparecen en su ficha marcadas «GCD». Cada ficha
+  muestra también el precio de portada original en EE. UU. de su primer número (Metron) y enlaza a su **precio de reventa**
+  de hoy: ventas terminadas en eBay y ediciones españolas en Todocolección (enlaces de afiliado preparados, pero apagados).
 - **Modo claro y oscuro** (sigue al sistema y recuerda la elección), adaptada a móvil; las estanterías recuerdan
   los filtros al volver desde una ficha.
 
@@ -188,6 +190,6 @@ Proyecto de fans sin ánimo de lucro y no oficial. No tiene relación con Marvel
 Todos los personajes y marcas pertenecen a sus respectivos propietarios.
 
 Datos de videojuegos: [IGDB.com](https://www.igdb.com). Precios de PC: [IsThereAnyDeal](https://isthereanydeal.com).
-Datos de series de cómics: [Grand Comics Database](https://www.comics.org) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)).
+Datos de series de cómics: [Grand Comics Database](https://www.comics.org); precios de portada: [Metron](https://metron.cloud) (ambos [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)).
 
 <img src="public/tmdb.svg" alt="TMDB" height="14"> This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.

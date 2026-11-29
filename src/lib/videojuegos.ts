@@ -67,6 +67,8 @@ export interface Juego {
   modos: string[];
   steam?: number;
   precios?: PreciosPais & { itad?: string };
+  /** Precios del otro país (EE. UU. en dólares en la versión española; España en euros en la inglesa) */
+  preciosOtro?: PreciosPais & { pais: 'ES' | 'US' };
   igdbUrl?: string;
   /** Ediciones especiales (coleccionista, deluxe, GOTY, remasters…) */
   ediciones: { titulo: string; anio?: number; portada: string; plataformas: string[] }[];
@@ -109,6 +111,7 @@ export function juegoLoc(f: FichaJuego, idioma: Idioma): Juego {
   const anio = d.anio ?? (s?.fecha && !d.proximamente ? Number(s.fecha.slice(0, 4)) : undefined);
   const fecha = s?.fecha && !d.proximamente && Number(s.fecha.slice(0, 4)) === anio ? s.fecha : undefined;
   const p = s?.precios?.[en ? 'US' : 'ES'];
+  const otro = s?.precios?.[en ? 'ES' : 'US'];
   return {
     id: f.id,
     universo: d.universo.id,
@@ -138,6 +141,7 @@ export function juegoLoc(f: FichaJuego, idioma: Idioma): Juego {
     modos: (s?.modos ?? []).map((m) => (en ? m : MODOS_ES[m] ?? m)),
     steam: s?.steam ?? undefined,
     precios: p ? { ...p, itad: s?.precios?.itad } : undefined,
+    preciosOtro: otro?.ofertas?.length ? { ...otro, pais: en ? 'ES' : 'US' } : undefined,
     igdbUrl: s?.url,
     ediciones: (s?.ediciones ?? []).map((e) => ({ titulo: e.titulo, anio: e.fecha ? Number(e.fecha.slice(0, 4)) : undefined, portada: e.portada, plataformas: e.plataformas.map((p) => plataformaDe(p).nombre) })),
   };

@@ -178,6 +178,28 @@ const datosSeo: Record<string, unknown> = {
             ) : (
               <p>{v.sinPrecioPc}</p>
             )}
+            {
+              j.preciosOtro && (
+                <div class="otro-pais">
+                  <h4>{v.otroPais(j.preciosOtro.pais)}</h4>
+                  <ul class="ofertas">
+                    {j.preciosOtro.ofertas.slice(0, 4).map((o, i) => (
+                      <li class:list={{ mejor: i === 0 }}>
+                        <a href={enlace(o.tienda, o.url)} rel={AFILIADOS.activo ? 'sponsored noopener' : 'noopener'} target="_blank">
+                          <span class="tienda">{o.tienda}</span>
+                          <span class="precio">{precioTexto(o.precio, o.moneda, idioma)}</span>
+                          {o.rebaja > 0 && <span class="rebaja" title={v.precioNormal(precioTexto(o.normal, o.moneda, idioma))}>{v.rebaja(o.rebaja)}</span>}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                  <p class="nota-precios">
+                    {j.preciosOtro.minimoHistorico && j.preciosOtro.minimoHistorico.precio > 0 && <>{v.minimo(precioTexto(j.preciosOtro.minimoHistorico.precio, j.preciosOtro.minimoHistorico.moneda, idioma))} </>}
+                    {v.otroPaisNota}
+                  </p>
+                </div>
+              )
+            }
             {steamUrl && <p><a class="pastilla" href={steamUrl} rel="noopener" target="_blank">{v.steam}</a></p>}
           </div>
         )
@@ -453,6 +475,13 @@ const datosSeo: Record<string, unknown> = {
     border-radius: 999px;
     background: var(--visto-txt);
     color: #fff;
+  }
+  .otro-pais {
+    margin-top: 16px;
+  }
+  .otro-pais h4 {
+    margin: 0 0 8px;
+    font-size: 0.95rem;
   }
   .nota-precios {
     font-size: 0.85rem;
