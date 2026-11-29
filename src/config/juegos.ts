@@ -7,6 +7,8 @@ import type { Textos } from '../i18n/textos';
 
 export const JUEGOS = [
   { id: 'heroedle', idEn: 'heroedle', clave: 'heroedle', icono: 'H' },
+  // Especial de estreno: delante mientras dure el tirón de Doomsday (después se puede mover al final)
+  { id: 'llegas-preparado-a-doomsday', idEn: 'are-you-ready-for-doomsday', clave: 'doomsday', icono: 'D' },
   { id: 'adivina-el-personaje', idEn: 'guess-the-character', clave: 'adivina', icono: '?' },
   { id: 'cartel-pixelado', idEn: 'pixelated-poster', clave: 'pixelado', icono: '▦' },
   { id: 'que-heroe-eres', idEn: 'which-hero-are-you', clave: 'quien', icono: '★' },
@@ -34,6 +36,7 @@ export function textoJuego(j: Textos['juegos'], clave: Juego['clave']) {
     conecta: [j.conecta, j.conectaTexto],
     trivia: [j.trivia, j.triviaTexto],
     bingo: [j.bingo, j.bingoTexto],
+    doomsday: [j.doomsday, j.doomsdayTexto],
   } as const;
   return { nombre: textos[clave][0], texto: textos[clave][1] };
 }
@@ -227,6 +230,26 @@ export const SEO_JUEGOS: Record<Juego['clave'], Record<'es' | 'en', TextoSeo>> =
       titulo: 'Superhero movie night bingo',
       descripcion: 'A bingo card of classic superhero movie moments to play while watching a Marvel or DC film together. Everyone gets a different card.',
       pasos: ['Open the page on each phone: everyone gets a different card.', 'Mark a square when that moment happens in the film. The centre is free.', 'Call a line or fill the whole card to win.'],
+    },
+  },
+  doomsday: {
+    es: {
+      titulo: 'Test de Vengadores: Doomsday: ¿llegas preparado? (sin spoilers)',
+      descripcion: 'Diez preguntas sobre Endgame, Thunderbolts*, Los Cuatro Fantásticos, Wakanda y los X-Men para saber si llegas preparado a Vengadores: Doomsday. Sin spoilers y gratis.',
+      pasos: [
+        'Responde diez preguntas sobre las películas que llevan a Doomsday y lo que ha anunciado Marvel.',
+        'Cada respuesta explica el porqué y enlaza la ficha de la película.',
+        'Al final verás tu puntuación y la guía de qué ver antes del estreno. Puedes jugar otra vez: las opciones cambian de orden.',
+      ],
+    },
+    en: {
+      titulo: 'Avengers: Doomsday quiz: are you ready? (no spoilers)',
+      descripcion: 'Ten questions about Endgame, Thunderbolts*, the Fantastic Four, Wakanda and the X-Men to find out if you’re ready for Avengers: Doomsday. No spoilers, free.',
+      pasos: [
+        'Answer ten questions about the films leading to Doomsday and what Marvel has announced.',
+        'Each answer explains why and links to the film’s page.',
+        'At the end you’ll see your score and the guide on what to watch before release. You can play again: the options change order.',
+      ],
     },
   },
 };

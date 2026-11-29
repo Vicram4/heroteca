@@ -1,0 +1,249 @@
+---
+/**
+ * «¿Llegas preparado a…?»: cuestionario escrito a mano para un gran estreno (src/config/quiz.ts), sin spoilers del
+ * estreno. Las preguntas salen en orden y las opciones se barajan en cada partida; cada respuesta explica el porqué y
+ * enlaza la ficha. Al final, la puntuación, la guía «Qué ver antes de…» y el botón de compartir.
+ */
+import { textos } from '../i18n';
+
+export interface PreguntaQuizCliente {
+  p: string;
+  opciones: string[];
+  buena: number;
+  explica: string;
+  /** Dirección de la ficha o página con la respuesta, y su nombre */
+  url: string;
+  n: string;
+}
+interface Props {
+  preguntas: PreguntaQuizCliente[];
+  /** Guía para repasar lo que falle */
+  guia?: { url: string; titulo: string };
+  /** Nombre corto para el texto de compartir */
+  nombre: string;
+}
+const { preguntas, guia, nombre } = Astro.props;
+const tx = textos(Astro.url);
+const j = tx.juegos;
+const textosCliente = {
+  correcto: j.correcto,
+  incorrecto: j.incorrecto('{x}'),
+  pregunta: j.pregunta('{n}', '{t}'),
+  siguiente: j.siguiente,
+  verFicha: j.verFichaTitulo,
+  copiado: j.copiado,
+  final: j.quizFinal('{n}', '{t}'),
+  nivel: [j.quizNivel0, j.quizNivel1, j.quizNivel2],
+  nombre,
+};
+---
+
+<div class="juego panel" data-quiz>
+  <p class="cabecera" data-paso></p>
+  <div data-zona></div>
+  <div class="final" data-final hidden>
+    <p class="nota" data-nota></p>
+    <p class="cuadros" data-cuadros aria-hidden="true"></p>
+    <p data-nivel></p>
+    {guia && <p><a href={guia.url}>{guia.titulo} →</a></p>}
+    <p class="botones">
+      <button type="button" class="pastilla" data-compartir>{j.compartir}</button>
+      <button type="button" class="pastilla" data-otra>{j.otraPartida}</button>
+    </p>
+    <p class="aviso" data-aviso role="status"></p>
+  </div>
+  <script type="application/json" data-datos set:html={JSON.stringify(preguntas)} />
+  <script type="application/json" data-textos set:html={JSON.stringify(textosCliente)} />
+</div>
+
+<script>
+  import type { PreguntaQuizCliente } from './JuegoQuiz.astro';
+  import { compartirResultado } from '../lib/compartir';
+  document.querySelectorAll<HTMLElement>('[data-quiz]').forEach((caja) => {
+    const lista: PreguntaQuizCliente[] = JSON.parse(caja.querySelector('[data-datos]')!.textContent ?? '[]');
+    const t = JSON.parse(caja.querySelector('[data-textos]')!.textContent ?? '{}');
+    const $ = <T extends HTMLElement>(s: string) => caja.querySelector<T>(s)!;
+    const barajar = <T,>(x: T[]) => {
+      const c = [...x];
+      for (let i = c.length - 1; i > 0; i--) {
+        const k = Math.floor(Math.random() * (i + 1));
+        [c[i], c[k]] = [c[k], c[i]];
+      }
+      return c;
+    };
+    let preguntas: (PreguntaQuizCliente & { orden: number[] })[] = [];
+    let respuestas: boolean[] = [];
+
+    const empezar = () => {
+      // Cada partida baraja las opciones (orden[i] = posición original de la opción que se pinta en i)
+      preguntas = lista.map((q) => ({ ...q, orden: barajar(q.opciones.map((_, i) => i)) }));
+      respuestas = [];
+      $('[data-final]').hidden = true;
+      $('[data-aviso]').textContent = '';
+      mostrar();
+    };
+    const aciertos = () => respuestas.filter(Boolean).length;
+    const cuadros = () => respuestas.map((r) => (r ? '🟩' : '🟥')).join('');
+
+    function terminar() {
+      $('[data-zona]').replaceChildren();
+      $('[data-paso]').textContent = '';
+      const n = aciertos();
+      $('[data-nota]').textContent = t.final.replace('{n}', n).replace('{t}', preguntas.length);
+      $('[data-cuadros]').textContent = cuadros();
+      $('[data-nivel]').textContent = t.nivel[n === preguntas.length ? 2 : n >= preguntas.length * 0.6 ? 1 : 0];
+      $('[data-final]').hidden = false;
+      $('[data-otra]').focus();
+    }
+    function mostrar() {
+      const n = respuestas.length;
+      if (n >= preguntas.length) return terminar();
+      const q = preguntas[n];
+      const zona = $('[data-zona]');
+      $('[data-paso]').textContent = t.pregunta.replace('{n}', n + 1).replace('{t}', preguntas.length);
+      const titulo = document.createElement('h2');
+      titulo.textContent = q.p;
+      const opciones = document.createElement('div');
+      opciones.className = 'opciones';
+      const resultado = document.createElement('p');
+      resultado.className = 'resultado';
+      resultado.setAttribute('role', 'status');
+      const botones = q.orden.map((original) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'opcion';
+        b.textContent = q.opciones[original];
+        b.addEventListener('click', () => {
+          const bien = original === q.buena;
+          respuestas.push(bien);
+          botones.forEach((x, k) => {
+            x.disabled = true;
+            if (q.orden[k] === q.buena) x.classList.add('buena');
+            else if (x === b) x.classList.add('mala');
+          });
+          resultado.textContent = bien ? t.correcto : t.incorrecto.replace('{x}', q.opciones[q.buena]);
+          resultado.classList.add(bien ? 'bien' : 'mal');
+          const explica = document.createElement('p');
+          explica.className = 'explica';
+          explica.textContent = q.explica;
+          const enlace = document.createElement('a');
+          enlace.href = q.url;
+          enlace.textContent = `${t.verFicha}: ${q.n}`;
+          const sig = document.createElement('button');
+          sig.type = 'button';
+          sig.className = 'pastilla principal';
+          sig.textContent = `${t.siguiente} →`;
+          sig.addEventListener('click', mostrar);
+          const pie = document.createElement('p');
+          pie.className = 'pie';
+          pie.append(sig, enlace);
+          zona.append(explica, pie);
+          sig.focus();
+        });
+        return b;
+      });
+      opciones.append(...botones);
+      zona.replaceChildren(titulo, opciones, resultado);
+    }
+    $('[data-compartir]').addEventListener('click', async () => {
+      const texto = [`Heroteca · ${t.nombre} · ${aciertos()}/${preguntas.length}`, cuadros(), location.href].join('\n');
+      if ((await compartirResultado(texto)) === 'copiado') $('[data-aviso]').textContent = t.copiado;
+    });
+    $('[data-otra]').addEventListener('click', empezar);
+    empezar();
+  });
+</script>
+
+<style>
+  .juego {
+    max-width: 760px;
+  }
+  .cabecera {
+    margin: 0 0 8px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--txt-2);
+  }
+  [data-zona] :global(h2) {
+    margin: 0 0 14px;
+    font-size: 1.3rem;
+  }
+  [data-zona] :global(.opciones) {
+    display: grid;
+    gap: 8px;
+  }
+  [data-zona] :global(.opcion) {
+    padding: 12px 14px;
+    text-align: left;
+    border-radius: var(--radio);
+    border: 2px solid var(--borde);
+    background: var(--sup-2, var(--sup));
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+  }
+  [data-zona] :global(.opcion:hover:not(:disabled)) {
+    border-color: var(--acento);
+  }
+  [data-zona] :global(.opcion:disabled) {
+    cursor: default;
+    color: inherit;
+  }
+  [data-zona] :global(.opcion.buena) {
+    border-color: #1a7f45;
+    box-shadow: 0 0 0 2px #1a7f45;
+    font-weight: 700;
+  }
+  [data-zona] :global(.opcion.mala) {
+    border-color: var(--acento);
+    opacity: 0.8;
+  }
+  [data-zona] :global(.resultado) {
+    min-height: 1.5em;
+    margin: 14px 0 6px;
+    font-weight: 700;
+  }
+  [data-zona] :global(.resultado.bien) {
+    color: var(--visto-txt);
+  }
+  [data-zona] :global(.resultado.mal) {
+    color: var(--acento-txt);
+  }
+  [data-zona] :global(.explica) {
+    margin: 0 0 12px;
+    max-width: 65ch;
+  }
+  [data-zona] :global(.pie) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px;
+    margin: 0;
+  }
+  [data-zona] :global(.principal) {
+    background: var(--txt);
+    color: var(--fondo);
+    border-color: var(--txt);
+  }
+  .nota {
+    margin: 0;
+    font: 800 1.6rem var(--f-titulo);
+  }
+  .cuadros {
+    margin: 8px 0;
+    font-size: 1.4rem;
+    letter-spacing: 2px;
+  }
+  .botones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .aviso {
+    min-height: 1.3em;
+    margin: 8px 0 0;
+    font-weight: 700;
+  }
+</style>

@@ -21,6 +21,9 @@ import JuegoInterpretes, { type ParejaInterprete } from '../../../components/Jue
 import JuegoConecta, { type DatosConecta } from '../../../components/JuegoConecta.astro';
 import JuegoTrivia, { type PeliculaTrivia } from '../../../components/JuegoTrivia.astro';
 import JuegoBingo from '../../../components/JuegoBingo.astro';
+import JuegoQuiz, { type PreguntaQuizCliente } from '../../../components/JuegoQuiz.astro';
+import { QUIZ_DOOMSDAY } from '../../../config/quiz';
+import { GUIAS, guiaLoc } from '../../../config/guias';
 import { actores, obraDe } from '../../../lib/actores';
 import { LINEA_TEMPORAL, leerEpoca } from '../../../lib/lineaTemporal';
 import { universosActivos, todosLosTitulos, huecosDeSeccion, localizar, type Titulo } from '../../../lib/datos';
@@ -214,6 +217,25 @@ if (juego.clave === 'trivia') {
       }),
   );
 }
+
+// «¿Llegas preparado a Doomsday?»: preguntas escritas a mano (config/quiz.ts) con el enlace a su ficha
+let quiz: PreguntaQuizCliente[] = [];
+let guiaQuiz: { url: string; titulo: string } | undefined;
+if (juego.clave === 'doomsday') {
+  const fichas = new Map((await todosLosTitulos(idioma)).map((t) => [t.id, t]));
+  quiz = await Promise.all(
+    QUIZ_DOOMSDAY.map(async (q) => {
+      const f = fichas.get(q.ficha);
+      // Si no es una ficha, es una dirección (la página de Doctor Doom)
+      return { ...q[idioma], buena: q.buena, url: await rutaEnIdioma(f ? f.url : q.ficha, idioma), n: f ? f.corto : 'Doctor Doom' };
+    }),
+  );
+  const g = GUIAS.find((x) => x.antesDe === 1003596);
+  if (g) {
+    const l = guiaLoc(g, idioma);
+    guiaQuiz = { url: `/${g.universo}/guias/${g.id}/`, titulo: l.titulo };
+  }
+}
 ---
 
 <Base
@@ -242,6 +264,7 @@ if (juego.clave === 'trivia') {
     {juego.clave === 'conecta' && <JuegoConecta datos={conecta} />}
     {juego.clave === 'trivia' && <JuegoTrivia peliculas={trivia} />}
     {juego.clave === 'bingo' && <JuegoBingo />}
+    {juego.clave === 'doomsday' && <JuegoQuiz preguntas={quiz} guia={guiaQuiz} nombre={nombre} />}
     <section class="como" aria-labelledby="como-se-juega">
       <h2 id="como-se-juega">{j.comoSeJuega}</h2>
       <ol>{seo.pasos.map((p) => <li>{p}</li>)}</ol>
