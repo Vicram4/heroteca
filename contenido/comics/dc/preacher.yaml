@@ -41,6 +41,7 @@ ediciones:
   - editorial: ECC
     titulo: Predicador
     anio: 2014
+    gcd: 81007
     formato: 9 tomos
     formatoEn: 9 volumes
 metron: 62923

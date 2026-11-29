@@ -34,6 +34,7 @@ ediciones:
   - editorial: ECC
     titulo: "Superman: Hijo Rojo"
     anio: 2013
+    gcd: 73536
     formato: Rústica
     formatoEn: Paperback
   - editorial: Planeta DeAgostini

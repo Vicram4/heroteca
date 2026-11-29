@@ -125,7 +125,7 @@ const datosSeo = {
             <ul class="anteriores">
               {anteriores.map((e) => (
                 <li>
-                  <em>{e.titulo}</em> — {[e.editorial, e.anio, e.formato, e.numeros ? v.numerosGcd(e.numeros) : ''].filter(Boolean).join(' · ')}
+                  <em>{e.titulo}</em> — {[e.editorial, e.anio, e.formato, e.numeros && !e.formato ? v.numerosGcd(e.numeros) : ''].filter(Boolean).join(' · ')}
                   {e.gcdUrl && <> · <a href={e.gcdUrl} rel="noopener" target="_blank">{v.verGcd}</a></>}
                   {e.delGcd && <span class="marca-gcd" title={v.delGcd}>GCD</span>}
                 </li>

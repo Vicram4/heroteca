@@ -35,6 +35,7 @@ ediciones:
   - editorial: ECC
     titulo: "Doom Patrol: La Patrulla Condenada"
     anio: 2016
+    gcd: 142429
     formato: 4 tomos
     formatoEn: 4 volumes
   - editorial: Zinco

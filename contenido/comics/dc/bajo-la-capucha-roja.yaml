@@ -32,6 +32,7 @@ ediciones:
   - editorial: ECC
     titulo: "Batman: Bajo la capucha"
     anio: 2014
+    gcd: 81629
     formato: 3 tomos
     formatoEn: 3 volumes
   - editorial: Salvat

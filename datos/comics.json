@@ -46,6 +46,17 @@
    "formato": "Limited Series",
    "fecha": "2026-11-29"
   },
+  "60719": {
+   "nombre": "La Muerte de Superman",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "Zinco",
+   "desde": 1993,
+   "hasta": 1993,
+   "numeros": 1,
+   "formato": "one-shot",
+   "fecha": "2026-11-28"
+  },
   "64792": {
    "nombre": "Marvel Gold. Los 4 Fantásticos",
    "pais": "es",
@@ -56,6 +67,28 @@
    "numeros": 9,
    "formato": "Serie Regular",
    "fecha": "2026-11-29"
+  },
+  "64799": {
+   "nombre": "Batman: Silencio",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "Norma Editorial",
+   "desde": 2005,
+   "hasta": null,
+   "numeros": 1,
+   "formato": null,
+   "fecha": "2026-11-28"
+  },
+  "64822": {
+   "nombre": "Flashpoint",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "ECC Ediciones",
+   "desde": 2012,
+   "hasta": 2012,
+   "numeros": 4,
+   "formato": null,
+   "fecha": "2026-11-28"
   },
   "64840": {
    "nombre": "Batman: Año Uno",
@@ -90,6 +123,17 @@
    "formato": null,
    "fecha": "2026-11-29"
   },
+  "67157": {
+   "nombre": "La Cosa del Pantano de Alan Moore",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "Planeta DeAgostini",
+   "desde": 2010,
+   "hasta": 2011,
+   "numeros": 2,
+   "formato": null,
+   "fecha": "2026-11-28"
+  },
   "67951": {
    "nombre": "Batman: El Largo Halloween",
    "pais": "es",
@@ -111,6 +155,39 @@
    "numeros": 1,
    "formato": null,
    "fecha": "2026-11-29"
+  },
+  "68245": {
+   "nombre": "La Cosa del Pantano de Alan Moore",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "ECC Ediciones",
+   "desde": 2012,
+   "hasta": null,
+   "numeros": 1,
+   "formato": null,
+   "fecha": "2026-11-28"
+  },
+  "73536": {
+   "nombre": "Superman: Hijo Rojo",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "ECC Ediciones",
+   "desde": 2013,
+   "hasta": null,
+   "numeros": 1,
+   "formato": "Número Único",
+   "fecha": "2026-11-28"
+  },
+  "73538": {
+   "nombre": "Flashpoint",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "ECC Ediciones",
+   "desde": 2013,
+   "hasta": null,
+   "numeros": 1,
+   "formato": "Número Único",
+   "fecha": "2026-11-28"
   },
   "75184": {
    "nombre": "All Star Superman",
@@ -134,6 +211,28 @@
    "formato": "Número Único",
    "fecha": "2026-11-29"
   },
+  "78739": {
+   "nombre": "Kingdom Come",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "ECC Ediciones",
+   "desde": 2014,
+   "hasta": 2014,
+   "numeros": 1,
+   "formato": "Número Único",
+   "fecha": "2026-11-28"
+  },
+  "78742": {
+   "nombre": "La Cosa del Pantano de Alan Moore",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "ECC Ediciones",
+   "desde": 2014,
+   "hasta": null,
+   "numeros": 6,
+   "formato": "Serie Limitada",
+   "fecha": "2026-11-28"
+  },
   "79140": {
    "nombre": "Crisis en Tierras Infinitas",
    "pais": "es",
@@ -144,6 +243,28 @@
    "numeros": 1,
    "formato": "Número Único",
    "fecha": "2026-11-29"
+  },
+  "81007": {
+   "nombre": "Predicador",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "ECC Ediciones",
+   "desde": 2014,
+   "hasta": null,
+   "numeros": 9,
+   "formato": "Serie Limitada",
+   "fecha": "2026-11-28"
+  },
+  "81628": {
+   "nombre": "Batman: El Tribunal de los Búhos",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "ECC Ediciones",
+   "desde": 2014,
+   "hasta": 2014,
+   "numeros": 1,
+   "formato": "Número Único",
+   "fecha": "2026-11-28"
   },
   "81629": {
    "nombre": "Batman: Bajo la Capucha",
@@ -167,6 +288,28 @@
    "formato": "Número Único",
    "fecha": "2026-11-29"
   },
+  "84985": {
+   "nombre": "Liga de la Justicia: Origen",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "ECC Ediciones",
+   "desde": 2015,
+   "hasta": 2015,
+   "numeros": 1,
+   "formato": "Número Único",
+   "fecha": "2026-11-28"
+  },
+  "109919": {
+   "nombre": "JLA: La Nueva Frontera",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "ECC Ediciones",
+   "desde": 2016,
+   "hasta": 2016,
+   "numeros": 1,
+   "formato": "Número Único",
+   "fecha": "2026-11-28"
+  },
   "112403": {
    "nombre": "100% Marvel HC. Lobezno: Arma X",
    "pais": "es",
@@ -177,6 +320,17 @@
    "numeros": 1,
    "formato": "Número Único",
    "fecha": "2026-11-29"
+  },
+  "114883": {
+   "nombre": "Green Lantern/Green Arrow",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "ECC Ediciones",
+   "desde": 2017,
+   "hasta": 2017,
+   "numeros": 1,
+   "formato": "Número Único",
+   "fecha": "2026-11-28"
   },
   "122645": {
    "nombre": "100% Marvel HC. Spiderman: La Última Cacería de Kraven",
@@ -250,6 +404,42 @@
   ],
   "el-trono-de-atlantis": [
    "82635"
+  ],
+  "flashpoint": [
+   "73538",
+   "64822"
+  ],
+  "hush": [
+   "64799"
+  ],
+  "kingdom-come": [
+   "78739"
+  ],
+  "la-corte-de-los-buhos": [
+   "81628"
+  ],
+  "la-cosa-del-pantano-alan-moore": [
+   "78742",
+   "68245",
+   "67157"
+  ],
+  "la-muerte-de-superman": [
+   "60719"
+  ],
+  "la-nueva-frontera": [
+   "109919"
+  ],
+  "liga-de-la-justicia-origen": [
+   "84985"
+  ],
+  "linterna-verde-flecha-verde": [
+   "114883"
+  ],
+  "preacher": [
+   "81007"
+  ],
+  "superman-hijo-rojo": [
+   "73536"
   ]
  },
  "revisado": {
@@ -267,6 +457,26 @@
   "el-largo-halloween": "2026-11-29",
   "el-regreso-del-caballero-oscuro": "2026-11-29",
   "el-trono-de-atlantis": "2026-11-29",
-  "escuadron-suicida-1987": "2026-11-29"
+  "escuadron-suicida-1987": "2026-11-29",
+  "flashpoint": "2026-11-28",
+  "hellblazer-habitos-peligrosos": "2026-11-28",
+  "hush": "2026-11-28",
+  "kingdom-come": "2026-11-28",
+  "knightfall": "2026-11-28",
+  "la-broma-asesina": "2026-11-28",
+  "la-corte-de-los-buhos": "2026-11-28",
+  "la-cosa-del-pantano-alan-moore": "2026-11-28",
+  "la-muerte-de-superman": "2026-11-28",
+  "la-noche-mas-oscura": "2026-11-28",
+  "la-nueva-frontera": "2026-11-28",
+  "liga-de-la-justicia-origen": "2026-11-28",
+  "linterna-verde-flecha-verde": "2026-11-28",
+  "lucifer-de-mike-carey": "2026-11-28",
+  "preacher": "2026-11-28",
+  "shazam-de-johns": "2026-11-28",
+  "supergirl-mujer-del-manana": "2026-11-28",
+  "superman-hijo-rojo": "2026-11-28",
+  "sweet-tooth": "2026-11-28",
+  "the-boys": "2026-11-28"
  }
 }

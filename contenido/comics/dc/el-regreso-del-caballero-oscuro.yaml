@@ -40,6 +40,7 @@ ediciones:
   - editorial: ECC
     titulo: "Batman: El regreso del Caballero Oscuro"
     anio: 2012
+    gcd: 65048
     formato: Cartoné
     formatoEn: Hardcover
   - editorial: Planeta DeAgostini

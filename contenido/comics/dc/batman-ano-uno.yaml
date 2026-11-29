@@ -46,6 +46,7 @@ ediciones:
   - editorial: ECC
     titulo: "Batman: Año uno"
     anio: 2012
+    gcd: 65047
     formato: Cartoné
     formatoEn: Hardcover
 metron: 34497

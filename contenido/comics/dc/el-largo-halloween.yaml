@@ -38,9 +38,11 @@ ediciones:
   - editorial: ECC
     titulo: "Batman: El largo Halloween"
     anio: 2012
+    gcd: 68055
     formato: Cartoné
     formatoEn: Hardcover
   - editorial: Norma
     titulo: "Batman: El largo Halloween"
     anio: 2001
+    gcd: 56254
 metron: 9075

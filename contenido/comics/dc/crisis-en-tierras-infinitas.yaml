@@ -42,6 +42,7 @@ ediciones:
   - editorial: ECC
     titulo: Crisis en Tierras Infinitas
     anio: 2014
+    gcd: 79140
     formato: Cartoné
     formatoEn: Hardcover
   - editorial: Norma
