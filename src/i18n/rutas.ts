@@ -17,6 +17,7 @@ import { JUEGOS } from '../config/juegos';
 import { todosLosEstrenos } from '../lib/proximamente';
 import { fichasJuego } from '../lib/videojuegos';
 import { fichasComic } from '../lib/comics';
+import { ESPECIALES } from '../config/especiales';
 
 /** Palabras fijas de las direcciones. */
 export const SEGMENTOS = { personajes: 'characters', carpetas: 'folders', guias: 'guides', acerca: 'about', privacidad: 'privacy', proximamente: 'coming-soon', miProgreso: 'my-progress', miAno: 'my-year',recomendaciones: 'recommendations', estadisticas: 'stats', actores: 'actors', noticias: 'news', pasatiempos: 'games', maraton: 'marathon', rankings: 'rankings', poscreditos: 'post-credits', novedades: 'whats-new', wiki: 'wiki', dondeVer: 'where-to-watch', estrenos: 'releases', insertar: 'embed', series: 'series', videojuegos: 'video-games', comics: 'comics', rutasLectura: 'reading-orders' } as const;
@@ -172,6 +173,9 @@ async function calcular(): Promise<Tablas> {
   for (const m of mesesConEstrenos()) aIngles.set(`/estrenos/${rutaMes(m, 'es')}/`, `/en/${SEGMENTOS.estrenos}/${rutaMes(m, 'en')}/`);
   for (const a of await aniosConEstrenos()) aIngles.set(`/estrenos/${a}/`, `/en/${SEGMENTOS.estrenos}/${a}/`);
   for (const p of PLATAFORMAS) aIngles.set(`/donde-ver/${p.id}/`, `/en/${SEGMENTOS.dondeVer}/${p.id}/`);
+  // Final explicado de los especiales de estreno publicados ([universo]/[clave]/[final].astro)
+  for (const x of Object.values(ESPECIALES))
+    if (x.final?.publicado) aIngles.set(`/${x.universo}/${x.ruta.es}/final-explicado/`, `/en/${x.universo}/${x.ruta.en}/ending-explained/`);
   for (const e of todosLosEstrenos()) aIngles.set(`/proximamente/${e.ruta.es}/`, `/en/${SEGMENTOS.proximamente}/${e.ruta.en}/`);
   for (const a of await actores()) aIngles.set(`/actores/${a.id}/`, `/en/${SEGMENTOS.actores}/${a.id}/`);
   for (const j of JUEGOS) aIngles.set(`/pasatiempos/${j.id}/`, `/en/${SEGMENTOS.pasatiempos}/${j.idEn}/`);

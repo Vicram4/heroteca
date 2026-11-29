@@ -57,7 +57,13 @@ const guiaAntes = guiaBase && guiaLoc(guiaBase, idioma);
 // Preguntas rápidas (solo películas): fecha, duración, escenas poscréditos (config/estrenos.ts) y qué ver antes
 const esPeli = e.tipo === 'pelicula';
 const extra = EXTRAS_ESTRENOS[e.tmdb.id] ?? {};
-const pos = extra.postCreditos;
+// Escenas poscréditos: las de config/estrenos.ts o, si no, las del final explicado ya publicado (config/especiales.ts)
+const finalPub = especialDe(e.tmdb?.id)?.final;
+const pos =
+  extra.postCreditos ??
+  (finalPub?.publicado
+    ? { escenas: finalPub.poscreditos.length, es: finalPub.poscreditos.map((x) => x.texto.es), en: finalPub.poscreditos.map((x) => x.texto.en) }
+    : undefined);
 const escenasPos = pos ? (idioma === 'en' ? pos.en : pos.es) ?? [] : [];
 const respuestaPos = pos ? (pos.escenas === 0 ? p.faqPosNo : p.faqPosSi(pos.escenas)) : estado === 'proximo' ? p.faqPosAntes : p.faqPosSinDatos;
 const cuando = p.faqCuandoR(e.cines?.ES ? larga(e.cines.ES) : '', e.cines?.US ? larga(e.cines.US) : '') ;

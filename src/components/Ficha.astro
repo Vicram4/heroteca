@@ -23,6 +23,8 @@ import TarjetaJuego from './TarjetaJuego.astro';
 import { juegosDeTitulo } from '../lib/videojuegos';
 import { comicsDeTitulo } from '../lib/comics';
 import TarjetaComic from './TarjetaComic.astro';
+import EspecialEstreno from './EspecialEstreno.astro';
+import { especialDe } from '../config/especiales';
 import { textos, idiomaDe, nombreTipo, LOCALE } from '../i18n';
 
 interface Props {
@@ -307,6 +309,9 @@ const acentoTipo = d.tipo === 'pelicula' ? 'oro' : d.tipo === 'serie' ? 'plata' 
           </section>
         )
       }
+
+      {/* Especial de gran estreno (config/especiales.ts): sigue en la ficha cuando Próximamente ya redirige aquí */}
+      {especialDe(d.tmdb?.id) && <EspecialEstreno especial={especialDe(d.tmdb?.id)!} sinTrailer />}
 
       <DondeVer id={t.id} titulo={t.corto} busqueda={d.titulo} />
 

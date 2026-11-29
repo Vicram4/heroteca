@@ -14,7 +14,8 @@ import { seccionLoc } from '../../i18n/datos';
 import TarjetaEstreno from '../../components/TarjetaEstreno.astro';
 import ListaEstrenos from '../../components/ListaEstrenos.astro';
 import CuentaAtras from '../../components/CuentaAtras.astro';
-import { proximosEstrenos, enEmision, textosEstreno, fechaDe } from '../../lib/proximamente';
+import { proximosEstrenos, enEmision, textosEstreno, fechaDe, todosLosEstrenos, enlaceEstreno } from '../../lib/proximamente';
+import { especialDe } from '../../config/especiales';
 import { guiasDe, guiaLoc, GUIAS } from '../../config/guias';
 import { JUEGOS, textoJuego } from '../../config/juegos';
 import ListaNoticias from '../../components/ListaNoticias.astro';
@@ -56,7 +57,13 @@ const guiaAviso = avisoGuia && {
   titulo: textosEstreno(avisoGuia.e, idioma).titulo,
   dias: Math.max(0, Math.ceil((Date.parse(`${fechaDe(avisoGuia.e, paisDe(idioma))}T00:00:00Z`) - Date.now()) / 864e5)),
   u: avisoGuia.e.universo,
+  sabemos: especialDe(avisoGuia.e.tmdb?.id) ? enlaceEstreno(avisoGuia.e) : undefined,
 };
+// «Ya en cines»: un especial de estreno con el final explicado publicado, estrenado en los últimos 45 días
+const enCines = todosLosEstrenos()
+  .filter((e) => especialDe(e.tmdb?.id)?.final?.publicado)
+  .map((e) => ({ e, x: especialDe(e.tmdb.id)!, dia: Date.parse(`${fechaDe(e, paisDe(idioma))}T00:00:00Z`) }))
+  .find(({ dia }) => dia <= Date.now() && Date.now() - dia < 45 * 864e5);
 const proximos = proximosEstrenos(paisDe(idioma))
   .filter((e) => !enEmision(e) && activos.some((u) => u.id === e.universo))
   .slice(0, 4);
@@ -176,6 +183,15 @@ const guiasPortada = activos.flatMap((u) => guiasDe(u.id).filter((g) => g.tipo !
           <p class="aviso-guia" style={estiloUniverso(activos.find((u) => u.id === guiaAviso.u))}>
             <span>{tx.proximos.avisoGuia(guiaAviso.titulo, guiaAviso.dias)}</span>{' '}
             <a href={`/${guiaAviso.guia.universo}/guias/${guiaAviso.guia.id}/`}>{guiaAviso.guia.titulo} →</a>
+            {guiaAviso.sabemos && <>{' · '}<a href={guiaAviso.sabemos}>{tx.proximos.avisoSabemos} →</a></>}
+          </p>
+        )}
+        {enCines && (
+          <p class="aviso-guia" style={estiloUniverso(activos.find((u) => u.id === enCines.e.universo))}>
+            <span>{tx.proximos.yaEnCines(enCines.x.titulo[idioma])}</span>{' '}
+            <a href={`/${enCines.x.universo}/${enCines.x.ruta.es}/final-explicado/`}>{tx.especial.finalTitulo} →</a>
+            {' · '}
+            <a href={enlaceEstreno(enCines.e)}>{tx.especial.volverFicha(enCines.x.titulo[idioma])} →</a>
           </p>
         )}
         {proximos.find((e) => e.tipo === 'pelicula') && (

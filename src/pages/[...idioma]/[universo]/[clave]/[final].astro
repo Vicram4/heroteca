@@ -1,0 +1,190 @@
+---
+import { conIdiomas, idiomaDe, textos, LOCALE } from '../../../../i18n';
+import { ESPECIALES, type Especial } from '../../../../config/especiales';
+/**
+ * Final explicado de un gran estreno: /<universo>/<ruta>/final-explicado/ (en inglés
+ * /en/<universo>/<ruta en>/ending-explained/). Sale de `final` en src/config/especiales.ts y solo se genera cuando
+ * `final.publicado` es true, así que antes del estreno no existe. Todo lo que destripa la película va oculto tras
+ * avisos de spoiler, uno por parte.
+ */
+export function getStaticPaths() {
+  const publicados = Object.entries(ESPECIALES).filter(([, x]) => x.final?.publicado);
+  return conIdiomas(
+    publicados.map(([id, x]) => ({ params: { universo: x.universo, clave: x.ruta.es, final: 'final-explicado' }, props: { id: Number(id), x } })),
+    (r) => ({ clave: (r.props as { x: Especial }).x.ruta.en, final: 'ending-explained' }),
+  );
+}
+import Base from '../../../../layouts/Base.astro';
+import Spoiler from '../../../../components/Spoiler.astro';
+import { todosLosEstrenos, enlaceEstreno, textosEstreno } from '../../../../lib/proximamente';
+import { universosActivos, estiloUniverso } from '../../../../lib/datos';
+import { imagenTmdb } from '../../../../lib/tmdb';
+
+const { id, x } = Astro.props as { id: number; x: Especial };
+const f = x.final!;
+const idioma = idiomaDe(Astro.url);
+const tx = textos(Astro.url);
+const t = tx.especial;
+const titulo = x.titulo[idioma];
+const uBase = (await universosActivos()).find((u) => u.id === x.universo);
+const estreno = todosLosEstrenos().find((e) => e.tmdb.id === id);
+// Vuelve a la ficha si ya existe; si no, a la página de Próximamente (que redirige a la ficha cuando la hay)
+const vuelta = estreno ? enlaceEstreno(estreno) : `/${x.universo}/${x.ruta.es}/`;
+const poster = estreno ? textosEstreno(estreno, idioma).poster : undefined;
+const larga = (dia: string) => new Date(`${dia}T00:00:00Z`).toLocaleDateString(LOCALE[idioma], { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const durante = f.poscreditos.filter((e) => e.momento === 'durante');
+const despues = f.poscreditos.filter((e) => e.momento === 'despues');
+const urlPropia = `/${x.universo}/${x.ruta.es}/final-explicado/`;
+---
+
+<Base
+  titulo={t.finalSeo(titulo)}
+  descripcion={t.finalDesc(titulo)}
+  universo={uBase}
+  imagen={poster ? imagenTmdb(poster, 'w780') : undefined}
+  migas={[{ nombre: 'Heroteca', url: '/' }, { nombre: titulo, url: vuelta }, { nombre: t.finalTitulo, url: urlPropia }]}
+  datos={{
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: t.finalSeo(titulo),
+    description: t.finalDesc(titulo),
+    dateModified: x.revisado,
+    inLanguage: idioma,
+    about: { '@type': 'Movie', name: titulo, director: x.direccion.map((name) => ({ '@type': 'Person', name })) },
+  }}
+>
+  <div class="contenedor final-pagina" style={estiloUniverso(uBase)}>
+    <header>
+      <h1>{t.finalSeo(titulo)}</h1>
+      <p class="entradilla">{t.finalEntradilla(titulo)}</p>
+      <p class="aviso"><span aria-hidden="true">⚠</span> {t.spoilerGeneral}</p>
+    </header>
+
+    <section class="panel" aria-labelledby="t-pos">
+      <h2 class="h-panel" id="t-pos">{t.poscreditos}</h2>
+      <p>{t.poscreditosResumen(f.poscreditos.length)}</p>
+      {
+        [
+          [t.durante, durante],
+          [t.alFinal, despues],
+        ].map(([nombre, lista]) =>
+          (lista as typeof f.poscreditos).length > 0 ? (
+            <>
+              <h3>{nombre as string}</h3>
+              {(lista as typeof f.poscreditos).map((e) => (
+                <Spoiler que={t.escena(f.poscreditos.indexOf(e) + 1)}>
+                  <p>{e.texto[idioma]}</p>
+                </Spoiler>
+              ))}
+            </>
+          ) : null,
+        )
+      }
+    </section>
+
+    {
+      f.final.length > 0 && (
+        <section class="panel" aria-labelledby="t-final">
+          <h2 class="h-panel" id="t-final">{t.comoAcaba}</h2>
+          <Spoiler que={t.comoAcabaSpoiler}>
+            {f.final.map((p) => <p>{p[idioma]}</p>)}
+          </Spoiler>
+        </section>
+      )
+    }
+
+    {
+      f.cameos.length > 0 && (
+        <section class="panel" aria-labelledby="t-cameos">
+          <h2 class="h-panel" id="t-cameos">{t.cameos}</h2>
+          {f.cameos.map((c, i) => (
+            <Spoiler que={t.cameo(i + 1)}>
+              <p><strong>{c.quien[idioma]}.</strong> {c.texto[idioma]}</p>
+            </Spoiler>
+          ))}
+        </section>
+      )
+    }
+
+    {
+      f.significado.length > 0 && (
+        <section class="panel" aria-labelledby="t-sig">
+          <h2 class="h-panel" id="t-sig">{t.significado}</h2>
+          <Spoiler que={t.significadoSpoiler}>
+            {f.significado.map((p) => <p>{p[idioma]}</p>)}
+          </Spoiler>
+        </section>
+      )
+    }
+
+    <section class="panel" aria-labelledby="t-despues">
+      <h2 class="h-panel" id="t-despues">{t.despues}</h2>
+      <p>{x.despues.texto[idioma]}</p>
+      <ul class="enlaces">
+        {x.despues.enlaces.map((e) => <li><a href={e.url}>{e.texto[idioma]} →</a></li>)}
+        <li><a href={vuelta}>{t.volverFicha(titulo)} →</a></li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <p class="nota">{t.revisado(larga(x.revisado))}</p>
+      {
+        f.fuentes.length > 0 && (
+          <details class="fuentes">
+            <summary>{t.fuentes}</summary>
+            <ul>{f.fuentes.map((s) => <li><a href={s.url} rel="noopener">{s.nombre}</a></li>)}</ul>
+          </details>
+        )
+      }
+    </section>
+  </div>
+</Base>
+
+<style>
+  .final-pagina {
+    display: grid;
+    gap: 20px;
+    padding-block: clamp(20px, 4vw, 36px) 48px;
+  }
+  .final-pagina > * {
+    min-width: 0;
+  }
+  .entradilla {
+    max-width: 65ch;
+    color: var(--txt-2);
+  }
+  .aviso {
+    display: inline-block;
+    margin: 4px 0 0;
+    padding: 6px 12px;
+    border-radius: 999px;
+    border: 1px solid var(--acento);
+    font-weight: 600;
+  }
+  .panel p {
+    max-width: 70ch;
+  }
+  .panel h3 {
+    margin: 18px 0 6px;
+    font: 700 1.05rem var(--f-titulo);
+  }
+  .enlaces {
+    margin: 10px 0 0;
+    padding-left: 1.2em;
+    display: grid;
+    gap: 6px;
+  }
+  .nota {
+    margin: 0;
+    font-size: 0.88rem;
+    color: var(--txt-2);
+  }
+  .fuentes {
+    margin-top: 10px;
+    font-size: 0.88rem;
+  }
+  .fuentes summary {
+    cursor: pointer;
+    color: var(--txt-2);
+  }
+</style>
