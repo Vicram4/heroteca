@@ -17,6 +17,7 @@ import { textos, idiomaDe, nombreTipo } from '../../../i18n';
 import { rutaEnIdioma } from '../../../i18n/rutas';
 import { universoLoc, seccionLoc } from '../../../i18n/datos';
 import { datosTrailer } from '../../../lib/video';
+import { tituloLatam } from '../../../lib/latam';
 const tx = textos(Astro.url);
 const idioma = idiomaDe(Astro.url);
 import {
@@ -120,6 +121,10 @@ if (p.tipo === 'ficha') {
     ...(video && { trailer: video }),
   };
   const fecha = t.m.fecha ? t.m.fecha.toISOString().slice(0, 10) : String(d.anio);
+  // Otros nombres: el original y, en la versión española, el de Latinoamérica (datos/titulos-latam.json)
+  const latam = idioma === 'es' ? tituloLatam(t.universo, t.id) : undefined;
+  const otrosNombres = [d.tituloOriginal, latam].filter((x): x is string => Boolean(x));
+  const alternativo = otrosNombres.length ? { alternateName: otrosNombres.length === 1 ? otrosNombres[0] : otrosNombres } : {};
   datosFicha =
     d.tipo === 'serie' && d.temporada
       ? {
@@ -128,7 +133,7 @@ if (p.tipo === 'ficha') {
           name: nombre,
           seasonNumber: d.temporada,
           startDate: fecha,
-          partOfSeries: { '@type': 'TVSeries', name: d.titulo, ...(d.tituloOriginal && { alternateName: d.tituloOriginal }) },
+          partOfSeries: { '@type': 'TVSeries', name: d.titulo, ...alternativo },
           ...(t.m.capitulos.length && { numberOfEpisodes: t.m.capitulos.length }),
           ...comun,
         }
@@ -136,7 +141,7 @@ if (p.tipo === 'ficha') {
           '@context': 'https://schema.org',
           '@type': d.tipo === 'serie' ? 'TVSeries' : 'Movie',
           name: d.titulo,
-          ...(d.tituloOriginal && { alternateName: d.tituloOriginal }),
+          ...alternativo,
           [d.tipo === 'serie' ? 'startDate' : 'datePublished']: fecha,
           ...(t.m.direccion.length && { director: t.m.direccion.map(persona) }),
           ...(t.m.duracion && d.tipo !== 'serie' && { duration: `PT${t.m.duracion}M` }),

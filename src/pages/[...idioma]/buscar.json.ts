@@ -8,6 +8,7 @@ export function getStaticPaths() {
  */
 import { getImage } from 'astro:assets';
 import { todosLosTitulos, universosActivos, numeroTexto } from '../../lib/datos';
+import { tituloLatam } from '../../lib/latam';
 import { personajesDe } from '../../lib/personajes';
 import { actores, limpiarPersonaje } from '../../lib/actores';
 import { imagenTmdb } from '../../lib/tmdb';
@@ -36,7 +37,7 @@ export async function GET({ params }: { params: { idioma?: string } }) {
       return {
         t: t.d.titulo + (t.d.temporada ? ` · ${tx.general.temporada(t.d.temporada)}` : ''),
         o: t.d.tituloOriginal ?? '',
-        a: t.d.otrosTitulos,
+        a: [...t.d.otrosTitulos, ...(tituloLatam(t.universo, t.id) ? [tituloLatam(t.universo, t.id)!] : [])],
         r: t.m.reparto.map((r) => [r.actor, r.personaje].filter(Boolean).join(' ')).join(' · '),
         u: await rutaEnIdioma(t.url, idioma),
         y: t.d.anio,
