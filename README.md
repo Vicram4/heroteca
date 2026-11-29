@@ -51,12 +51,15 @@ La web convierte ese archivo en algo navegable y respeta **su propia organizaci�
   Las películas responden a «cuándo se estrena», «cuánto dura» y «¿tiene escenas poscréditos?», y hay una página de
   estrenos por mes (`/estrenos/diciembre-2026/`) y otra por año (`/estrenos/2027/`, de 1966 a 2028), que junta lo ya
   estrenado de la colección con lo que viene.
+- **Títulos de Latinoamérica**: 165 fichas muestran también el título con el que se estrenaron allí («En
+  Latinoamérica: Guasón») y se encuentran por él en el buscador.
 - **Especiales de gran estreno** (el primero, Vengadores: Doomsday): en su página de Próximamente, todo lo que se
   sabe con fuentes y fecha de revisión, lo que no está confirmado dicho como tal, **fechas de estreno por país**
   (España, Latinoamérica, EE. UU. y Reino Unido), quién es quién en el reparto enlazado a actores y personajes,
   tráileres oficiales, cuándo llega a la plataforma y qué viene después. Las fichas de lo que lleva al estreno lo
   anuncian, y el día del estreno se publica una página de **final explicado y escenas poscréditos** con avisos de
-  spoiler. Un script (`scripts/comprobar_estreno.mjs`) dice qué falta ese día.
+  spoiler. Un script (`scripts/comprobar_estreno.mjs`) dice qué falta ese día. Cada estreno tiene además su **imagen
+  para compartir**, generada al compilar.
 - **¿Qué veo?**: encuesta de 7 preguntas (universo, tiempo, tono, imagen real o animación, plataformas, personaje
   favorito y nivel) que recomienda títulos con la nota de TMDB, la calificación por edades y lo que ya has visto.
   Funciona entera en el navegador.
@@ -85,7 +88,7 @@ La web convierte ese archivo en algo navegable y respeta **su propia organizaci�
 - **Línea temporal del UMC**: cada título en el año en que transcurre (cronología oficial), con el dato en cada ficha.
 - **Guías de visionado**: «Por dónde empezar» (rutas para quien no ha visto nada, en Marvel y en DC), «Qué ver antes de Vengadores: Doomsday» (enlazada desde su página de Próximamente), orden del UMC (cronológico y de estreno, con un gráfico que compara cuánto cambia cada
   título entre los dos órdenes), películas de DC y Arrowverso capítulo a capítulo. Además, **«Todas las películas de X en orden»**
-  para Spider-Man, X-Men, Hulk, Venom (universo Spider-Man de Sony), Batman, Superman, Wonder Woman y el Joker: orden de
+  para Spider-Man, X-Men, los 4 Fantásticos, Hulk, Venom (universo Spider-Man de Sony), Batman, Superman, Wonder Woman y el Joker: orden de
   estreno, orden cronológico versión a versión, la animación aparte, dónde ver cada película y preguntas rápidas. Cada
   ficha de esas películas y cada página de personaje enlaza a su guía.
 - **Series completas** (`/dc/series/lucifer/`, en inglés `/en/dc/series/lucifer/`): una página por cada serie con más

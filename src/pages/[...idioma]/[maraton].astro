@@ -64,6 +64,12 @@ for (const u of await universosActivos()) {
   if (rutas.length) grupos.push({ nombre: m.grupoRutas(u.data.nombre), opciones: rutas.map((r) => ({ n: (idioma === 'en' && r.en?.titulo) || r.titulo, i: indices(r.ids.map((id) => ({ id }))) })) });
 }
 
+// Preguntas rápidas: cuánto se tarda en ver el UMC y cada universo entero (con los datos de la tabla)
+const sumar = (lista: typeof filas) => ({ minutos: lista.reduce((n, f) => n + f.minutos, 0), titulos: lista.reduce((n, f) => n + f.titulos, 0) });
+const respuesta = (r: { minutos: number; titulos: number }) => m.faqR(`${Math.round(r.minutos / 60)} h`, r.titulos, Math.ceil(r.minutos / 120));
+const umc = filas.find((f) => f.grupo === 'marvel/umc');
+const porUniverso = [...new Set(filas.map((f) => f.universo))].map((u) => ({ u, r: sumar(filas.filter((f) => f.universo === u)) }));
+
 // Textos que necesita el script
 const textosCliente = {
   capitulo: m.capitulo('{n}'),
@@ -136,6 +142,12 @@ const textosCliente = {
         <span role="status" data-copiado></span>
       </p>
       <div data-sesiones></div>
+    </section>
+
+    <section class="horas faq" aria-labelledby="t-faq">
+      <h2 id="t-faq">{m.faq}</h2>
+      {umc && (<><h3>{m.faqUmc}</h3><p>{respuesta(umc)}</p></>)}
+      {porUniverso.map(({ u, r }) => (<><h3>{m.faqUniverso(u)}</h3><p>{respuesta(r)}</p></>))}
     </section>
 
     <section class="horas" aria-labelledby="t-horas">
@@ -473,6 +485,14 @@ const textosCliente = {
   .plan,
   .horas {
     margin-top: 32px;
+  }
+  .faq h3 {
+    margin: 16px 0 4px;
+    font: 700 1.05rem var(--f-titulo);
+  }
+  .faq p {
+    margin: 0;
+    max-width: 70ch;
   }
   .resumen {
     font-size: 1.1rem;

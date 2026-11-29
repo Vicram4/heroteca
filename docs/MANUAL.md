@@ -599,8 +599,8 @@ no hay que configurar nada: una serie nueva con dos temporadas tiene página sol
 
 Guías de tipo `personaje`, definidas aparte en `src/config/guiasPersonaje.ts` (se suman a `GUIAS`). Direcciones:
 `/<universo>/guias/peliculas-de-<personaje>-en-orden/` (en inglés `/en/<universo>/guides/<personaje>-movies-in-order/`).
-Hay ocho: Spider-Man, X-Men, Hulk y Venom/universo Spider-Man de Sony en Marvel; Batman, Superman, Wonder Woman y el Joker
-en DC. Iron Man, Capitán América y Thor no tienen guía porque casi todas sus películas son del UMC y ya están en la guía
+Hay nueve: Spider-Man, X-Men, los 4 Fantásticos, Hulk y Venom/universo Spider-Man de Sony en Marvel; Batman, Superman,
+Wonder Woman y el Joker en DC. Iron Man, Capitán América y Thor no tienen guía porque casi todas sus películas son del UMC y ya están en la guía
 del orden del UMC.
 
 - **`versiones`**: cada continuidad (o actor) con sus películas, por id de ficha, **en el orden de la historia**. Solo
@@ -797,6 +797,10 @@ descanso entre títulos y sesiones al día) y el plan resultante, además de una
 
 Las secciones, sagas y selecciones salen solas de los datos y de `src/config/guias.ts`. Textos: apartado `maraton` de
 `src/i18n/textos.ts`.
+
+**Preguntas rápidas** (encima de la tabla): cuántas horas son todo el UMC y cada universo entero, con los datos de la
+tabla, redondeadas a horas y con los días que salen a dos horas al día. Responden a búsquedas como «cuántas horas se
+tarda en ver todo Marvel».
 
 ## Videojuegos
 
@@ -1035,6 +1039,16 @@ elemento a esa lista.
 
 ## Textos para buscadores
 
+- **Títulos de Latinoamérica:** `node scripts/titulos_latam.mjs` guarda en `datos/titulos-latam.json` el título con el
+  que se estrenó cada ficha en México y casi toda Latinoamérica (la traducción «es-MX» de TMDB, solo si existe y es
+  distinta del título de España). Sale en la ficha española («En Latinoamérica: Guasón»), en el buscador y en los datos
+  estructurados (`alternateName`). Hay que revisar la lista cada vez: lo que no es un título real (etiquetas «Marvel - …»,
+  nombres genéricos, romanizaciones) va en `EXCLUIR` del script, con el motivo, y las erratas de escritura en `CORREGIR`.
+  Para una ficha nueva, volver a ejecutarlo.
+- **Imagen para compartir de los estrenos:** cada página de Próximamente usa como `og:image` una imagen de 1200 × 630
+  hecha al compilar (`/proximamente/<ruta>/og.png`, `src/lib/imagenEstreno.ts`): cartel, título, fecha de estreno del
+  país del idioma y, si hay especial, lo que trae la página. Usa satori y @resvg/resvg-js con las fuentes Barlow del
+  proyecto (sin fuentes del sistema, para que se vea igual en Vercel); si no puede bajar el cartel, sale sin él.
 - Cada universo y cada sección de `contenido/universos/*.yaml` admite `tituloSeo` (el título que muestra Google).
 - Los grupos de la página «Relacionadas y sagas» se definen en `gruposSagas` del mismo archivo.
 - **Favicon:** el dibujo está en `public/favicon.svg`. Si se cambia, `node scripts/generar_favicon.mjs` rehace
