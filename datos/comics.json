@@ -1,6 +1,272 @@
 {
- "fecha": null,
+ "fecha": "2026-11-29",
  "fuente": "Grand Comics Database (comics.org), CC BY-SA 4.0",
- "series": {},
- "editoriales": {}
+ "series": {
+  "17672": {
+   "nombre": "Civil War",
+   "pais": "us",
+   "idioma": "en",
+   "editorial": "Marvel",
+   "desde": 2006,
+   "hasta": 2007,
+   "numeros": 7,
+   "formato": "7-issue limited series",
+   "fecha": "2026-11-29"
+  },
+  "29785": {
+   "nombre": "Crisis en Tierras Infinitas",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "Zinco",
+   "desde": 1987,
+   "hasta": 1988,
+   "numeros": 12,
+   "formato": null,
+   "fecha": "2026-11-29"
+  },
+  "36333": {
+   "nombre": "Civil War",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "Panini España",
+   "desde": 2007,
+   "hasta": 2007,
+   "numeros": 7,
+   "formato": null,
+   "fecha": "2026-11-29"
+  },
+  "56254": {
+   "nombre": "Batman: El largo Halloween",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "Norma Editorial",
+   "desde": 2001,
+   "hasta": 2001,
+   "numeros": 7,
+   "formato": "Limited Series",
+   "fecha": "2026-11-29"
+  },
+  "64792": {
+   "nombre": "Marvel Gold. Los 4 Fantásticos",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "Panini España",
+   "desde": 2011,
+   "hasta": null,
+   "numeros": 9,
+   "formato": "Serie Regular",
+   "fecha": "2026-11-29"
+  },
+  "64840": {
+   "nombre": "Batman: Año Uno",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "Norma Editorial",
+   "desde": 2002,
+   "hasta": null,
+   "numeros": 1,
+   "formato": null,
+   "fecha": "2026-11-29"
+  },
+  "65047": {
+   "nombre": "Batman: Año Uno",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "ECC Ediciones",
+   "desde": 2012,
+   "hasta": null,
+   "numeros": 1,
+   "formato": null,
+   "fecha": "2026-11-29"
+  },
+  "65048": {
+   "nombre": "Batman: El Regreso del Caballero Oscuro",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "ECC Ediciones",
+   "desde": 2012,
+   "hasta": null,
+   "numeros": 1,
+   "formato": null,
+   "fecha": "2026-11-29"
+  },
+  "67951": {
+   "nombre": "Batman: El Largo Halloween",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "Planeta DeAgostini",
+   "desde": 2008,
+   "hasta": null,
+   "numeros": 1,
+   "formato": "Número Único",
+   "fecha": "2026-11-29"
+  },
+  "68055": {
+   "nombre": "Batman: El Largo Halloween",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "ECC Ediciones",
+   "desde": 2012,
+   "hasta": null,
+   "numeros": 1,
+   "formato": null,
+   "fecha": "2026-11-29"
+  },
+  "75184": {
+   "nombre": "All Star Superman",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "Planeta DeAgostini",
+   "desde": 2009,
+   "hasta": 2009,
+   "numeros": 1,
+   "formato": "Número Único",
+   "fecha": "2026-11-29"
+  },
+  "75185": {
+   "nombre": "All-Star Superman",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "ECC Ediciones",
+   "desde": 2013,
+   "hasta": 2013,
+   "numeros": 1,
+   "formato": "Número Único",
+   "fecha": "2026-11-29"
+  },
+  "79140": {
+   "nombre": "Crisis en Tierras Infinitas",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "ECC Ediciones",
+   "desde": 2014,
+   "hasta": 2014,
+   "numeros": 1,
+   "formato": "Número Único",
+   "fecha": "2026-11-29"
+  },
+  "81629": {
+   "nombre": "Batman: Bajo la Capucha",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "ECC Ediciones",
+   "desde": 2014,
+   "hasta": null,
+   "numeros": 3,
+   "formato": "Serie Limitada",
+   "fecha": "2026-11-29"
+  },
+  "82635": {
+   "nombre": "Liga de la Justicia: El Trono de Atlantis",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "ECC Ediciones",
+   "desde": 2014,
+   "hasta": 2014,
+   "numeros": 1,
+   "formato": "Número Único",
+   "fecha": "2026-11-29"
+  },
+  "112403": {
+   "nombre": "100% Marvel HC. Lobezno: Arma X",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "Panini España",
+   "desde": 2017,
+   "hasta": 2017,
+   "numeros": 1,
+   "formato": "Número Único",
+   "fecha": "2026-11-29"
+  },
+  "122645": {
+   "nombre": "100% Marvel HC. Spiderman: La Última Cacería de Kraven",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "Panini España",
+   "desde": 2017,
+   "hasta": 2017,
+   "numeros": 1,
+   "formato": "Número Único",
+   "fecha": "2026-11-29"
+  },
+  "142429": {
+   "nombre": "La Patrulla Condenada",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "ECC Ediciones",
+   "desde": 2016,
+   "hasta": 2017,
+   "numeros": 4,
+   "formato": "Serie Limitada",
+   "fecha": "2026-11-29"
+  },
+  "182288": {
+   "nombre": "Batman: El Largo Halloween",
+   "pais": "es",
+   "idioma": "es",
+   "editorial": "ECC Ediciones",
+   "desde": 2022,
+   "hasta": 2022,
+   "numeros": 1,
+   "formato": "edición deluxe",
+   "fecha": "2026-11-29"
+  }
+ },
+ "editoriales": {
+  "https://www.comics.org/api/publisher/78/?format=json": "Marvel",
+  "https://www.comics.org/api/publisher/3932/?format=json": "Panini España",
+  "https://www.comics.org/api/publisher/4437/?format=json": "Planeta DeAgostini",
+  "https://www.comics.org/api/publisher/7874/?format=json": "ECC Ediciones",
+  "https://www.comics.org/api/publisher/869/?format=json": "Norma Editorial",
+  "https://www.comics.org/api/publisher/4431/?format=json": "Zinco"
+ },
+ "detectadas": {
+  "all-star-superman": [
+   "75185",
+   "75184"
+  ],
+  "bajo-la-capucha-roja": [
+   "81629"
+  ],
+  "batman-ano-uno": [
+   "65047",
+   "64840"
+  ],
+  "crisis-en-tierras-infinitas": [
+   "79140",
+   "29785"
+  ],
+  "doom-patrol-de-morrison": [
+   "142429"
+  ],
+  "el-largo-halloween": [
+   "182288",
+   "68055",
+   "67951",
+   "56254"
+  ],
+  "el-regreso-del-caballero-oscuro": [
+   "65048"
+  ],
+  "el-trono-de-atlantis": [
+   "82635"
+  ]
+ },
+ "revisado": {
+  "action-comics-1": "2026-11-29",
+  "all-star-superman": "2026-11-29",
+  "asilo-arkham": "2026-11-29",
+  "bajo-la-capucha-roja": "2026-11-29",
+  "batman-amor-loco": "2026-11-29",
+  "batman-ano-uno": "2026-11-29",
+  "crisis-en-tierras-infinitas": "2026-11-29",
+  "detective-comics-27": "2026-11-29",
+  "doom-patrol-de-morrison": "2026-11-29",
+  "el-contrato-de-judas": "2026-11-29",
+  "el-hombre-de-acero-1986": "2026-11-29",
+  "el-largo-halloween": "2026-11-29",
+  "el-regreso-del-caballero-oscuro": "2026-11-29",
+  "el-trono-de-atlantis": "2026-11-29",
+  "escuadron-suicida-1987": "2026-11-29"
+ }
 }

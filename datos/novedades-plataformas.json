@@ -342,6 +342,36 @@
     "id": "v-de-vendetta",
     "modo": "plataforma",
     "plataforma": "Tivify"
+   },
+   {
+    "fecha": "2026-11-29",
+    "id": "supergirl-2026",
+    "modo": "plataforma",
+    "plataforma": "HBO Max"
+   },
+   {
+    "fecha": "2026-11-29",
+    "id": "supergirl-2026",
+    "modo": "plataforma",
+    "plataforma": "Movistar Plus+ Ficción Total"
+   },
+   {
+    "fecha": "2026-11-29",
+    "id": "supergirl-2026",
+    "modo": "digital",
+    "plataforma": "Amazon Video"
+   },
+   {
+    "fecha": "2026-11-29",
+    "id": "supergirl-2026",
+    "modo": "digital",
+    "plataforma": "Apple TV"
+   },
+   {
+    "fecha": "2026-11-29",
+    "id": "supergirl-2026",
+    "modo": "digital",
+    "plataforma": "Filmin Plus"
    }
   ],
   "salidas": [
@@ -1224,6 +1254,48 @@
     "id": "punisher-war-zone",
     "modo": "plataforma",
     "plataforma": "fuboTV"
+   },
+   {
+    "fecha": "2026-11-29",
+    "id": "supergirl-2026",
+    "modo": "plataforma",
+    "plataforma": "HBO Max"
+   },
+   {
+    "fecha": "2026-11-29",
+    "id": "supergirl-2026",
+    "modo": "digital",
+    "plataforma": "Amazon Video"
+   },
+   {
+    "fecha": "2026-11-29",
+    "id": "supergirl-2026",
+    "modo": "digital",
+    "plataforma": "Apple TV"
+   },
+   {
+    "fecha": "2026-11-29",
+    "id": "supergirl-2026",
+    "modo": "digital",
+    "plataforma": "Fandango At Home"
+   },
+   {
+    "fecha": "2026-11-29",
+    "id": "supergirl-2026",
+    "modo": "digital",
+    "plataforma": "Google Play Movies"
+   },
+   {
+    "fecha": "2026-11-29",
+    "id": "supergirl-2026",
+    "modo": "digital",
+    "plataforma": "Plex"
+   },
+   {
+    "fecha": "2026-11-29",
+    "id": "supergirl-2026",
+    "modo": "digital",
+    "plataforma": "YouTube"
    }
   ],
   "salidas": [
