@@ -32,6 +32,7 @@ ediciones:
   - editorial: Panini
     titulo: "Marvel Gold. Iron Man 2: El demonio en una botella"
     anio: 2010
+    gcd: 45645
     formato: Rústica
     formatoEn: Paperback
   - editorial: Surco

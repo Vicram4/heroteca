@@ -21,10 +21,10 @@ adaptaciones:
 gcdBuscar:
   consulta:
     - Amazing Fantasy
+  # Solo ediciones del n.º 15: «Spider-Man: Amazing Fantasy» (Planeta, 1996) es la miniserie de Kurt Busiek de 1995
   nombres:
-    - Amazing Fantasy
-    - "Spider-Man: Amazing Fantasy"
-    - "Spiderman: Amazing Fantasy"
+    - "Amazing Fantasy 15"
+    - "Amazing Fantasy #15"
 ediciones:
   - editorial: Panini
     titulo: Biblioteca Marvel. El Asombroso Spiderman 1
