@@ -604,8 +604,9 @@ no hay que configurar nada: una serie nueva con dos temporadas tiene página sol
 
 Guías de tipo `personaje`, definidas aparte en `src/config/guiasPersonaje.ts` (se suman a `GUIAS`). Direcciones:
 `/<universo>/guias/peliculas-de-<personaje>-en-orden/` (en inglés `/en/<universo>/guides/<personaje>-movies-in-order/`).
-Hay nueve: Spider-Man, X-Men, los 4 Fantásticos, Hulk y Venom/universo Spider-Man de Sony en Marvel; Batman, Superman,
-Wonder Woman y el Joker en DC. Iron Man, Capitán América y Thor no tienen guía porque casi todas sus películas son del UMC y ya están en la guía
+Hay doce: Spider-Man, X-Men, los 4 Fantásticos, Blade, el Castigador, Hulk y Venom/universo Spider-Man de Sony en Marvel;
+Batman, Superman, Wonder Woman, Flash y el Joker en DC. Las de héroes con películas solo del UMC (Doctor Strange,
+Guardianes de la Galaxia, Ant-Man) tampoco tienen guía: la del orden del UMC ya las cubre. Iron Man, Capitán América y Thor no tienen guía porque casi todas sus películas son del UMC y ya están en la guía
 del orden del UMC.
 
 - **`versiones`**: cada continuidad (o actor) con sus películas, por id de ficha, **en el orden de la historia**. Solo

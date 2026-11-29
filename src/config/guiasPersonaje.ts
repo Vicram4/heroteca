@@ -248,6 +248,95 @@ export const GUIAS_PERSONAJE: Guia[] = [
   {
     ...base,
     universo: 'marvel',
+    id: 'peliculas-de-blade-en-orden',
+    idEn: 'blade-movies-in-order',
+    peliculasDe: 'de Blade',
+    personajes: ['blade'],
+    titulo: 'Todas las películas de Blade en orden',
+    tituloSeo: 'Películas de Blade en orden: la trilogía de Wesley Snipes',
+    descripcion:
+      'Las películas de Blade en orden, de Blade (1998) a Blade: Trinity (2004), con la serie y el anime que vinieron después y dónde ver cada una.',
+    intro: [
+      'Blade, el cazador de vampiros medio humano, fue el primer gran éxito de Marvel en el cine moderno: la película de 1998, con Wesley Snipes, demostró antes que X-Men y Spider-Man que los superhéroes de Marvel podían llenar salas.',
+      'Snipes lo interpretó en tres películas. Después llegaron una serie de imagen real (2006), con Kirk «Sticky» Jones, y un anime (2011). Snipes volvió al personaje en Deadpool & Wolverine (2024).',
+    ],
+    consejo: 'No hace falta verlas todas: la primera se entiende sola y es la más valorada. Blade II, de Guillermo del Toro, es la favorita de muchos.',
+    versiones: [
+      {
+        titulo: 'La trilogía de Wesley Snipes',
+        texto: 'Blade (1998), Blade II (2002), dirigida por Guillermo del Toro, y Blade: Trinity (2004), que suma a Ryan Reynolds y Jessica Biel.',
+        ids: ['blade-1998', 'blade-ii', 'blade-trinity'],
+        en: {
+          titulo: 'Wesley Snipes’s trilogy',
+          texto: 'Blade (1998), Blade II (2002), directed by Guillermo del Toro, and Blade: Trinity (2004), which adds Ryan Reynolds and Jessica Biel.',
+        },
+      },
+    ],
+    en: {
+      peliculasDe: 'Blade',
+      titulo: 'Every Blade movie in order',
+      tituloSeo: 'Blade movies in order: Wesley Snipes’s trilogy',
+      descripcion:
+        'The Blade movies in order, from Blade (1998) to Blade: Trinity (2004), with the series and anime that followed and where to watch each one.',
+      intro: [
+        'Blade, the half-human vampire hunter, was Marvel’s first big hit of the modern film era: the 1998 film, starring Wesley Snipes, proved before X-Men and Spider-Man that Marvel heroes could fill cinemas.',
+        'Snipes played him in three films. A live-action series (2006), starring Kirk “Sticky” Jones, and an anime (2011) came later. Snipes returned to the role in Deadpool & Wolverine (2024).',
+      ],
+      consejo: 'You don’t need to watch them all: the first stands on its own and is the most highly rated. Blade II, by Guillermo del Toro, is many people’s favourite.',
+    },
+  },
+  {
+    ...base,
+    universo: 'marvel',
+    id: 'peliculas-del-castigador-en-orden',
+    idEn: 'punisher-movies-in-order',
+    peliculasDe: 'del Castigador',
+    personajes: ['punisher'],
+    titulo: 'Todas las películas del Castigador (Punisher) en orden',
+    tituloSeo: 'Películas del Castigador (Punisher) en orden: de Dolph Lundgren a Jon Bernthal',
+    descripcion:
+      'Las películas del Castigador en orden: Dolph Lundgren (1989), Thomas Jane (2004) y Ray Stevenson (War Zone), y dónde siguen sus historias con Jon Bernthal.',
+    intro: [
+      'Frank Castle, el Castigador, ha tenido tres películas y ninguna continúa a la anterior: cada una empieza de cero con un actor distinto, Dolph Lundgren, Thomas Jane y Ray Stevenson.',
+      'Desde 2016 lo interpreta Jon Bernthal en series del Universo Marvel Cinematográfico: la segunda temporada de Daredevil, sus dos temporadas propias y Daredevil: Born Again.',
+    ],
+    consejo: 'No. Cada película es un reinicio y se entiende sola. La versión más valorada del personaje es la de Jon Bernthal, en las series.',
+    versiones: [
+      {
+        titulo: 'Dolph Lundgren (1989)',
+        texto: 'La primera adaptación, de presupuesto modesto, que en Estados Unidos acabó saliendo directamente en vídeo.',
+        ids: ['the-punisher-1989'],
+        en: { titulo: 'Dolph Lundgren (1989)', texto: 'The first adaptation, on a modest budget, which ended up going straight to video in the US.' },
+      },
+      {
+        titulo: 'Thomas Jane (2004)',
+        texto: 'Con John Travolta como villano. Cuenta el origen del personaje: la familia de Frank Castle asesinada y su venganza.',
+        ids: ['the-punisher-2004'],
+        en: { titulo: 'Thomas Jane (2004)', texto: 'With John Travolta as the villain. It tells the character’s origin: Frank Castle’s family murdered and his revenge.' },
+      },
+      {
+        titulo: 'Ray Stevenson',
+        texto: 'Punisher: War Zone, la más violenta de las tres y la más cercana al tono de los cómics de Garth Ennis.',
+        ids: ['punisher-war-zone'],
+        en: { titulo: 'Ray Stevenson', texto: 'Punisher: War Zone, the most violent of the three and the closest to the tone of Garth Ennis’s comics.' },
+      },
+    ],
+    en: {
+      peliculasDe: 'the Punisher',
+      titulo: 'Every Punisher movie in order',
+      tituloSeo: 'Punisher movies in order: from Dolph Lundgren to Jon Bernthal',
+      descripcion:
+        'The Punisher movies in order: Dolph Lundgren (1989), Thomas Jane (2004) and Ray Stevenson (War Zone), and where his story continues with Jon Bernthal.',
+      intro: [
+        'Frank Castle, the Punisher, has had three films and none continues the previous one: each starts from scratch with a different actor, Dolph Lundgren, Thomas Jane and Ray Stevenson.',
+        'Since 2016 he has been played by Jon Bernthal in Marvel Cinematic Universe series: the second season of Daredevil, his own two seasons and Daredevil: Born Again.',
+      ],
+      consejo: 'No. Each film is a reboot and stands on its own. The most highly rated version of the character is Jon Bernthal’s, in the series.',
+    },
+  },
+  {
+    ...base,
+    universo: 'marvel',
     id: 'peliculas-de-hulk-en-orden',
     idEn: 'hulk-movies-in-order',
     peliculasDe: 'de Hulk',
@@ -610,6 +699,62 @@ export const GUIAS_PERSONAJE: Guia[] = [
       ],
       consejo:
         'No. Wonder Woman (2017) stands on its own. If you want to follow Gal Gadot, next come Wonder Woman 1984 and the Justice League films.',
+    },
+  },
+  {
+    ...base,
+    universo: 'dc',
+    id: 'peliculas-de-flash-en-orden',
+    idEn: 'flash-movies-in-order',
+    peliculasDe: 'de Flash',
+    personajes: ['flash'],
+    titulo: 'Todas las películas de Flash en orden',
+    tituloSeo: 'Películas de Flash en orden: de 1990 a Flash (2023)',
+    descripcion:
+      'Las películas de Flash en orden: los telefilmes de 1990, las de la Liga de la Justicia y Flash (2023), con la animación aparte y dónde ver cada una.',
+    intro: [
+      'Flash, el hombre más rápido del mundo, ha llegado al cine en dos versiones de imagen real: John Wesley Shipp en los años noventa, con tres telefilmes sacados de su serie, y Ezra Miller en el Universo Extendido de DC (DCEU), que culmina en Flash (2023).',
+      'Su versión más larga es la serie de Grant Gustin (2014-2023), dentro del Arrowverso, que tiene su propia guía capítulo a capítulo.',
+    ],
+    consejo: 'No. Las dos versiones no tienen relación. Flash (2023) se disfruta más habiendo visto las películas de la Liga de la Justicia, porque juega con el multiverso de DC.',
+    versiones: [
+      {
+        titulo: 'John Wesley Shipp (1990)',
+        texto: 'El piloto de la serie de la CBS y dos telefilmes montados con capítulos suyos, que en Europa se editaron como películas.',
+        ids: ['the-flash', 'the-flash-ii-la-venganza-del-mago-asesino', 'the-flash-iii-la-sombra-mortal'],
+        en: {
+          titulo: 'John Wesley Shipp (1990)',
+          texto: 'The pilot of the CBS series and two TV films edited together from its episodes, released as films in Europe.',
+        },
+      },
+      {
+        titulo: 'Universo Extendido de DC (Ezra Miller)',
+        texto: 'Tras un cameo en Batman v Superman, Barry Allen se une a la Liga de la Justicia y protagoniza Flash, que viaja al pasado y abre el multiverso.',
+        ids: ['liga-de-la-justicia', 'la-liga-de-la-justicia-de-zack-snyder', 'flash'],
+        en: {
+          titulo: 'DC Extended Universe (Ezra Miller)',
+          texto: 'After a cameo in Batman v Superman, Barry Allen joins the Justice League and stars in The Flash, which travels to the past and opens up the multiverse.',
+        },
+      },
+      {
+        titulo: 'Animación',
+        texto: 'La paradoja del tiempo adapta el cómic Flashpoint: Barry cambia el pasado y despierta en un mundo mucho peor.',
+        ids: ['la-liga-de-la-justicia-la-paradoja-del-tiempo'],
+        animacion: true,
+        en: { titulo: 'Animation', texto: 'The Flashpoint Paradox adapts the Flashpoint comic: Barry changes the past and wakes up in a far worse world.' },
+      },
+    ],
+    en: {
+      peliculasDe: 'the Flash',
+      titulo: 'Every Flash movie in order',
+      tituloSeo: 'Flash movies in order: from 1990 to The Flash (2023)',
+      descripcion:
+        'The Flash movies in order: the 1990 TV films, the Justice League films and The Flash (2023), with animation separate and where to watch each one.',
+      intro: [
+        'The Flash, the fastest man alive, has reached the screen in two live-action versions: John Wesley Shipp in the nineties, with three TV films taken from his series, and Ezra Miller in the DC Extended Universe (DCEU), culminating in The Flash (2023).',
+        'His longest-running version is Grant Gustin’s series (2014-2023), part of the Arrowverse, which has its own episode-by-episode guide.',
+      ],
+      consejo: 'No. The two versions are unrelated. The Flash (2023) is more fun if you’ve seen the Justice League films, because it plays with DC’s multiverse.',
     },
   },
   {
