@@ -1,17 +1,19 @@
 """
 «Dónde ver»: plataformas de suscripción, gratis, alquiler y compra de cada ficha, en España
-(versión española de la web) y en Estados Unidos (versión inglesa).
+(versión española de la web), en México (también en la versión española, para Latinoamérica) y en Estados Unidos
+(versión inglesa).
 
 Los datos los da TMDB y proceden de JustWatch (hay que citarlo en la web). Como los catálogos
 cambian a menudo, este script se ejecuta cada semana desde GitHub Actions
 (.github/workflows/donde-ver.yml) y siempre pide los datos frescos.
 
 Uso:
-    .venv/Scripts/python.exe scripts/sincronizar_donde_ver.py
-Salida: datos/donde-ver.json (España) y datos/donde-ver-us.json (Estados Unidos)
+    .venv/Scripts/python.exe scripts/sincronizar_donde_ver.py            → todos los países
+    .venv/Scripts/python.exe scripts/sincronizar_donde_ver.py --paises MX → solo esos (no toca los demás archivos)
+Salida: datos/donde-ver.json (España), datos/donde-ver-mx.json (México) y datos/donde-ver-us.json (Estados Unidos)
 
 Además apunta en datos/novedades-plataformas.json lo que llega y lo que se va de cada plataforma
-respecto a la semana anterior, para la futura sección «Novedades»: en modo 'plataforma' (suscripción
+respecto a la semana anterior (solo España y Estados Unidos), para la sección «Novedades»: en modo 'plataforma' (suscripción
 o gratis) y en modo 'digital' (alquiler o compra).
 Se guardan los últimos DIAS_HISTORIAL días.
 """
@@ -27,7 +29,9 @@ sys.path.insert(0, str(Path(__file__).parent))
 import tmdb  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parent.parent
-PAISES = {'ES': 'donde-ver.json', 'US': 'donde-ver-us.json'}
+PAISES = {'ES': 'donde-ver.json', 'MX': 'donde-ver-mx.json', 'US': 'donde-ver-us.json'}
+# Países cuyas llegadas y salidas se apuntan para «Novedades» (México solo se muestra en las fichas)
+PAISES_NOVEDADES = {'ES', 'US'}
 ARCHIVO_NOVEDADES = RAIZ / 'datos' / 'novedades-plataformas.json'
 DIAS_HISTORIAL = 120
 CATEGORIAS = {'flatrate': 'suscripcion', 'free': 'gratis', 'ads': 'gratis', 'rent': 'alquiler', 'buy': 'compra'}
@@ -89,7 +93,11 @@ def apuntar_novedades(pais, anteriores, nuevos, hoy):
 
 
 def main():
-    titulos = {p: {} for p in PAISES}
+    paises = PAISES
+    if '--paises' in sys.argv:
+        pedidos = sys.argv[sys.argv.index('--paises') + 1].upper().split(',')
+        paises = {p: a for p, a in PAISES.items() if p in pedidos}
+    titulos = {p: {} for p in paises}
     cache = {}
     for archivo in sorted((RAIZ / 'contenido' / 'titulos').glob('*/*/index.md')):
         ref = leer_ficha(archivo).get('tmdb')
@@ -99,17 +107,17 @@ def main():
         if clave not in cache:
             datos = tmdb.get(f"/{ref['tipo']}/{ref['id']}/watch/providers", refrescar=True, language=None) or {}
             cache[clave] = datos.get('results') or {}
-        for pais in PAISES:
+        for pais in paises:
             d = cache[clave].get(pais)
             grupos = plataformas(d) if d else {}
             if grupos:
                 titulos[pais][archivo.parent.name] = {'enlace': d.get('link'), **grupos}
     hoy = datetime.date.today().isoformat()
-    for pais, nombre in PAISES.items():
+    for pais, nombre in paises.items():
         salida = {'fecha': hoy, 'pais': pais, 'fuente': 'JustWatch (vía TMDB)', 'titulos': titulos[pais]}
         destino = RAIZ / 'datos' / nombre
         # Solo se comparan semanas distintas (si se relanza el mismo día, se rehace la comparación con la anterior)
-        if destino.exists():
+        if destino.exists() and pais in PAISES_NOVEDADES:
             previo = json.loads(destino.read_text(encoding='utf-8'))
             if previo.get('fecha') != hoy:
                 llegan, se_van = apuntar_novedades(pais, previo.get('titulos', {}), titulos[pais], hoy)

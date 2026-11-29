@@ -1,6 +1,7 @@
 /**
  * «Dónde ver» (datos de JustWatch vía TMDB), por país:
  *   datos/donde-ver.json → España (versión en español)
+ *   datos/donde-ver-mx.json → México (también en la versión en español, en un panel aparte para Latinoamérica)
  *   datos/donde-ver-us.json → Estados Unidos (versión en inglés)
  * Los genera scripts/sincronizar_donde_ver.py; GitHub Actions los actualiza cada semana.
  */
@@ -21,7 +22,7 @@ interface Archivo {
   fuente: string;
   titulos: Record<string, DondeVer>;
 }
-export type Pais = 'ES' | 'US';
+export type Pais = 'ES' | 'MX' | 'US';
 
 const archivos = import.meta.glob<Archivo>('../../datos/donde-ver*.json', { eager: true, import: 'default' });
 const porPais = new Map<string, Archivo>(Object.values(archivos).map((a) => [a.pais, a]));
@@ -41,8 +42,8 @@ export function plataformasIncluidas(id: string, pais: Pais = 'ES'): string[] {
   return [...new Set([...(d?.suscripcion ?? []), ...(d?.gratis ?? [])].map((p) => p.nombre))];
 }
 
-/** País de los datos según el idioma de la página. */
-export const paisDe = (idioma: 'es' | 'en'): Pais => (idioma === 'en' ? 'US' : 'ES');
+/** País principal de cada idioma (México solo sale como panel extra en las fichas). */
+export const paisDe = (idioma: 'es' | 'en'): 'ES' | 'US' => (idioma === 'en' ? 'US' : 'ES');
 
 /** Valor para atributos HTML: «Disney+» → «disney-plus»; «Movistar Plus+ Ficción Total» → «movistar-plus-plus-ficcion-total». */
 export const clavePlataforma = (nombre: string) =>

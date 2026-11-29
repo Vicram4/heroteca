@@ -271,6 +271,9 @@ export const ES = {
   spoiler: { mostrar: (que: string) => `Contiene spoilers · Mostrar ${que}`, ocultar: 'Ocultar de nuevo' },
   dondeVer: {
     titulo: 'Dónde ver en España',
+    tituloMx: 'Dónde ver en México',
+    alquilerCompra: 'Alquiler o compra',
+    mxNota: '. Los catálogos de otros países de Latinoamérica suelen parecerse, pero pueden cambiar.',
     suscripcion: 'Incluida en la suscripción',
     gratis: 'Gratis',
     alquiler: 'Alquiler',
@@ -1534,6 +1537,9 @@ export const EN: Textos = {
   spoiler: { mostrar: (que) => `Contains spoilers · Show ${que}`, ocultar: 'Hide again' },
   dondeVer: {
     titulo: 'Where to watch in the US',
+    tituloMx: 'Where to watch in Mexico',
+    alquilerCompra: 'Rent or buy',
+    mxNota: '. Catalogues in other Latin American countries are usually similar, but may differ.',
     suscripcion: 'Included with subscription',
     gratis: 'Free',
     alquiler: 'Rent',

@@ -25,6 +25,10 @@ const grupos = d
       [tx.dondeVer.compra, d.compra],
     ].filter(([, lista]) => lista && lista.length) as [string, NonNullable<typeof d.suscripcion>][])
   : [];
+// En español, también México (para quien ve la web desde Latinoamérica): panel compacto aparte
+const mx = idioma === 'es' ? dondeVer(id, 'MX') : undefined;
+const mxIncluidas = [...(mx?.suscripcion ?? []), ...(mx?.gratis ?? [])];
+const mxPago = [...new Set([...(mx?.alquiler ?? []), ...(mx?.compra ?? [])].map((p) => p.nombre))];
 const fecha = fechaDondeVer(pais)?.toLocaleDateString(LOCALE[idioma], { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 ---
 
@@ -95,7 +99,37 @@ const fecha = fechaDondeVer(pais)?.toLocaleDateString(LOCALE[idioma], { day: 'nu
   )
 }
 
+{
+  mx && (mxIncluidas.length > 0 || mxPago.length > 0) && (
+    <section class="panel donde-ver" aria-labelledby="titulo-donde-ver-mx">
+      <h2 class="h-panel" id="titulo-donde-ver-mx">{tx.dondeVer.tituloMx}</h2>
+      {mxIncluidas.length > 0 && (
+        <div class="grupo">
+          <h3>{tx.dondeVer.suscripcion}</h3>
+          <ul>
+            {mxIncluidas.map((p) => (
+              <li>
+                {p.logo ? <img src={imagenTmdb(p.logo, 'w92')} alt="" width="40" height="40" loading="lazy" decoding="async" /> : <span class="sin-logo" aria-hidden="true">{p.nombre.slice(0, 1)}</span>}
+                <span>{p.nombre}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+      {mxPago.length > 0 && <p class="pago">{tx.dondeVer.alquilerCompra}: {mxPago.join(', ')}</p>}
+      <p class="fuente">
+        {tx.dondeVer.datos} <a href="https://www.justwatch.com/mx" rel="noopener">JustWatch</a>{tx.dondeVer.mxNota}
+        {mx.enlace && (<>{' '}<a href={mx.enlace} rel="noopener">{tx.dondeVer.todas(titulo)}</a></>)}
+      </p>
+    </section>
+  )
+}
+
 <style>
+  .pago {
+    margin: 12px 0 0;
+    font-size: 0.92rem;
+  }
   .h-panel + .grupo {
     margin-top: 12px;
   }
