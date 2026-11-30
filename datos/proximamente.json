@@ -30,6 +30,37 @@
     "tipo": "tv"
    },
    "universo": "marvel"
+  },
+  {
+   "clave": "tv-231801-t1",
+   "en": {
+    "fondo": "/xe6wbOPKuSMOze4rl48NFWy8PNe.jpg",
+    "poster": "/li3TH09EF6JyHPVoTvub4nPOfwU.jpg",
+    "sinopsis": "In a post-apocalyptic, near-future Los Angeles where culinary culture reigns supreme, the world's most powerful figures are chefs, and food is both currency and a demarcation of class, the mysterious sushi chef Jiro sets out on a quest for vengeance.",
+    "titulo": "GET JIRO",
+    "trailer": null
+   },
+   "episodio": 10,
+   "es": {
+    "fondo": "/xe6wbOPKuSMOze4rl48NFWy8PNe.jpg",
+    "poster": "/li3TH09EF6JyHPVoTvub4nPOfwU.jpg",
+    "sinopsis": "En una futurista Los Ángeles, el misterioso chef de sushi JIRO busca venganza. Basada en la exitosa novela gráfica de Anthony Bourdain y Joel Rose.",
+    "titulo": "¡A por Jiro!",
+    "trailer": null
+   },
+   "fecha": "2026-11-29",
+   "ficha": "dc/a-por-jiro",
+   "ruta": {
+    "en": "get-jiro",
+    "es": "a-por-jiro"
+   },
+   "temporada": 1,
+   "tipo": "serie",
+   "tmdb": {
+    "id": 231801,
+    "tipo": "tv"
+   },
+   "universo": "dc"
   }
  ],
  "estrenos": [
@@ -64,37 +95,6 @@
    "tmdb": {
     "id": 1400940,
     "tipo": "movie"
-   },
-   "universo": "dc"
-  },
-  {
-   "clave": "tv-231801-t1",
-   "en": {
-    "fondo": "/xe6wbOPKuSMOze4rl48NFWy8PNe.jpg",
-    "poster": "/li3TH09EF6JyHPVoTvub4nPOfwU.jpg",
-    "sinopsis": "In a post-apocalyptic, near-future Los Angeles where culinary culture reigns supreme, the world's most powerful figures are chefs, and food is both currency and a demarcation of class, the mysterious sushi chef Jiro sets out on a quest for vengeance.",
-    "titulo": "GET JIRO",
-    "trailer": null
-   },
-   "episodio": 10,
-   "es": {
-    "fondo": "/xe6wbOPKuSMOze4rl48NFWy8PNe.jpg",
-    "poster": "/li3TH09EF6JyHPVoTvub4nPOfwU.jpg",
-    "sinopsis": "En una futurista Los Ángeles, el misterioso chef de sushi JIRO busca venganza. Basada en la exitosa novela gráfica de Anthony Bourdain y Joel Rose.",
-    "titulo": "¡A por Jiro!",
-    "trailer": null
-   },
-   "fecha": "2026-11-29",
-   "ficha": "dc/a-por-jiro",
-   "ruta": {
-    "en": "get-jiro",
-    "es": "a-por-jiro"
-   },
-   "temporada": 1,
-   "tipo": "serie",
-   "tmdb": {
-    "id": 231801,
-    "tipo": "tv"
    },
    "universo": "dc"
   },
@@ -546,6 +546,6 @@
    "universo": "marvel"
   }
  ],
- "fecha": "2026-11-29",
+ "fecha": "2026-11-30",
  "fuente": "TMDB"
 }

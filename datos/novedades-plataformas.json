@@ -372,6 +372,36 @@
     "id": "supergirl-2026",
     "modo": "digital",
     "plataforma": "Filmin Plus"
+   },
+   {
+    "fecha": "2026-11-30",
+    "id": "escuadron-suicida",
+    "modo": "plataforma",
+    "plataforma": "Movistar Plus+"
+   },
+   {
+    "fecha": "2026-11-30",
+    "id": "madame-web",
+    "modo": "plataforma",
+    "plataforma": "Tivify"
+   },
+   {
+    "fecha": "2026-11-30",
+    "id": "morbius",
+    "modo": "plataforma",
+    "plataforma": "Tivify"
+   },
+   {
+    "fecha": "2026-11-30",
+    "id": "venom",
+    "modo": "plataforma",
+    "plataforma": "Tivify"
+   },
+   {
+    "fecha": "2026-11-30",
+    "id": "venom-habra-matanza",
+    "modo": "plataforma",
+    "plataforma": "Tivify"
    }
   ],
   "salidas": [
@@ -764,6 +794,30 @@
     "id": "watchmen",
     "modo": "plataforma",
     "plataforma": "fuboTV"
+   },
+   {
+    "fecha": "2026-11-30",
+    "id": "batman-y-robin",
+    "modo": "plataforma",
+    "plataforma": "fuboTV"
+   },
+   {
+    "fecha": "2026-11-30",
+    "id": "daredevil",
+    "modo": "plataforma",
+    "plataforma": "fuboTV"
+   },
+   {
+    "fecha": "2026-11-30",
+    "id": "iron-man-2008",
+    "modo": "plataforma",
+    "plataforma": "fuboTV"
+   },
+   {
+    "fecha": "2026-11-30",
+    "id": "liga-de-la-justicia",
+    "modo": "plataforma",
+    "plataforma": "Prime Video"
    }
   ]
  },
@@ -1296,6 +1350,12 @@
     "id": "supergirl-2026",
     "modo": "digital",
     "plataforma": "YouTube"
+   },
+   {
+    "fecha": "2026-11-30",
+    "id": "el-escuadron-suicida",
+    "modo": "plataforma",
+    "plataforma": "TNT"
    }
   ],
   "salidas": [
@@ -1736,6 +1796,18 @@
     "id": "escuadron-suicida-isekai",
     "modo": "plataforma",
     "plataforma": "The Roku Channel"
+   },
+   {
+    "fecha": "2026-11-30",
+    "id": "el-regreso-del-increible-hulk",
+    "modo": "plataforma",
+    "plataforma": "Pluto TV"
+   },
+   {
+    "fecha": "2026-11-30",
+    "id": "hulk",
+    "modo": "plataforma",
+    "plataforma": "YouTube Free"
    }
   ]
  }
