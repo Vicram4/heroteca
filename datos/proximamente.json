@@ -1,6 +1,38 @@
 {
  "archivo": [
   {
+   "cines": {
+    "US": "2027-06-18"
+   },
+   "clave": "movie-911916",
+   "en": {
+    "fondo": "/fUcT8bcJD3SZsy84Z9QRP6kOS7v.jpg",
+    "poster": "/9KAe39xqyZnv9J4W3DRGdQqX82h.jpg",
+    "sinopsis": "Hunted by Miguel O'Hara's Spider Society and betrayed by his friends, Miles finds himself in the darkest corners of the Spider-Verse in search of a way home. Knowing that his family has been not only fractured but endangered by his calling, it's a race against the clock for Miles to travel across the wildest reaches of time and space to fight for and reunite everything he holds most dear.",
+    "titulo": "Spider-Man: Beyond the Spider-Verse",
+    "trailer": null
+   },
+   "es": {
+    "fondo": "/fUcT8bcJD3SZsy84Z9QRP6kOS7v.jpg",
+    "poster": "/9KAe39xqyZnv9J4W3DRGdQqX82h.jpg",
+    "sinopsis": "La historia continua de Miles Morales y los muchos otros Spider-People de diferentes realidades.",
+    "titulo": "Spider-Man: Beyond the Spider-Verse",
+    "trailer": null
+   },
+   "fecha": "2027-06-16",
+   "ficha": null,
+   "ruta": {
+    "en": "spider-man-beyond-the-spider-verse",
+    "es": "spider-man-beyond-the-spider-verse"
+   },
+   "tipo": "pelicula",
+   "tmdb": {
+    "id": 911916,
+    "tipo": "movie"
+   },
+   "universo": "marvel"
+  },
+  {
    "clave": "tv-213375-t1",
    "en": {
     "fondo": "/31o1Ufd7bStD5dGEcpzapOjwaqx.jpg",
@@ -61,12 +93,43 @@
     "tipo": "tv"
    },
    "universo": "dc"
+  },
+  {
+   "clave": "tv-274388-t1",
+   "en": {
+    "fondo": "/tHWW3xDD49UZuoirqzUQT046dWi.jpg",
+    "poster": "/3NlFaIdOkBg2VC3Imi1kbeeGynw.jpg",
+    "sinopsis": "Follow the adventures (and misadventures) of best friends and super geniuses, Tony Stark, Riri Williams and Amadeus Cho as they work together to solve problems both big and small and protect their city.",
+    "titulo": "Iron Man and His Awesome Friends",
+    "trailer": null
+   },
+   "episodio": 73,
+   "es": {
+    "fondo": "/tHWW3xDD49UZuoirqzUQT046dWi.jpg",
+    "poster": "/wSioGvQrx3L410VTSVivwCNhxdm.jpg",
+    "sinopsis": "La primera temporada sigue a un joven Iron Man que, junto a Ironheart y Iron Hulk, forma un superequipo para proteger la ciudad mientras aprenden a usar sus habilidades. Cada aventura mezcla tecnología, humor y pequeños momentos de aprendizaje.\n\nEntre inventos que salen mal, villanos curiosos y misiones sencillas, el trío demuestra que la amistad y el trabajo en equipo son su verdadera fuerza, siempre con un tono ligero y pensado para los más pequeños.",
+    "titulo": "Iron Man y su superequipo",
+    "trailer": null
+   },
+   "fecha": "2026-11-30",
+   "ficha": null,
+   "ruta": {
+    "en": "iron-man-and-his-awesome-friends",
+    "es": "iron-man-y-su-superequipo"
+   },
+   "temporada": 1,
+   "tipo": "serie",
+   "tmdb": {
+    "id": 274388,
+    "tipo": "tv"
+   },
+   "universo": "marvel"
   }
  ],
  "estrenos": [
   {
    "cines": {
-    "ES": "2026-10-23",
+    "ES": "2026-10-22",
     "US": "2026-10-23"
    },
    "clave": "movie-1400940",
@@ -99,37 +162,6 @@
    "universo": "dc"
   },
   {
-   "clave": "tv-274388-t1",
-   "en": {
-    "fondo": "/tHWW3xDD49UZuoirqzUQT046dWi.jpg",
-    "poster": "/3NlFaIdOkBg2VC3Imi1kbeeGynw.jpg",
-    "sinopsis": "Follow the adventures (and misadventures) of best friends and super geniuses, Tony Stark, Riri Williams and Amadeus Cho as they work together to solve problems both big and small and protect their city.",
-    "titulo": "Iron Man and His Awesome Friends",
-    "trailer": null
-   },
-   "episodio": 73,
-   "es": {
-    "fondo": "/tHWW3xDD49UZuoirqzUQT046dWi.jpg",
-    "poster": "/wSioGvQrx3L410VTSVivwCNhxdm.jpg",
-    "sinopsis": "La primera temporada sigue a un joven Iron Man que, junto a Ironheart y Iron Hulk, forma un superequipo para proteger la ciudad mientras aprenden a usar sus habilidades. Cada aventura mezcla tecnología, humor y pequeños momentos de aprendizaje.\n\nEntre inventos que salen mal, villanos curiosos y misiones sencillas, el trío demuestra que la amistad y el trabajo en equipo son su verdadera fuerza, siempre con un tono ligero y pensado para los más pequeños.",
-    "titulo": "Iron Man y su superequipo",
-    "trailer": null
-   },
-   "fecha": "2026-11-30",
-   "ficha": null,
-   "ruta": {
-    "en": "iron-man-and-his-awesome-friends",
-    "es": "iron-man-y-su-superequipo"
-   },
-   "temporada": 1,
-   "tipo": "serie",
-   "tmdb": {
-    "id": 274388,
-    "tipo": "tv"
-   },
-   "universo": "marvel"
-  },
-  {
    "clave": "tv-332379-t1",
    "en": {
     "fondo": "/kuS2wdKyXBc5kdgDdHx02Yi3zDF.jpg",
@@ -138,7 +170,7 @@
     "titulo": "Countdown to Avengers: Doomsday Official Podcast",
     "trailer": null
    },
-   "episodio": 10,
+   "episodio": 11,
    "es": {
     "fondo": "/kuS2wdKyXBc5kdgDdHx02Yi3zDF.jpg",
     "poster": "/jQKt9R0LRWGXYF4TfhyrIrqqvv3.jpg",
@@ -146,7 +178,7 @@
     "titulo": "Countdown to Avengers: Doomsday Official Podcast",
     "trailer": null
    },
-   "fecha": "2026-12-03",
+   "fecha": "2026-12-10",
    "ficha": null,
    "ruta": {
     "en": "countdown-to-avengers-doomsday-official-podcast",
@@ -208,7 +240,7 @@
     "titulo": "Batman: Knightfall Part 2: Knightquest",
     "trailer": "9NApbwwm4aU"
    },
-   "fecha": "2026-12-15",
+   "fecha": "2026-12-14",
    "ficha": null,
    "ruta": {
     "en": "batman-knightfall-part-2-knightquest",
@@ -229,14 +261,14 @@
    "clave": "movie-1003596",
    "duracion": 165,
    "en": {
-    "fondo": "/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
-    "poster": "/1zqWkLwC1zLBBBtIWzmkmWeMWnT.jpg",
+    "fondo": "/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
+    "poster": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
     "sinopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
     "titulo": "Avengers: Doomsday",
     "trailer": "irVNGjRFZGk"
    },
    "es": {
-    "fondo": "/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+    "fondo": "/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
     "poster": "/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
     "sinopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
     "titulo": "Vengadores: Doomsday",
@@ -283,38 +315,6 @@
    "tmdb": {
     "id": 138503,
     "tipo": "tv"
-   },
-   "universo": "marvel"
-  },
-  {
-   "cines": {
-    "US": "2027-06-18"
-   },
-   "clave": "movie-911916",
-   "en": {
-    "fondo": "/fUcT8bcJD3SZsy84Z9QRP6kOS7v.jpg",
-    "poster": "/9KAe39xqyZnv9J4W3DRGdQqX82h.jpg",
-    "sinopsis": "Hunted by Miguel O'Hara's Spider Society and betrayed by his friends, Miles finds himself in the darkest corners of the Spider-Verse in search of a way home. Knowing that his family has been not only fractured but endangered by his calling, it's a race against the clock for Miles to travel across the wildest reaches of time and space to fight for and reunite everything he holds most dear.",
-    "titulo": "Spider-Man: Beyond the Spider-Verse",
-    "trailer": null
-   },
-   "es": {
-    "fondo": "/fUcT8bcJD3SZsy84Z9QRP6kOS7v.jpg",
-    "poster": "/9KAe39xqyZnv9J4W3DRGdQqX82h.jpg",
-    "sinopsis": "La historia continua de Miles Morales y los muchos otros Spider-People de diferentes realidades.",
-    "titulo": "Spider-Man: Beyond the Spider-Verse",
-    "trailer": null
-   },
-   "fecha": "2027-06-16",
-   "ficha": null,
-   "ruta": {
-    "en": "spider-man-beyond-the-spider-verse",
-    "es": "spider-man-beyond-the-spider-verse"
-   },
-   "tipo": "pelicula",
-   "tmdb": {
-    "id": 911916,
-    "tipo": "movie"
    },
    "universo": "marvel"
   },
@@ -546,6 +546,6 @@
    "universo": "marvel"
   }
  ],
- "fecha": "2026-11-30",
+ "fecha": "2026-12-07",
  "fuente": "TMDB"
 }

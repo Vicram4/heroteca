@@ -1,5 +1,5 @@
 {
- "fecha": "2026-11-30",
+ "fecha": "2026-12-07",
  "fuente": "Grand Comics Database (comics.org), CC BY-SA 4.0",
  "series": {
   "17672": {
@@ -231,7 +231,7 @@
    "hasta": 1993,
    "numeros": 1,
    "formato": "one-shot",
-   "fecha": "2026-11-28"
+   "fecha": "2026-12-07"
   },
   "64774": {
    "nombre": "The Sandman",
@@ -264,7 +264,7 @@
    "hasta": null,
    "numeros": 1,
    "formato": null,
-   "fecha": "2026-11-28"
+   "fecha": "2026-12-07"
   },
   "64822": {
    "nombre": "Flashpoint",
@@ -275,7 +275,7 @@
    "hasta": 2012,
    "numeros": 4,
    "formato": null,
-   "fecha": "2026-11-28"
+   "fecha": "2026-12-07"
   },
   "64840": {
    "nombre": "Batman: Año Uno",
@@ -319,7 +319,7 @@
    "hasta": 2011,
    "numeros": 2,
    "formato": null,
-   "fecha": "2026-11-28"
+   "fecha": "2026-12-07"
   },
   "67951": {
    "nombre": "Batman: El Largo Halloween",
@@ -352,7 +352,7 @@
    "hasta": null,
    "numeros": 1,
    "formato": null,
-   "fecha": "2026-11-28"
+   "fecha": "2026-12-07"
   },
   "72622": {
    "nombre": "V de Vendetta",
@@ -385,7 +385,7 @@
    "hasta": null,
    "numeros": 1,
    "formato": "Número Único",
-   "fecha": "2026-11-28"
+   "fecha": "2026-12-07"
   },
   "73543": {
    "nombre": "Y, el Último Hombre",
@@ -451,7 +451,7 @@
    "hasta": 2014,
    "numeros": 1,
    "formato": "Número Único",
-   "fecha": "2026-11-28"
+   "fecha": "2026-12-07"
   },
   "78742": {
    "nombre": "La Cosa del Pantano de Alan Moore",
@@ -506,7 +506,7 @@
    "hasta": 2014,
    "numeros": 1,
    "formato": "Número Único",
-   "fecha": "2026-11-28"
+   "fecha": "2026-12-07"
   },
   "81629": {
    "nombre": "Batman: Bajo la Capucha",
@@ -550,7 +550,7 @@
    "hasta": 2015,
    "numeros": 1,
    "formato": "Número Único",
-   "fecha": "2026-11-28"
+   "fecha": "2026-12-07"
   },
   "85811": {
    "nombre": "Marvel Limited Edition. Los Eternos de Jack Kirby",
@@ -756,26 +756,26 @@
   "el-regreso-del-caballero-oscuro": "2026-11-29",
   "el-trono-de-atlantis": "2026-11-29",
   "escuadron-suicida-1987": "2026-11-29",
-  "flashpoint": "2026-11-28",
-  "hellblazer-habitos-peligrosos": "2026-11-28",
-  "hush": "2026-11-28",
-  "kingdom-come": "2026-11-28",
-  "knightfall": "2026-11-28",
-  "la-broma-asesina": "2026-11-28",
-  "la-corte-de-los-buhos": "2026-11-28",
-  "la-cosa-del-pantano-alan-moore": "2026-11-28",
-  "la-muerte-de-superman": "2026-11-28",
-  "la-noche-mas-oscura": "2026-11-28",
-  "la-nueva-frontera": "2026-11-28",
-  "liga-de-la-justicia-origen": "2026-11-28",
-  "linterna-verde-flecha-verde": "2026-11-28",
-  "lucifer-de-mike-carey": "2026-11-28",
-  "preacher": "2026-11-28",
-  "shazam-de-johns": "2026-11-28",
-  "supergirl-mujer-del-manana": "2026-11-28",
-  "superman-hijo-rojo": "2026-11-28",
-  "sweet-tooth": "2026-11-28",
-  "the-boys": "2026-11-28",
+  "flashpoint": "2026-12-07",
+  "hellblazer-habitos-peligrosos": "2026-12-07",
+  "hush": "2026-12-07",
+  "kingdom-come": "2026-12-07",
+  "knightfall": "2026-12-07",
+  "la-broma-asesina": "2026-12-07",
+  "la-corte-de-los-buhos": "2026-12-07",
+  "la-cosa-del-pantano-alan-moore": "2026-12-07",
+  "la-muerte-de-superman": "2026-12-07",
+  "la-noche-mas-oscura": "2026-12-07",
+  "la-nueva-frontera": "2026-12-07",
+  "liga-de-la-justicia-origen": "2026-12-07",
+  "linterna-verde-flecha-verde": "2026-12-07",
+  "lucifer-de-mike-carey": "2026-12-07",
+  "preacher": "2026-12-07",
+  "shazam-de-johns": "2026-12-07",
+  "supergirl-mujer-del-manana": "2026-12-07",
+  "superman-hijo-rojo": "2026-12-07",
+  "sweet-tooth": "2026-12-07",
+  "the-boys": "2026-12-07",
   "the-sandman": "2026-11-29",
   "una-muerte-en-la-familia": "2026-11-29",
   "v-de-vendetta": "2026-11-29",
