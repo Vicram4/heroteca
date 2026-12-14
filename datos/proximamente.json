@@ -124,73 +124,6 @@
     "tipo": "tv"
    },
    "universo": "marvel"
-  }
- ],
- "estrenos": [
-  {
-   "cines": {
-    "ES": "2026-10-22",
-    "US": "2026-10-23"
-   },
-   "clave": "movie-1400940",
-   "duracion": 109,
-   "en": {
-    "fondo": "/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
-    "poster": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-    "sinopsis": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
-    "titulo": "Clayface",
-    "trailer": "OGO4Mqvo3jI"
-   },
-   "es": {
-    "fondo": "/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
-    "poster": "/6ihSDJlBNcvoTWzSA0jonZyOXTs.jpg",
-    "sinopsis": "El meteórico ascenso de Matt Hagen, desde chico de la calle en Gotham hasta promesa de Hollywood, se ve trágicamente truncado cuando las acciones de un jefe del crimen local lo dejan horriblemente desfigurado. Abandonado por su equipo y sin nada que perder, Matt busca un tratamiento celular vanguardista que, milagrosamente, le devuelve su aspecto anterior… pero que también afecta inesperadamente a su percepción de la realidad, sumiéndolo en una espiral destructiva de venganza que lo consume por completo.",
-    "titulo": "Clayface",
-    "trailer": "WGOv9Pzh9cE"
-   },
-   "fecha": "2026-10-19",
-   "ficha": "dc/clayface",
-   "ruta": {
-    "en": "clayface",
-    "es": "clayface"
-   },
-   "tipo": "pelicula",
-   "tmdb": {
-    "id": 1400940,
-    "tipo": "movie"
-   },
-   "universo": "dc"
-  },
-  {
-   "clave": "tv-332379-t1",
-   "en": {
-    "fondo": "/kuS2wdKyXBc5kdgDdHx02Yi3zDF.jpg",
-    "poster": "/jQKt9R0LRWGXYF4TfhyrIrqqvv3.jpg",
-    "sinopsis": "Iman Vellani and Frank Alvarez host a rewatch of films from Marvel Studios' The Infinity Saga, working their way to \"Avengers: Doomsday.\" Together, they revisit each film with a recap and a conversation about which themes and characters may continue to have future implications. Whether a longtime fan or new to the MCU, the show is the perfect opportunity to reminisce about the most iconic moments and characters from Marvel Studios' The Infinity Saga.",
-    "titulo": "Countdown to Avengers: Doomsday Official Podcast",
-    "trailer": null
-   },
-   "episodio": 11,
-   "es": {
-    "fondo": "/kuS2wdKyXBc5kdgDdHx02Yi3zDF.jpg",
-    "poster": "/jQKt9R0LRWGXYF4TfhyrIrqqvv3.jpg",
-    "sinopsis": "",
-    "titulo": "Countdown to Avengers: Doomsday Official Podcast",
-    "trailer": null
-   },
-   "fecha": "2026-12-10",
-   "ficha": null,
-   "ruta": {
-    "en": "countdown-to-avengers-doomsday-official-podcast",
-    "es": "countdown-to-avengers-doomsday-official-podcast"
-   },
-   "temporada": 1,
-   "tipo": "serie",
-   "tmdb": {
-    "id": 332379,
-    "tipo": "tv"
-   },
-   "universo": "marvel"
   },
   {
    "clave": "tv-323378-t2",
@@ -224,57 +157,94 @@
    "universo": "dc"
   },
   {
-   "clave": "movie-1389765",
-   "duracion": 76,
+   "clave": "tv-332379-t1",
    "en": {
-    "fondo": "/2Jcw1LQCReeSLB1TRodHqs2a0Cv.jpg",
-    "poster": "/9jGwTCEYaOg3xxnKFaL5ukVexLp.jpg",
-    "sinopsis": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
-    "titulo": "Batman: Knightfall Part 2: Knightquest",
-    "trailer": "9NApbwwm4aU"
+    "fondo": "/kuS2wdKyXBc5kdgDdHx02Yi3zDF.jpg",
+    "poster": "/jQKt9R0LRWGXYF4TfhyrIrqqvv3.jpg",
+    "sinopsis": "Iman Vellani and Frank Alvarez host a rewatch of films from Marvel Studios' The Infinity Saga, working their way to \"Avengers: Doomsday.\" Together, they revisit each film with a recap and a conversation about which themes and characters may continue to have future implications. Whether a longtime fan or new to the MCU, the show is the perfect opportunity to reminisce about the most iconic moments and characters from Marvel Studios' The Infinity Saga.",
+    "titulo": "Countdown to Avengers: Doomsday Official Podcast",
+    "trailer": null
    },
+   "episodio": 11,
    "es": {
-    "fondo": "/2Jcw1LQCReeSLB1TRodHqs2a0Cv.jpg",
-    "poster": "/9jGwTCEYaOg3xxnKFaL5ukVexLp.jpg",
+    "fondo": "/kuS2wdKyXBc5kdgDdHx02Yi3zDF.jpg",
+    "poster": "/jQKt9R0LRWGXYF4TfhyrIrqqvv3.jpg",
     "sinopsis": "",
-    "titulo": "Batman: Knightfall Part 2: Knightquest",
-    "trailer": "9NApbwwm4aU"
+    "titulo": "Countdown to Avengers: Doomsday Official Podcast",
+    "trailer": null
    },
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-10",
    "ficha": null,
    "ruta": {
-    "en": "batman-knightfall-part-2-knightquest",
-    "es": "batman-knightfall-part-2-knightquest"
+    "en": "countdown-to-avengers-doomsday-official-podcast",
+    "es": "countdown-to-avengers-doomsday-official-podcast"
+   },
+   "temporada": 1,
+   "tipo": "serie",
+   "tmdb": {
+    "id": 332379,
+    "tipo": "tv"
+   },
+   "universo": "marvel"
+  }
+ ],
+ "estrenos": [
+  {
+   "cines": {
+    "ES": "2026-10-22",
+    "US": "2026-10-23"
+   },
+   "clave": "movie-1400940",
+   "duracion": 109,
+   "en": {
+    "fondo": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
+    "poster": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+    "sinopsis": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
+    "titulo": "Clayface",
+    "trailer": "OGO4Mqvo3jI"
+   },
+   "es": {
+    "fondo": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
+    "poster": "/6ihSDJlBNcvoTWzSA0jonZyOXTs.jpg",
+    "sinopsis": "El meteórico ascenso de Matt Hagen, desde chico de la calle en Gotham hasta promesa de Hollywood, se ve trágicamente truncado cuando las acciones de un jefe del crimen local lo dejan horriblemente desfigurado. Abandonado por su equipo y sin nada que perder, Matt busca un tratamiento celular vanguardista que, milagrosamente, le devuelve su aspecto anterior… pero que también afecta inesperadamente a su percepción de la realidad, sumiéndolo en una espiral destructiva de venganza que lo consume por completo.",
+    "titulo": "Clayface",
+    "trailer": "WGOv9Pzh9cE"
+   },
+   "fecha": "2026-10-19",
+   "ficha": "dc/clayface",
+   "ruta": {
+    "en": "clayface",
+    "es": "clayface"
    },
    "tipo": "pelicula",
    "tmdb": {
-    "id": 1389765,
+    "id": 1400940,
     "tipo": "movie"
    },
    "universo": "dc"
   },
   {
    "cines": {
-    "ES": "2026-12-18",
+    "ES": "2026-12-17",
     "US": "2026-12-18"
    },
    "clave": "movie-1003596",
    "duracion": 165,
    "en": {
-    "fondo": "/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
-    "poster": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+    "fondo": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+    "poster": "/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
     "sinopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
     "titulo": "Avengers: Doomsday",
     "trailer": "irVNGjRFZGk"
    },
    "es": {
-    "fondo": "/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
+    "fondo": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
     "poster": "/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
     "sinopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
     "titulo": "Vengadores: Doomsday",
     "trailer": "kZ2Nhqkx3-I"
    },
-   "fecha": "2026-12-16",
+   "fecha": "2026-12-15",
    "ficha": null,
    "ruta": {
     "en": "avengers-doomsday",
@@ -288,13 +258,43 @@
    "universo": "marvel"
   },
   {
+   "clave": "movie-1389765",
+   "duracion": 76,
+   "en": {
+    "fondo": "/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
+    "poster": "/rS1v2H1q78oW5Q4oyudbvFmTWxx.jpg",
+    "sinopsis": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
+    "titulo": "Batman: Knightfall Part 2: Knightquest",
+    "trailer": "9NApbwwm4aU"
+   },
+   "es": {
+    "fondo": "/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
+    "poster": "/rS1v2H1q78oW5Q4oyudbvFmTWxx.jpg",
+    "sinopsis": "Batman queda destrozado tras enfrentarse al malvado genio Bane. Con un Bruce Wayne paralizado de cintura para abajo e incapaz de seguir siendo Batman, hay que elegir a un nuevo sucesor para defender Gotham City. Este deber recae en Jean-Paul Valley, también conocido como Azrael, que no duda en enfundarse la capa de Batman. Pero, ¿bastará con su violenta filosofía para detener a Bane?",
+    "titulo": "Batman: Knightfall Part 2: Knightquest",
+    "trailer": "9NApbwwm4aU"
+   },
+   "fecha": "2026-12-15",
+   "ficha": null,
+   "ruta": {
+    "en": "batman-knightfall-part-2-knightquest",
+    "es": "batman-knightfall-part-2-knightquest"
+   },
+   "tipo": "pelicula",
+   "tmdb": {
+    "id": 1389765,
+    "tipo": "movie"
+   },
+   "universo": "dc"
+  },
+  {
    "clave": "tv-138503-t2",
    "en": {
     "fondo": "/kkT2B2gmynoh9kZMo1gromLNeqy.jpg",
     "poster": "/rAgl03cfcLgPSzeozownXAdhDkw.jpg",
-    "sinopsis": "Peter Parker is on his way to becoming a hero, but his path to get there is anything but ordinary.",
+    "sinopsis": "Spider-Man swings into Sophomore year as sinister forces gather, including an evil alien symbiote! But Peter is not alone as Lonnie, Harry, Nico, and Gwen Stacy are each thrust into their own transformations – testing loyalties and forging new destinies. With the line between hero and villain never thinner, Spider-Man's greatest battle will be for his soul and the fate of everyone he cares about.",
     "titulo": "Your Friendly Neighborhood Spider-Man",
-    "trailer": null
+    "trailer": "vRq5f75XuyU"
    },
    "episodio": 1,
    "es": {
@@ -302,7 +302,7 @@
     "poster": "/rAgl03cfcLgPSzeozownXAdhDkw.jpg",
     "sinopsis": "Peter Parker está destinado a ser un héroe, pero antes tendrá que recorrer un insólito camino.",
     "titulo": "Tu amigo y vecino Spider-Man",
-    "trailer": null
+    "trailer": "vRq5f75XuyU"
    },
    "fecha": "2027-01-13",
    "ficha": "marvel/tu-amigo-y-vecino-spider-man",
@@ -326,14 +326,14 @@
    "clave": "movie-1523140",
    "en": {
     "fondo": "/lX2TpAZxdIus6cnMCDBOrs96NBY.jpg",
-    "poster": "/tYLgfKk3cEk7LskgxWyW37Nty01.jpg",
+    "poster": "/YUy9hmpzUbXABAvag8zR9y5dSL.jpg",
     "sinopsis": "Superman and Lex Luthor find themselves forced to work together—to a certain degree—against a much, much bigger threat when Brainiac sets his sights on Earth.",
     "titulo": "Man of Tomorrow",
     "trailer": null
    },
    "es": {
     "fondo": "/lX2TpAZxdIus6cnMCDBOrs96NBY.jpg",
-    "poster": "/tYLgfKk3cEk7LskgxWyW37Nty01.jpg",
+    "poster": "/YUy9hmpzUbXABAvag8zR9y5dSL.jpg",
     "sinopsis": "Superman y Lex Luthor se ven obligados a trabajar juntos, hasta cierto punto, contra una amenaza mucho, mucho mayor cuando Brainiac pone sus ojos en la Tierra.",
     "titulo": "El Hombre del Mañana",
     "trailer": null
@@ -546,6 +546,6 @@
    "universo": "marvel"
   }
  ],
- "fecha": "2026-12-07",
+ "fecha": "2026-12-14",
  "fuente": "TMDB"
 }

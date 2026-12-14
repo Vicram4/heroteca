@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-07",
+ "fecha": "2026-12-14",
  "fuente": "Grand Comics Database (comics.org), CC BY-SA 4.0",
  "series": {
   "17672": {
@@ -44,7 +44,7 @@
    "hasta": 1988,
    "numeros": 12,
    "formato": null,
-   "fecha": "2026-11-29"
+   "fecha": "2026-12-14"
   },
   "33505": {
    "nombre": "V de Vendetta",
@@ -55,7 +55,7 @@
    "hasta": 1990,
    "numeros": 10,
    "formato": "limited series",
-   "fecha": "2026-11-29"
+   "fecha": "2026-12-14"
   },
   "34545": {
    "nombre": "Sandman",
@@ -66,7 +66,7 @@
    "hasta": 1993,
    "numeros": 19,
    "formato": "was ongoing series",
-   "fecha": "2026-11-29"
+   "fecha": "2026-12-14"
   },
   "34738": {
    "nombre": "Watchmen",
@@ -77,7 +77,7 @@
    "hasta": 1988,
    "numeros": 12,
    "formato": "limited series",
-   "fecha": "2026-11-29"
+   "fecha": "2026-12-14"
   },
   "35498": {
    "nombre": "Invasión Secreta",
@@ -187,7 +187,7 @@
    "hasta": 2007,
    "numeros": 18,
    "formato": "Fue Serie Regular",
-   "fecha": "2026-11-29"
+   "fecha": "2026-12-14"
   },
   "45645": {
    "nombre": "Marvel Gold: Iron Man: El Demonio En Una Botella",
@@ -242,7 +242,7 @@
    "hasta": 2011,
    "numeros": 8,
    "formato": "Fue Serie Regular",
-   "fecha": "2026-11-29"
+   "fecha": "2026-12-14"
   },
   "64792": {
    "nombre": "Marvel Gold. Los 4 Fantásticos",
@@ -286,7 +286,7 @@
    "hasta": null,
    "numeros": 1,
    "formato": null,
-   "fecha": "2026-11-29"
+   "fecha": "2026-12-14"
   },
   "65047": {
    "nombre": "Batman: Año Uno",
@@ -330,7 +330,7 @@
    "hasta": null,
    "numeros": 1,
    "formato": "Número Único",
-   "fecha": "2026-11-29"
+   "fecha": "2026-12-14"
   },
   "68055": {
    "nombre": "Batman: El Largo Halloween",
@@ -418,7 +418,7 @@
    "hasta": 2013,
    "numeros": 1,
    "formato": "Número Único",
-   "fecha": "2026-11-29"
+   "fecha": "2026-12-14"
   },
   "76339": {
    "nombre": "Sandman",
@@ -429,7 +429,7 @@
    "hasta": 2014,
    "numeros": 10,
    "formato": "Serie Limitada",
-   "fecha": "2026-11-29"
+   "fecha": "2026-12-14"
   },
   "78659": {
    "nombre": "Sandman",
@@ -440,7 +440,7 @@
    "hasta": 1996,
    "numeros": 16,
    "formato": "Fue Serie Regular",
-   "fecha": "2026-11-29"
+   "fecha": "2026-12-14"
   },
   "78739": {
    "nombre": "Kingdom Come",
@@ -539,7 +539,7 @@
    "hasta": 2013,
    "numeros": 1,
    "formato": "Número Único",
-   "fecha": "2026-11-29"
+   "fecha": "2026-12-14"
   },
   "84985": {
    "nombre": "Liga de la Justicia: Origen",
@@ -638,7 +638,7 @@
    "hasta": 2022,
    "numeros": 1,
    "formato": "edición deluxe",
-   "fecha": "2026-11-29"
+   "fecha": "2026-12-14"
   },
   "211482": {
    "nombre": "Batman: Una muerte en la familia",
@@ -741,21 +741,21 @@
   ]
  },
  "revisado": {
-  "action-comics-1": "2026-11-29",
-  "all-star-superman": "2026-11-29",
-  "asilo-arkham": "2026-11-29",
-  "bajo-la-capucha-roja": "2026-11-29",
-  "batman-amor-loco": "2026-11-29",
-  "batman-ano-uno": "2026-11-29",
-  "crisis-en-tierras-infinitas": "2026-11-29",
-  "detective-comics-27": "2026-11-29",
-  "doom-patrol-de-morrison": "2026-11-29",
-  "el-contrato-de-judas": "2026-11-29",
-  "el-hombre-de-acero-1986": "2026-11-29",
-  "el-largo-halloween": "2026-11-29",
-  "el-regreso-del-caballero-oscuro": "2026-11-29",
-  "el-trono-de-atlantis": "2026-11-29",
-  "escuadron-suicida-1987": "2026-11-29",
+  "action-comics-1": "2026-12-14",
+  "all-star-superman": "2026-12-14",
+  "asilo-arkham": "2026-12-14",
+  "bajo-la-capucha-roja": "2026-12-14",
+  "batman-amor-loco": "2026-12-14",
+  "batman-ano-uno": "2026-12-14",
+  "crisis-en-tierras-infinitas": "2026-12-14",
+  "detective-comics-27": "2026-12-14",
+  "doom-patrol-de-morrison": "2026-12-14",
+  "el-contrato-de-judas": "2026-12-14",
+  "el-hombre-de-acero-1986": "2026-12-14",
+  "el-largo-halloween": "2026-12-14",
+  "el-regreso-del-caballero-oscuro": "2026-12-14",
+  "el-trono-de-atlantis": "2026-12-14",
+  "escuadron-suicida-1987": "2026-12-14",
   "flashpoint": "2026-12-07",
   "hellblazer-habitos-peligrosos": "2026-12-07",
   "hush": "2026-12-07",
@@ -776,11 +776,11 @@
   "superman-hijo-rojo": "2026-12-07",
   "sweet-tooth": "2026-12-07",
   "the-boys": "2026-12-07",
-  "the-sandman": "2026-11-29",
-  "una-muerte-en-la-familia": "2026-11-29",
-  "v-de-vendetta": "2026-11-29",
-  "watchmen": "2026-11-29",
-  "wonder-woman-dioses-y-mortales": "2026-11-29",
+  "the-sandman": "2026-12-14",
+  "una-muerte-en-la-familia": "2026-12-14",
+  "v-de-vendetta": "2026-12-14",
+  "watchmen": "2026-12-14",
+  "wonder-woman-dioses-y-mortales": "2026-12-14",
   "y-el-ultimo-hombre": "2026-11-29",
   "amazing-fantasy-15": "2026-11-29",
   "aniquilacion": "2026-11-29",

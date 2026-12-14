@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-07",
+ "fecha": "2026-12-14",
  "juegos": {
   "amazing-math-starring-marvel-super-heroes": {
    "igdb": 316021,
@@ -561,7 +561,7 @@
     "Warner Bros. Interactive Entertainment"
    ],
    "nota": 87,
-   "votos": 2624,
+   "votos": 2625,
    "notaCritica": 89,
    "generos": [
     "Hack and slash/Beat 'em up",
@@ -574,15 +574,31 @@
    "precios": {
     "itad": "https://isthereanydeal.com/search/?q=Batman%3A%20Arkham%20Asylum",
     "ES": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
-       "tienda": "Steam",
+       "tienda": "GreenManGaming",
+       "precio": 2.52,
+       "normal": 19.99,
+       "rebaja": 87,
+       "moneda": "EUR",
+       "url": "https://itad.link/018d9386-2d99-7129-a442-e85928a57c46/?app=j6dn76"
+      },
+      {
+       "tienda": "Epic Game Store",
        "precio": 2.99,
        "normal": 19.99,
        "rebaja": 85,
        "moneda": "EUR",
-       "url": "https://itad.link/018d9386-2d9a-7022-90dc-3fc218333f05/?app=j6dn76"
+       "url": "https://itad.link/018d959f-81ce-7260-a80a-67a27fc25ffb/?app=j6dn76"
+      },
+      {
+       "tienda": "GOG",
+       "precio": 2.99,
+       "normal": 19.99,
+       "rebaja": 85,
+       "moneda": "EUR",
+       "url": "https://itad.link/018d9386-2d99-7129-a442-e85937bea46b/?app=j6dn76"
       },
       {
        "tienda": "AllYouPlay",
@@ -593,36 +609,20 @@
        "url": "https://itad.link/018d9386-2d99-7129-a442-e859362d7a73/?app=j6dn76"
       },
       {
+       "tienda": "Humble Store",
+       "precio": 3,
+       "normal": 19.99,
+       "rebaja": 85,
+       "moneda": "EUR",
+       "url": "https://itad.link/018d9386-2d99-7129-a442-e859291cd716/?app=j6dn76"
+      },
+      {
        "tienda": "WinGameStore",
-       "precio": 14.8,
-       "normal": 18.4,
+       "precio": 14.97,
+       "normal": 18.61,
        "rebaja": 20,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-2d99-7129-a442-e85934169452/?app=j6dn76"
-      },
-      {
-       "tienda": "GamesPlanet UK",
-       "precio": 15.24,
-       "normal": 17.93,
-       "rebaja": 15,
-       "moneda": "EUR",
-       "url": "https://itad.link/018d9386-2d99-7129-a442-e85923578fde/?app=j6dn76"
-      },
-      {
-       "tienda": "GamesPlanet US",
-       "precio": 15.64,
-       "normal": 18.4,
-       "rebaja": 15,
-       "moneda": "EUR",
-       "url": "https://itad.link/018d9386-2d99-7129-a442-e859246814f1/?app=j6dn76"
-      },
-      {
-       "tienda": "Zapagames",
-       "precio": 16.93,
-       "normal": 19.99,
-       "rebaja": 15,
-       "moneda": "EUR",
-       "url": "https://itad.link/01a08df7-bf00-7271-9c32-235a4fb6b63f/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -631,15 +631,31 @@
      }
     },
     "US": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
-       "tienda": "Steam",
+       "tienda": "GreenManGaming",
+       "precio": 2.49,
+       "normal": 19.99,
+       "rebaja": 88,
+       "moneda": "USD",
+       "url": "https://itad.link/018d9386-2d99-7129-a442-e85928a57c46/?app=j6dn76"
+      },
+      {
+       "tienda": "Epic Game Store",
        "precio": 2.99,
        "normal": 19.99,
        "rebaja": 85,
        "moneda": "USD",
-       "url": "https://itad.link/018d9386-2d9a-7022-90dc-3fc218333f05/?app=j6dn76"
+       "url": "https://itad.link/018d959f-81ce-7260-a80a-67a27fc25ffb/?app=j6dn76"
+      },
+      {
+       "tienda": "GOG",
+       "precio": 2.99,
+       "normal": 19.99,
+       "rebaja": 85,
+       "moneda": "USD",
+       "url": "https://itad.link/018d9386-2d99-7129-a442-e85937bea46b/?app=j6dn76"
       },
       {
        "tienda": "AllYouPlay",
@@ -650,36 +666,20 @@
        "url": "https://itad.link/018d9386-2d99-7129-a442-e859362d7a73/?app=j6dn76"
       },
       {
+       "tienda": "Humble Store",
+       "precio": 3,
+       "normal": 19.99,
+       "rebaja": 85,
+       "moneda": "USD",
+       "url": "https://itad.link/018d9386-2d99-7129-a442-e859291cd716/?app=j6dn76"
+      },
+      {
        "tienda": "WinGameStore",
        "precio": 16.08,
        "normal": 19.99,
        "rebaja": 20,
        "moneda": "USD",
        "url": "https://itad.link/018d9386-2d99-7129-a442-e85934169452/?app=j6dn76"
-      },
-      {
-       "tienda": "GameBillet",
-       "precio": 16.54,
-       "normal": 19.99,
-       "rebaja": 17,
-       "moneda": "USD",
-       "url": "https://itad.link/018d9386-2d99-7129-a442-e8593d7251ee/?app=j6dn76"
-      },
-      {
-       "tienda": "GamesPlanet UK",
-       "precio": 16.55,
-       "normal": 19.48,
-       "rebaja": 15,
-       "moneda": "USD",
-       "url": "https://itad.link/018d9386-2d99-7129-a442-e85923578fde/?app=j6dn76"
-      },
-      {
-       "tienda": "Gamesload",
-       "precio": 16.99,
-       "normal": 19.99,
-       "rebaja": 15,
-       "moneda": "USD",
-       "url": "https://itad.link/018d9386-2d99-7129-a442-e8593500a4a5/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -801,7 +801,7 @@
     "DC Entertainment"
    ],
    "nota": 89,
-   "votos": 2746,
+   "votos": 2751,
    "notaCritica": 91,
    "generos": [
     "Hack and slash/Beat 'em up",
@@ -814,8 +814,16 @@
    "precios": {
     "itad": "https://isthereanydeal.com/search/?q=Batman%3A%20Arkham%20City",
     "ES": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
+      {
+       "tienda": "GreenManGaming",
+       "precio": 3.36,
+       "normal": 19.99,
+       "rebaja": 83,
+       "moneda": "EUR",
+       "url": "https://itad.link/018d9386-2d9b-73b5-9074-a85d1ecffb67/?app=j6dn76"
+      },
       {
        "tienda": "Muve",
        "precio": 3.9,
@@ -825,12 +833,20 @@
        "url": "https://itad.link/019ffa2b-0bed-70cb-addc-f6d7231f2173/?app=j6dn76"
       },
       {
-       "tienda": "Steam",
+       "tienda": "Epic Game Store",
        "precio": 3.99,
        "normal": 19.99,
        "rebaja": 80,
        "moneda": "EUR",
-       "url": "https://itad.link/018d9386-2d9b-73b5-9074-a85d2cc2730a/?app=j6dn76"
+       "url": "https://itad.link/018d959f-81ca-7067-b10a-844c38427a3f/?app=j6dn76"
+      },
+      {
+       "tienda": "GOG",
+       "precio": 3.99,
+       "normal": 19.99,
+       "rebaja": 80,
+       "moneda": "EUR",
+       "url": "https://itad.link/018d9386-2d9b-73b5-9074-a85d3440a738/?app=j6dn76"
       },
       {
        "tienda": "AllYouPlay",
@@ -841,28 +857,12 @@
        "url": "https://itad.link/018d9386-2d9b-73b5-9074-a85d323d79fd/?app=j6dn76"
       },
       {
-       "tienda": "WinGameStore",
-       "precio": 14.8,
-       "normal": 18.4,
-       "rebaja": 20,
+       "tienda": "Humble Store",
+       "precio": 4,
+       "normal": 19.99,
+       "rebaja": 80,
        "moneda": "EUR",
-       "url": "https://itad.link/018d9386-2d9b-73b5-9074-a85d30068cf0/?app=j6dn76"
-      },
-      {
-       "tienda": "GamesPlanet UK",
-       "precio": 16.13,
-       "normal": 17.93,
-       "rebaja": 10,
-       "moneda": "EUR",
-       "url": "https://itad.link/018d9386-2d9a-7022-90dc-3fc242ef7f20/?app=j6dn76"
-      },
-      {
-       "tienda": "GamesPlanet US",
-       "precio": 16.56,
-       "normal": 18.4,
-       "rebaja": 10,
-       "moneda": "EUR",
-       "url": "https://itad.link/018d9386-2d9a-7022-90dc-3fc2464b9d13/?app=j6dn76"
+       "url": "https://itad.link/018d9386-2d9b-73b5-9074-a85d2008040c/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -871,15 +871,31 @@
      }
     },
     "US": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
-       "tienda": "Steam",
+       "tienda": "GreenManGaming",
+       "precio": 3.32,
+       "normal": 19.99,
+       "rebaja": 83,
+       "moneda": "USD",
+       "url": "https://itad.link/018d9386-2d9b-73b5-9074-a85d1ecffb67/?app=j6dn76"
+      },
+      {
+       "tienda": "Epic Game Store",
        "precio": 3.99,
        "normal": 19.99,
        "rebaja": 80,
        "moneda": "USD",
-       "url": "https://itad.link/018d9386-2d9b-73b5-9074-a85d2cc2730a/?app=j6dn76"
+       "url": "https://itad.link/018d959f-81ca-7067-b10a-844c38427a3f/?app=j6dn76"
+      },
+      {
+       "tienda": "GOG",
+       "precio": 3.99,
+       "normal": 19.99,
+       "rebaja": 80,
+       "moneda": "USD",
+       "url": "https://itad.link/018d9386-2d9b-73b5-9074-a85d3440a738/?app=j6dn76"
       },
       {
        "tienda": "AllYouPlay",
@@ -890,36 +906,20 @@
        "url": "https://itad.link/018d9386-2d9b-73b5-9074-a85d323d79fd/?app=j6dn76"
       },
       {
+       "tienda": "Humble Store",
+       "precio": 4,
+       "normal": 19.99,
+       "rebaja": 80,
+       "moneda": "USD",
+       "url": "https://itad.link/018d9386-2d9b-73b5-9074-a85d2008040c/?app=j6dn76"
+      },
+      {
        "tienda": "WinGameStore",
        "precio": 16.08,
        "normal": 19.99,
        "rebaja": 20,
        "moneda": "USD",
        "url": "https://itad.link/018d9386-2d9b-73b5-9074-a85d30068cf0/?app=j6dn76"
-      },
-      {
-       "tienda": "GameBillet",
-       "precio": 16.54,
-       "normal": 19.99,
-       "rebaja": 17,
-       "moneda": "USD",
-       "url": "https://itad.link/018d9386-2d9b-73b5-9074-a85d3ada3b3d/?app=j6dn76"
-      },
-      {
-       "tienda": "Gamesload",
-       "precio": 16.99,
-       "normal": 19.99,
-       "rebaja": 15,
-       "moneda": "USD",
-       "url": "https://itad.link/018d9386-2d9b-73b5-9074-a85d3163ee94/?app=j6dn76"
-      },
-      {
-       "tienda": "Zapagames",
-       "precio": 17.17,
-       "normal": 19.99,
-       "rebaja": 14,
-       "moneda": "USD",
-       "url": "https://itad.link/01a08df7-befd-71f2-8bcc-a1eee6c862e9/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -1069,7 +1069,7 @@
     "z3z1odurhninhnorve6g",
     "qphzev6p9rdtqun10tnj"
    ],
-   "fondo": "nr77aejrms6l9ratykc0",
+   "fondo": "ar78l3",
    "trailer": "WvcwgUQgRFI",
    "plataformas": [
     {
@@ -1096,7 +1096,7 @@
     "Warner Bros. Interactive Entertainment"
    ],
    "nota": 88,
-   "votos": 1559,
+   "votos": 1562,
    "notaCritica": 92,
    "generos": [
     "Hack and slash/Beat 'em up",
@@ -1109,8 +1109,16 @@
    "precios": {
     "itad": "https://isthereanydeal.com/search/?q=Batman%3A%20Arkham%20Knight",
     "ES": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
+      {
+       "tienda": "GreenManGaming",
+       "precio": 3.36,
+       "normal": 19.99,
+       "rebaja": 83,
+       "moneda": "EUR",
+       "url": "https://itad.link/018d9386-2d9d-72df-8f7a-fd6261d4ce2c/?app=j6dn76"
+      },
       {
        "tienda": "Muve",
        "precio": 3.9,
@@ -1120,12 +1128,20 @@
        "url": "https://itad.link/01a21f48-2cbf-7136-83f6-e191d9e9b53b/?app=j6dn76"
       },
       {
-       "tienda": "Steam",
+       "tienda": "Epic Game Store",
        "precio": 3.99,
        "normal": 19.99,
        "rebaja": 80,
        "moneda": "EUR",
-       "url": "https://itad.link/018d9386-2d9d-72df-8f7a-fd6271077c3e/?app=j6dn76"
+       "url": "https://itad.link/018d959f-81bd-7072-bf92-fb0efe298ce7/?app=j6dn76"
+      },
+      {
+       "tienda": "GOG",
+       "precio": 3.99,
+       "normal": 19.99,
+       "rebaja": 80,
+       "moneda": "EUR",
+       "url": "https://itad.link/018d9386-2d9d-72df-8f7a-fd6270206b38/?app=j6dn76"
       },
       {
        "tienda": "AllYouPlay",
@@ -1136,28 +1152,12 @@
        "url": "https://itad.link/018d9386-2d9d-72df-8f7a-fd626dd8c0c2/?app=j6dn76"
       },
       {
-       "tienda": "WinGameStore",
-       "precio": 14.72,
-       "normal": 18.4,
-       "rebaja": 20,
-       "moneda": "EUR",
-       "url": "https://itad.link/018d9386-2d9d-72df-8f7a-fd626bda6551/?app=j6dn76"
-      },
-      {
-       "tienda": "Zapagames",
-       "precio": 16.93,
+       "tienda": "Humble Store",
+       "precio": 4,
        "normal": 19.99,
-       "rebaja": 15,
+       "rebaja": 80,
        "moneda": "EUR",
-       "url": "https://itad.link/01a08df7-bf16-7196-8703-37f0161aece1/?app=j6dn76"
-      },
-      {
-       "tienda": "Gamesload",
-       "precio": 16.99,
-       "normal": 19.99,
-       "rebaja": 15,
-       "moneda": "EUR",
-       "url": "https://itad.link/018d9386-2d9d-72df-8f7a-fd626c28dd4d/?app=j6dn76"
+       "url": "https://itad.link/018d9386-2d9d-72df-8f7a-fd6262edd608/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -1166,15 +1166,39 @@
      }
     },
     "US": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
-       "tienda": "Steam",
+       "tienda": "GreenManGaming",
+       "precio": 3.32,
+       "normal": 19.99,
+       "rebaja": 83,
+       "moneda": "USD",
+       "url": "https://itad.link/018d9386-2d9d-72df-8f7a-fd6261d4ce2c/?app=j6dn76"
+      },
+      {
+       "tienda": "Microsoft Store",
        "precio": 3.99,
        "normal": 19.99,
        "rebaja": 80,
        "moneda": "USD",
-       "url": "https://itad.link/018d9386-2d9d-72df-8f7a-fd6271077c3e/?app=j6dn76"
+       "url": "https://itad.link/019645ee-748b-73f8-babc-59691bfa10fc/?app=j6dn76"
+      },
+      {
+       "tienda": "Epic Game Store",
+       "precio": 3.99,
+       "normal": 19.99,
+       "rebaja": 80,
+       "moneda": "USD",
+       "url": "https://itad.link/018d959f-81bd-7072-bf92-fb0efe298ce7/?app=j6dn76"
+      },
+      {
+       "tienda": "GOG",
+       "precio": 3.99,
+       "normal": 19.99,
+       "rebaja": 80,
+       "moneda": "USD",
+       "url": "https://itad.link/018d9386-2d9d-72df-8f7a-fd6270206b38/?app=j6dn76"
       },
       {
        "tienda": "AllYouPlay",
@@ -1185,36 +1209,12 @@
        "url": "https://itad.link/018d9386-2d9d-72df-8f7a-fd626dd8c0c2/?app=j6dn76"
       },
       {
-       "tienda": "WinGameStore",
-       "precio": 15.99,
+       "tienda": "Humble Store",
+       "precio": 4,
        "normal": 19.99,
-       "rebaja": 20,
+       "rebaja": 80,
        "moneda": "USD",
-       "url": "https://itad.link/018d9386-2d9d-72df-8f7a-fd626bda6551/?app=j6dn76"
-      },
-      {
-       "tienda": "GameBillet",
-       "precio": 16.54,
-       "normal": 19.99,
-       "rebaja": 17,
-       "moneda": "USD",
-       "url": "https://itad.link/018d9386-2d9d-72df-8f7a-fd6277033b27/?app=j6dn76"
-      },
-      {
-       "tienda": "Gamesload",
-       "precio": 16.99,
-       "normal": 19.99,
-       "rebaja": 15,
-       "moneda": "USD",
-       "url": "https://itad.link/018d9386-2d9d-72df-8f7a-fd626d063e6d/?app=j6dn76"
-      },
-      {
-       "tienda": "Zapagames",
-       "precio": 17.17,
-       "normal": 19.99,
-       "rebaja": 14,
-       "moneda": "USD",
-       "url": "https://itad.link/01a08df7-bf16-7196-8703-37f0161aece1/?app=j6dn76"
+       "url": "https://itad.link/018d9386-2d9d-72df-8f7a-fd6262edd608/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -1385,15 +1385,23 @@
    "precios": {
     "itad": "https://isthereanydeal.com/search/?q=Batman%3A%20Arkham%20Origins",
     "ES": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
-       "tienda": "Steam",
+       "tienda": "GreenManGaming",
+       "precio": 3.36,
+       "normal": 19.99,
+       "rebaja": 83,
+       "moneda": "EUR",
+       "url": "https://itad.link/018d9386-2d9f-719c-bf60-3ffcf781828d/?app=j6dn76"
+      },
+      {
+       "tienda": "GOG",
        "precio": 3.99,
        "normal": 19.99,
        "rebaja": 80,
        "moneda": "EUR",
-       "url": "https://itad.link/018d9386-2d9f-719c-bf60-3ffcff99cd43/?app=j6dn76"
+       "url": "https://itad.link/018d9386-2da0-7255-a469-63e376054231/?app=j6dn76"
       },
       {
        "tienda": "AllYouPlay",
@@ -1404,9 +1412,17 @@
        "url": "https://itad.link/019d52b8-c537-7190-bcd1-15323b43de4e/?app=j6dn76"
       },
       {
+       "tienda": "Humble Store",
+       "precio": 4,
+       "normal": 19.99,
+       "rebaja": 80,
+       "moneda": "EUR",
+       "url": "https://itad.link/018d9386-2d9f-719c-bf60-3ffcf7fc91af/?app=j6dn76"
+      },
+      {
        "tienda": "WinGameStore",
-       "precio": 15.64,
-       "normal": 18.4,
+       "precio": 15.81,
+       "normal": 18.61,
        "rebaja": 15,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-2da0-7255-a469-63e3717c898f/?app=j6dn76"
@@ -1418,22 +1434,6 @@
        "rebaja": 15,
        "moneda": "EUR",
        "url": "https://itad.link/01a08df7-bf04-7219-a263-24f1f87f0cf6/?app=j6dn76"
-      },
-      {
-       "tienda": "Gamesload",
-       "precio": 16.99,
-       "normal": 19.99,
-       "rebaja": 15,
-       "moneda": "EUR",
-       "url": "https://itad.link/018d9386-2da0-7255-a469-63e371f6bb4a/?app=j6dn76"
-      },
-      {
-       "tienda": "GameBillet",
-       "precio": 18.79,
-       "normal": 19.99,
-       "rebaja": 6,
-       "moneda": "EUR",
-       "url": "https://itad.link/018d9386-2da0-7255-a469-63e37a95cf0c/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -1442,15 +1442,23 @@
      }
     },
     "US": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
-       "tienda": "Steam",
+       "tienda": "GreenManGaming",
+       "precio": 3.32,
+       "normal": 19.99,
+       "rebaja": 83,
+       "moneda": "USD",
+       "url": "https://itad.link/018d9386-2d9f-719c-bf60-3ffcf781828d/?app=j6dn76"
+      },
+      {
+       "tienda": "GOG",
        "precio": 3.99,
        "normal": 19.99,
        "rebaja": 80,
        "moneda": "USD",
-       "url": "https://itad.link/018d9386-2d9f-719c-bf60-3ffcff99cd43/?app=j6dn76"
+       "url": "https://itad.link/018d9386-2da0-7255-a469-63e376054231/?app=j6dn76"
       },
       {
        "tienda": "AllYouPlay",
@@ -1459,6 +1467,14 @@
        "rebaja": 80,
        "moneda": "USD",
        "url": "https://itad.link/019d52b8-c537-7190-bcd1-15323b43de4e/?app=j6dn76"
+      },
+      {
+       "tienda": "Humble Store",
+       "precio": 4,
+       "normal": 19.99,
+       "rebaja": 80,
+       "moneda": "USD",
+       "url": "https://itad.link/018d9386-2d9f-719c-bf60-3ffcf7fc91af/?app=j6dn76"
       },
       {
        "tienda": "GameBillet",
@@ -1475,22 +1491,6 @@
        "rebaja": 15,
        "moneda": "USD",
        "url": "https://itad.link/018d9386-2da0-7255-a469-63e372e9d2ea/?app=j6dn76"
-      },
-      {
-       "tienda": "WinGameStore",
-       "precio": 16.99,
-       "normal": 19.99,
-       "rebaja": 15,
-       "moneda": "USD",
-       "url": "https://itad.link/018d9386-2da0-7255-a469-63e3717c898f/?app=j6dn76"
-      },
-      {
-       "tienda": "Zapagames",
-       "precio": 17.17,
-       "normal": 19.99,
-       "rebaja": 14,
-       "moneda": "USD",
-       "url": "https://itad.link/01a08df7-bf04-7219-a263-24f1f87f0cf6/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -1525,8 +1525,8 @@
      "igdb": 422912,
      "nombre": "Batman: Arkham Origins - The Complete Edition",
      "titulo": "The Complete Edition",
-     "fecha": null,
-     "portada": "cod44d",
+     "fecha": "2014-08-21",
+     "portada": "codxje",
      "plataformas": [
       {
        "id": 9,
@@ -1799,15 +1799,15 @@
    "precios": {
     "itad": "https://isthereanydeal.com/search/?q=Batman%3A%20Arkham%20VR",
     "ES": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
-       "tienda": "Steam",
-       "precio": 2.99,
+       "tienda": "GreenManGaming",
+       "precio": 2.52,
        "normal": 19.99,
-       "rebaja": 85,
+       "rebaja": 87,
        "moneda": "EUR",
-       "url": "https://itad.link/018d9386-2da2-7128-ba28-60b0796b5666/?app=j6dn76"
+       "url": "https://itad.link/018d9386-2da2-7128-ba28-60b06cecff38/?app=j6dn76"
       },
       {
        "tienda": "AllYouPlay",
@@ -1818,17 +1818,25 @@
        "url": "https://itad.link/018d9386-2da2-7128-ba28-60b077dbcfd4/?app=j6dn76"
       },
       {
+       "tienda": "Humble Store",
+       "precio": 3,
+       "normal": 19.99,
+       "rebaja": 85,
+       "moneda": "EUR",
+       "url": "https://itad.link/018d9386-2da2-7128-ba28-60b06db60b10/?app=j6dn76"
+      },
+      {
        "tienda": "GamesPlanet UK",
        "precio": 16.13,
-       "normal": 17.93,
+       "normal": 17.92,
        "rebaja": 10,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-2da2-7128-ba28-60b06a4602d3/?app=j6dn76"
       },
       {
        "tienda": "GamesPlanet US",
-       "precio": 16.56,
-       "normal": 18.4,
+       "precio": 16.74,
+       "normal": 18.61,
        "rebaja": 10,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-2da2-7128-ba28-60b06bcb98b2/?app=j6dn76"
@@ -1840,14 +1848,6 @@
        "rebaja": 15,
        "moneda": "EUR",
        "url": "https://itad.link/01a08df7-c214-73bb-a13e-e75b89bc4293/?app=j6dn76"
-      },
-      {
-       "tienda": "Gamesload",
-       "precio": 16.99,
-       "normal": 19.99,
-       "rebaja": 15,
-       "moneda": "EUR",
-       "url": "https://itad.link/018d9386-2da2-7128-ba28-60b07689b371/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -1856,15 +1856,15 @@
      }
     },
     "US": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
-       "tienda": "Steam",
-       "precio": 2.99,
+       "tienda": "GreenManGaming",
+       "precio": 2.49,
        "normal": 19.99,
-       "rebaja": 85,
+       "rebaja": 88,
        "moneda": "USD",
-       "url": "https://itad.link/018d9386-2da2-7128-ba28-60b0796b5666/?app=j6dn76"
+       "url": "https://itad.link/018d9386-2da2-7128-ba28-60b06cecff38/?app=j6dn76"
       },
       {
        "tienda": "AllYouPlay",
@@ -1873,6 +1873,14 @@
        "rebaja": 85,
        "moneda": "USD",
        "url": "https://itad.link/018d9386-2da2-7128-ba28-60b077dbcfd4/?app=j6dn76"
+      },
+      {
+       "tienda": "Humble Store",
+       "precio": 3,
+       "normal": 19.99,
+       "rebaja": 85,
+       "moneda": "USD",
+       "url": "https://itad.link/018d9386-2da2-7128-ba28-60b06db60b10/?app=j6dn76"
       },
       {
        "tienda": "GameBillet",
@@ -1897,14 +1905,6 @@
        "rebaja": 14,
        "moneda": "USD",
        "url": "https://itad.link/01a08df7-c214-73bb-a13e-e75b89bc4293/?app=j6dn76"
-      },
-      {
-       "tienda": "GamesPlanet UK",
-       "precio": 17.53,
-       "normal": 19.48,
-       "rebaja": 10,
-       "moneda": "USD",
-       "url": "https://itad.link/018d9386-2da2-7128-ba28-60b06a4602d3/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -2999,11 +2999,11 @@
    "portada": "co2hfo",
    "capturas": [
     "ydijue2komq6den4owd6",
+    "jqn7b1tsj4nf6pdfbr0x",
     "zxhwth3gxcbfi2g77dgp",
     "fvptmg2breuawx5knuc6",
-    "jqn7b1tsj4nf6pdfbr0x",
-    "gjplnvaaldozsp6pp5mu",
     "i80bptb3v5jqc0pf2tuc",
+    "gjplnvaaldozsp6pp5mu",
     "wirdgkzxfrxhveiqaktl"
    ],
    "fondo": "ydijue2komq6den4owd6",
@@ -3021,7 +3021,7 @@
     "WB Games"
    ],
    "nota": 73,
-   "votos": 14,
+   "votos": 15,
    "notaCritica": 78,
    "generos": [
     "Platform",
@@ -3201,8 +3201,24 @@
    "precios": {
     "itad": "https://isthereanydeal.com/search/?q=Batman%3A%20The%20Enemy%20Within",
     "ES": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
+      {
+       "tienda": "Fanatical",
+       "precio": 5.09,
+       "normal": 14.99,
+       "rebaja": 66,
+       "moneda": "EUR",
+       "url": "https://itad.link/018d9386-2da3-7121-b021-5d2867c936ae/?app=j6dn76"
+      },
+      {
+       "tienda": "Playsum",
+       "precio": 5.64,
+       "normal": 14.99,
+       "rebaja": 62,
+       "moneda": "EUR",
+       "url": "https://itad.link/0198aa08-8ab8-7245-b65c-1f92cae23e9d/?app=j6dn76"
+      },
       {
        "tienda": "AllYouPlay",
        "precio": 5.99,
@@ -3220,36 +3236,20 @@
        "url": "https://itad.link/018d9587-27d7-72ae-af56-7aed27545717/?app=j6dn76"
       },
       {
-       "tienda": "Playsum",
-       "precio": 6,
+       "tienda": "Gamesporium",
+       "precio": 5.99,
        "normal": 14.99,
        "rebaja": 60,
        "moneda": "EUR",
-       "url": "https://itad.link/0198aa08-8ab8-7245-b65c-1f92cae23e9d/?app=j6dn76"
+       "url": "https://itad.link/01a14029-0a51-7204-95b8-c707dda3d622/?app=j6dn76"
       },
       {
-       "tienda": "Zapagames",
-       "precio": 11.65,
+       "tienda": "GOG",
+       "precio": 5.99,
        "normal": 14.99,
-       "rebaja": 22,
+       "rebaja": 60,
        "moneda": "EUR",
-       "url": "https://itad.link/01a08df7-e1b0-734b-9f04-b6be298207bd/?app=j6dn76"
-      },
-      {
-       "tienda": "GamesPlanet US",
-       "precio": 12.42,
-       "normal": 13.8,
-       "rebaja": 10,
-       "moneda": "EUR",
-       "url": "https://itad.link/018d9386-2da3-7121-b021-5d2861f2db86/?app=j6dn76"
-      },
-      {
-       "tienda": "GamesPlanet UK",
-       "precio": 12.91,
-       "normal": 14.34,
-       "rebaja": 10,
-       "moneda": "EUR",
-       "url": "https://itad.link/018d9386-2da3-7121-b021-5d286154f60d/?app=j6dn76"
+       "url": "https://itad.link/018d9386-2da3-7121-b021-5d285d52ecab/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -3258,8 +3258,24 @@
      }
     },
     "US": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
+      {
+       "tienda": "Fanatical",
+       "precio": 5.09,
+       "normal": 14.99,
+       "rebaja": 66,
+       "moneda": "USD",
+       "url": "https://itad.link/018d9386-2da3-7121-b021-5d2867c936ae/?app=j6dn76"
+      },
+      {
+       "tienda": "Playsum",
+       "precio": 5.64,
+       "normal": 14.99,
+       "rebaja": 62,
+       "moneda": "USD",
+       "url": "https://itad.link/0198aa08-8ab8-7245-b65c-1f92cae23e9d/?app=j6dn76"
+      },
       {
        "tienda": "AllYouPlay",
        "precio": 5.99,
@@ -3277,36 +3293,20 @@
        "url": "https://itad.link/018d9587-27d7-72ae-af56-7aed27545717/?app=j6dn76"
       },
       {
-       "tienda": "Playsum",
-       "precio": 6,
+       "tienda": "Gamesporium",
+       "precio": 5.99,
        "normal": 14.99,
        "rebaja": 60,
        "moneda": "USD",
-       "url": "https://itad.link/0198aa08-8ab8-7245-b65c-1f92cae23e9d/?app=j6dn76"
+       "url": "https://itad.link/01a14029-0a51-7204-95b8-c707dda3d622/?app=j6dn76"
       },
       {
-       "tienda": "GameBillet",
-       "precio": 12.59,
+       "tienda": "GOG",
+       "precio": 5.99,
        "normal": 14.99,
-       "rebaja": 16,
+       "rebaja": 60,
        "moneda": "USD",
-       "url": "https://itad.link/018d9386-2da3-7121-b021-5d286c0f8f5e/?app=j6dn76"
-      },
-      {
-       "tienda": "GamesPlanet US",
-       "precio": 13.49,
-       "normal": 14.99,
-       "rebaja": 10,
-       "moneda": "USD",
-       "url": "https://itad.link/018d9386-2da3-7121-b021-5d2861f2db86/?app=j6dn76"
-      },
-      {
-       "tienda": "Fanatical",
-       "precio": 13.49,
-       "normal": 14.99,
-       "rebaja": 10,
-       "moneda": "USD",
-       "url": "https://itad.link/018d9386-2da3-7121-b021-5d2867c936ae/?app=j6dn76"
+       "url": "https://itad.link/018d9386-2da3-7121-b021-5d285d52ecab/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -3408,7 +3408,7 @@
    "precios": {
     "itad": "https://isthereanydeal.com/search/?q=Batman%3A%20The%20Telltale%20Series",
     "ES": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
        "tienda": "AllYouPlay",
@@ -3417,6 +3417,22 @@
        "rebaja": 60,
        "moneda": "EUR",
        "url": "https://itad.link/019a9fe2-baf6-725e-ad67-4f9681bdf1f8/?app=j6dn76"
+      },
+      {
+       "tienda": "GOG",
+       "precio": 5.99,
+       "normal": 14.99,
+       "rebaja": 60,
+       "moneda": "EUR",
+       "url": "https://itad.link/018d9386-2da3-7121-b021-5d2878e791db/?app=j6dn76"
+      },
+      {
+       "tienda": "Fanatical",
+       "precio": 6.29,
+       "normal": 14.99,
+       "rebaja": 58,
+       "moneda": "EUR",
+       "url": "https://itad.link/018d9386-2da3-7121-b021-5d2883a50eb5/?app=j6dn76"
       },
       {
        "tienda": "Playsum",
@@ -3427,36 +3443,20 @@
        "url": "https://itad.link/0198aa08-8aba-7203-a3ce-b46df430bd12/?app=j6dn76"
       },
       {
-       "tienda": "IndieGala Store",
-       "precio": 7.49,
-       "normal": 14.99,
-       "rebaja": 50,
-       "moneda": "EUR",
-       "url": "https://itad.link/018d9586-c779-71de-8866-a07c53e1878b/?app=j6dn76"
-      },
-      {
        "tienda": "Zapagames",
-       "precio": 11.65,
+       "precio": 6.65,
        "normal": 14.99,
-       "rebaja": 22,
+       "rebaja": 56,
        "moneda": "EUR",
        "url": "https://itad.link/01a08df7-e1ac-7333-acc2-d14b30dc7143/?app=j6dn76"
       },
       {
-       "tienda": "GamesPlanet US",
-       "precio": 12.42,
-       "normal": 13.8,
-       "rebaja": 10,
+       "tienda": "WinGameStore",
+       "precio": 6.69,
+       "normal": 13.95,
+       "rebaja": 52,
        "moneda": "EUR",
-       "url": "https://itad.link/018d9386-2da3-7121-b021-5d287fe921d8/?app=j6dn76"
-      },
-      {
-       "tienda": "Fanatical",
-       "precio": 12.44,
-       "normal": 14.99,
-       "rebaja": 17,
-       "moneda": "EUR",
-       "url": "https://itad.link/018d9386-2da3-7121-b021-5d2883a50eb5/?app=j6dn76"
+       "url": "https://itad.link/018d9386-2da3-7121-b021-5d287cbdd290/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -3465,8 +3465,16 @@
      }
     },
     "US": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
+      {
+       "tienda": "GameBillet",
+       "precio": 5.95,
+       "normal": 14.99,
+       "rebaja": 60,
+       "moneda": "USD",
+       "url": "https://itad.link/019adeeb-996b-708b-b85e-18df53b0e88d/?app=j6dn76"
+      },
       {
        "tienda": "AllYouPlay",
        "precio": 5.99,
@@ -3476,44 +3484,36 @@
        "url": "https://itad.link/019a9fe2-baf6-725e-ad67-4f9681bdf1f8/?app=j6dn76"
       },
       {
-       "tienda": "Playsum",
-       "precio": 6.6,
+       "tienda": "GOG",
+       "precio": 5.99,
        "normal": 14.99,
-       "rebaja": 56,
+       "rebaja": 60,
+       "moneda": "USD",
+       "url": "https://itad.link/018d9386-2da3-7121-b021-5d2878e791db/?app=j6dn76"
+      },
+      {
+       "tienda": "Playsum",
+       "precio": 5.99,
+       "normal": 14.99,
+       "rebaja": 60,
        "moneda": "USD",
        "url": "https://itad.link/0198aa08-8aba-7203-a3ce-b46df430bd12/?app=j6dn76"
       },
       {
-       "tienda": "IndieGala Store",
-       "precio": 7.49,
-       "normal": 14.99,
-       "rebaja": 50,
-       "moneda": "USD",
-       "url": "https://itad.link/018d9586-c779-71de-8866-a07c53e1878b/?app=j6dn76"
-      },
-      {
        "tienda": "Fanatical",
-       "precio": 12.44,
+       "precio": 6.29,
        "normal": 14.99,
-       "rebaja": 17,
+       "rebaja": 58,
        "moneda": "USD",
        "url": "https://itad.link/018d9386-2da3-7121-b021-5d2883a50eb5/?app=j6dn76"
       },
       {
-       "tienda": "GameBillet",
-       "precio": 12.59,
+       "tienda": "Newegg",
+       "precio": 6.99,
        "normal": 14.99,
-       "rebaja": 16,
+       "rebaja": 53,
        "moneda": "USD",
-       "url": "https://itad.link/019adeeb-996b-708b-b85e-18df53b0e88d/?app=j6dn76"
-      },
-      {
-       "tienda": "GamesPlanet US",
-       "precio": 13.49,
-       "normal": 14.99,
-       "rebaja": 10,
-       "moneda": "USD",
-       "url": "https://itad.link/018d9386-2da3-7121-b021-5d287fe921d8/?app=j6dn76"
+       "url": "https://itad.link/019ae2a7-c0af-71e4-a8f0-83084d62fc84/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -4485,7 +4485,7 @@
    "precios": {
     "itad": "https://isthereanydeal.com/search/?q=Constantine",
     "ES": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
        "tienda": "Steam",
@@ -4499,7 +4499,7 @@
      "minimoHistorico": null
     },
     "US": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
        "tienda": "Steam",
@@ -5183,7 +5183,7 @@
    "precios": {
     "itad": "https://isthereanydeal.com/search/?q=DC%20Universe%20Online",
     "ES": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
        "tienda": "Steam",
@@ -5197,7 +5197,7 @@
      "minimoHistorico": null
     },
     "US": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
        "tienda": "Steam",
@@ -5892,15 +5892,23 @@
    "precios": {
     "itad": "https://isthereanydeal.com/search/?q=Gotham%20Knights",
     "ES": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
-       "tienda": "Steam",
+       "tienda": "GreenManGaming",
+       "precio": 7.56,
+       "normal": 59.99,
+       "rebaja": 87,
+       "moneda": "EUR",
+       "url": "https://itad.link/018d9386-6e1b-70df-9b6f-6cabe474342e/?app=j6dn76"
+      },
+      {
+       "tienda": "Epic Game Store",
        "precio": 8.99,
        "normal": 59.99,
        "rebaja": 85,
        "moneda": "EUR",
-       "url": "https://itad.link/018d9386-6e1b-70df-9b6f-6cabf42c0728/?app=j6dn76"
+       "url": "https://itad.link/018d959d-6421-7102-98ca-dc4b67056093/?app=j6dn76"
       },
       {
        "tienda": "AllYouPlay",
@@ -5912,16 +5920,16 @@
       },
       {
        "tienda": "WinGameStore",
-       "precio": 49.7,
-       "normal": 55.23,
+       "precio": 50.25,
+       "normal": 55.84,
        "rebaja": 10,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-6e1b-70df-9b6f-6cabeb555f0d/?app=j6dn76"
       },
       {
        "tienda": "GamesPlanet US",
-       "precio": 49.7,
-       "normal": 55.23,
+       "precio": 50.25,
+       "normal": 55.84,
        "rebaja": 10,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-6e1b-70df-9b6f-6cabe4012922/?app=j6dn76"
@@ -5933,14 +5941,6 @@
        "rebaja": 12,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-6e1b-70df-9b6f-6cabe9429f5f/?app=j6dn76"
-      },
-      {
-       "tienda": "GamesPlanet UK",
-       "precio": 53.81,
-       "normal": 59.79,
-       "rebaja": 10,
-       "moneda": "EUR",
-       "url": "https://itad.link/018d9386-6e1b-70df-9b6f-6cabe2502753/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -5949,15 +5949,23 @@
      }
     },
     "US": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
-       "tienda": "Steam",
+       "tienda": "GreenManGaming",
+       "precio": 7.47,
+       "normal": 59.99,
+       "rebaja": 88,
+       "moneda": "USD",
+       "url": "https://itad.link/018d9386-6e1b-70df-9b6f-6cabe474342e/?app=j6dn76"
+      },
+      {
+       "tienda": "Epic Game Store",
        "precio": 8.99,
        "normal": 59.99,
        "rebaja": 85,
        "moneda": "USD",
-       "url": "https://itad.link/018d9386-6e1b-70df-9b6f-6cabf42c0728/?app=j6dn76"
+       "url": "https://itad.link/018d959d-6421-7102-98ca-dc4b67056093/?app=j6dn76"
       },
       {
        "tienda": "AllYouPlay",
@@ -5990,14 +5998,6 @@
        "rebaja": 10,
        "moneda": "USD",
        "url": "https://itad.link/018d9386-6e1b-70df-9b6f-6cabeb555f0d/?app=j6dn76"
-      },
-      {
-       "tienda": "GamesPlanet US",
-       "precio": 53.99,
-       "normal": 59.99,
-       "rebaja": 10,
-       "moneda": "USD",
-       "url": "https://itad.link/018d9386-6e1b-70df-9b6f-6cabe4012922/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -6326,7 +6326,7 @@
     "Universal Interactive Studios"
    ],
    "nota": 59,
-   "votos": 51,
+   "votos": 53,
    "notaCritica": 53,
    "generos": [
     "Adventure"
@@ -6376,8 +6376,8 @@
    "edicion": [
     "Sierra Entertainment"
    ],
-   "nota": 81,
-   "votos": 29,
+   "nota": 80,
+   "votos": 30,
    "notaCritica": 86,
    "generos": [
     "Hack and slash/Beat 'em up"
@@ -6481,15 +6481,15 @@
    "precios": {
     "itad": "https://isthereanydeal.com/search/?q=Injustice%202",
     "ES": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
-       "tienda": "Steam",
-       "precio": 4.99,
+       "tienda": "GreenManGaming",
+       "precio": 4.2,
        "normal": 49.99,
-       "rebaja": 90,
+       "rebaja": 92,
        "moneda": "EUR",
-       "url": "https://itad.link/018d9386-7e2f-73d5-8de1-305ee6550f6b/?app=j6dn76"
+       "url": "https://itad.link/018d9386-7e2e-7387-9712-713fc6d6ff2d/?app=j6dn76"
       },
       {
        "tienda": "AllYouPlay",
@@ -6498,6 +6498,14 @@
        "rebaja": 90,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-7e30-7330-bc31-72a61af3d5d6/?app=j6dn76"
+      },
+      {
+       "tienda": "Humble Store",
+       "precio": 5,
+       "normal": 49.99,
+       "rebaja": 90,
+       "moneda": "EUR",
+       "url": "https://itad.link/018d9386-7e2e-7387-9712-713fc79c2a10/?app=j6dn76"
       },
       {
        "tienda": "Gamesload",
@@ -6517,19 +6525,11 @@
       },
       {
        "tienda": "WinGameStore",
-       "precio": 46.02,
-       "normal": 46.02,
+       "precio": 46.53,
+       "normal": 46.53,
        "rebaja": 0,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-7e2f-73d5-8de1-305ee7754106/?app=j6dn76"
-      },
-      {
-       "tienda": "GameBillet",
-       "precio": 46.99,
-       "normal": 49.99,
-       "rebaja": 6,
-       "moneda": "EUR",
-       "url": "https://itad.link/018d9386-7e2f-73d5-8de1-305eef27c5e0/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -6538,8 +6538,16 @@
      }
     },
     "US": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
+      {
+       "tienda": "GreenManGaming",
+       "precio": 4.15,
+       "normal": 49.99,
+       "rebaja": 92,
+       "moneda": "USD",
+       "url": "https://itad.link/018d9386-7e2e-7387-9712-713fc6d6ff2d/?app=j6dn76"
+      },
       {
        "tienda": "Newegg",
        "precio": 4.99,
@@ -6549,20 +6557,20 @@
        "url": "https://itad.link/018d9386-7e2f-73d5-8de1-305eea741057/?app=j6dn76"
       },
       {
-       "tienda": "Steam",
-       "precio": 4.99,
-       "normal": 49.99,
-       "rebaja": 90,
-       "moneda": "USD",
-       "url": "https://itad.link/018d9386-7e2f-73d5-8de1-305ee6550f6b/?app=j6dn76"
-      },
-      {
        "tienda": "AllYouPlay",
        "precio": 5,
        "normal": 49.99,
        "rebaja": 90,
        "moneda": "USD",
        "url": "https://itad.link/018d9386-7e30-7330-bc31-72a61af3d5d6/?app=j6dn76"
+      },
+      {
+       "tienda": "Humble Store",
+       "precio": 5,
+       "normal": 49.99,
+       "rebaja": 90,
+       "moneda": "USD",
+       "url": "https://itad.link/018d9386-7e2e-7387-9712-713fc79c2a10/?app=j6dn76"
       },
       {
        "tienda": "GameBillet",
@@ -6579,14 +6587,6 @@
        "rebaja": 15,
        "moneda": "USD",
        "url": "https://itad.link/018d9386-7e2f-73d5-8de1-305ee93fd40b/?app=j6dn76"
-      },
-      {
-       "tienda": "Zapagames",
-       "precio": 43.69,
-       "normal": 49.99,
-       "rebaja": 13,
-       "moneda": "USD",
-       "url": "https://itad.link/01a08df7-c263-72c8-ae6c-c8b786c3f3e9/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -6770,7 +6770,7 @@
     "WB Games"
    ],
    "nota": 76,
-   "votos": 363,
+   "votos": 364,
    "notaCritica": 80,
    "generos": [
     "Fighting",
@@ -6784,15 +6784,15 @@
    "precios": {
     "itad": "https://isthereanydeal.com/search/?q=Injustice%3A%20Gods%20Among%20Us",
     "ES": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
-       "tienda": "Steam",
-       "precio": 2.99,
+       "tienda": "GreenManGaming",
+       "precio": 2.52,
        "normal": 19.99,
-       "rebaja": 85,
+       "rebaja": 87,
        "moneda": "EUR",
-       "url": "https://itad.link/018d9386-7e2e-7387-9712-713fae564334/?app=j6dn76"
+       "url": "https://itad.link/018d9386-7e2e-7387-9712-713fa4f463f4/?app=j6dn76"
       },
       {
        "tienda": "AllYouPlay",
@@ -6801,6 +6801,14 @@
        "rebaja": 85,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-7e2e-7387-9712-713fb33b72aa/?app=j6dn76"
+      },
+      {
+       "tienda": "Humble Store",
+       "precio": 3,
+       "normal": 19.99,
+       "rebaja": 85,
+       "moneda": "EUR",
+       "url": "https://itad.link/018d9386-7e2e-7387-9712-713fa58c00b4/?app=j6dn76"
       },
       {
        "tienda": "Zapagames",
@@ -6820,19 +6828,11 @@
       },
       {
        "tienda": "WinGameStore",
-       "precio": 18.4,
-       "normal": 18.4,
+       "precio": 18.61,
+       "normal": 18.61,
        "rebaja": 0,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-7e2e-7387-9712-713fb152ff10/?app=j6dn76"
-      },
-      {
-       "tienda": "GameBillet",
-       "precio": 18.79,
-       "normal": 19.99,
-       "rebaja": 6,
-       "moneda": "EUR",
-       "url": "https://itad.link/018d9386-7e2e-7387-9712-713fba0fce8a/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -6841,15 +6841,15 @@
      }
     },
     "US": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
-       "tienda": "Steam",
-       "precio": 2.99,
+       "tienda": "GreenManGaming",
+       "precio": 2.49,
        "normal": 19.99,
-       "rebaja": 85,
+       "rebaja": 88,
        "moneda": "USD",
-       "url": "https://itad.link/018d9386-7e2e-7387-9712-713faeda6866/?app=j6dn76"
+       "url": "https://itad.link/018d9386-7e2e-7387-9712-713fa4f463f4/?app=j6dn76"
       },
       {
        "tienda": "AllYouPlay",
@@ -6858,6 +6858,14 @@
        "rebaja": 85,
        "moneda": "USD",
        "url": "https://itad.link/018d9386-7e2e-7387-9712-713fb33b72aa/?app=j6dn76"
+      },
+      {
+       "tienda": "Humble Store",
+       "precio": 3,
+       "normal": 19.99,
+       "rebaja": 85,
+       "moneda": "USD",
+       "url": "https://itad.link/018d9386-7e2e-7387-9712-713fa58c00b4/?app=j6dn76"
       },
       {
        "tienda": "GameBillet",
@@ -6882,14 +6890,6 @@
        "rebaja": 14,
        "moneda": "USD",
        "url": "https://itad.link/01a08df7-bf07-7177-aab8-000e32eb9a87/?app=j6dn76"
-      },
-      {
-       "tienda": "Fanatical",
-       "precio": 19.19,
-       "normal": 19.99,
-       "rebaja": 4,
-       "moneda": "USD",
-       "url": "https://itad.link/018d9386-7e2e-7387-9712-713fb5bd809a/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -7902,7 +7902,7 @@
    "precios": {
     "itad": "https://isthereanydeal.com/search/?q=LEGO%20Batman%202%3A%20DC%20Super%20Heroes",
     "ES": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
        "tienda": "Muve",
@@ -7913,12 +7913,28 @@
        "url": "https://itad.link/019ff64c-85f1-7182-aab6-5bec688855c1/?app=j6dn76"
       },
       {
-       "tienda": "Steam",
+       "tienda": "GreenManGaming",
+       "precio": 3.36,
+       "normal": 19.99,
+       "rebaja": 83,
+       "moneda": "EUR",
+       "url": "https://itad.link/018d9386-8b2e-73ef-b6b1-de7e5007a510/?app=j6dn76"
+      },
+      {
+       "tienda": "Epic Game Store",
        "precio": 3.99,
        "normal": 19.99,
        "rebaja": 80,
        "moneda": "EUR",
-       "url": "https://itad.link/018d9386-8b2d-7230-895b-b9409eaffc8b/?app=j6dn76"
+       "url": "https://itad.link/018d959f-81cb-7314-a2e5-fcf542f5d98e/?app=j6dn76"
+      },
+      {
+       "tienda": "GOG",
+       "precio": 3.99,
+       "normal": 19.99,
+       "rebaja": 80,
+       "moneda": "EUR",
+       "url": "https://itad.link/018d9386-8b2e-73ef-b6b1-de7e4fd6ca65/?app=j6dn76"
       },
       {
        "tienda": "AllYouPlay",
@@ -7929,28 +7945,12 @@
        "url": "https://itad.link/018d9386-8b2d-7230-895b-b940a4e0bef6/?app=j6dn76"
       },
       {
-       "tienda": "WinGameStore",
-       "precio": 15.36,
-       "normal": 18.4,
-       "rebaja": 17,
+       "tienda": "Humble Store",
+       "precio": 4,
+       "normal": 19.99,
+       "rebaja": 80,
        "moneda": "EUR",
-       "url": "https://itad.link/018d9386-8b2e-73ef-b6b1-de7e5ec9b7db/?app=j6dn76"
-      },
-      {
-       "tienda": "GamesPlanet UK",
-       "precio": 16.13,
-       "normal": 17.93,
-       "rebaja": 10,
-       "moneda": "EUR",
-       "url": "https://itad.link/018d9386-8b2e-73ef-b6b1-de7e459c6333/?app=j6dn76"
-      },
-      {
-       "tienda": "GamesPlanet US",
-       "precio": 16.56,
-       "normal": 18.4,
-       "rebaja": 10,
-       "moneda": "EUR",
-       "url": "https://itad.link/018d9386-8b2e-73ef-b6b1-de7e48d605f4/?app=j6dn76"
+       "url": "https://itad.link/018d9386-8b2e-73ef-b6b1-de7e50f1f5c5/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -7959,15 +7959,31 @@
      }
     },
     "US": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
-       "tienda": "Steam",
+       "tienda": "GreenManGaming",
+       "precio": 3.32,
+       "normal": 19.99,
+       "rebaja": 83,
+       "moneda": "USD",
+       "url": "https://itad.link/018d9386-8b2e-73ef-b6b1-de7e5007a510/?app=j6dn76"
+      },
+      {
+       "tienda": "Epic Game Store",
        "precio": 3.99,
        "normal": 19.99,
        "rebaja": 80,
        "moneda": "USD",
-       "url": "https://itad.link/018d9386-8b2d-7230-895b-b9409eaffc8b/?app=j6dn76"
+       "url": "https://itad.link/018d959f-81cb-7314-a2e5-fcf542f5d98e/?app=j6dn76"
+      },
+      {
+       "tienda": "GOG",
+       "precio": 3.99,
+       "normal": 19.99,
+       "rebaja": 80,
+       "moneda": "USD",
+       "url": "https://itad.link/018d9386-8b2e-73ef-b6b1-de7e4fd6ca65/?app=j6dn76"
       },
       {
        "tienda": "AllYouPlay",
@@ -7978,36 +7994,20 @@
        "url": "https://itad.link/018d9386-8b2d-7230-895b-b940a4e0bef6/?app=j6dn76"
       },
       {
-       "tienda": "GameBillet",
-       "precio": 16.54,
+       "tienda": "Humble Store",
+       "precio": 4,
        "normal": 19.99,
-       "rebaja": 17,
+       "rebaja": 80,
        "moneda": "USD",
-       "url": "https://itad.link/018d9386-8b2d-7230-895b-b940a3ee602f/?app=j6dn76"
+       "url": "https://itad.link/018d9386-8b2e-73ef-b6b1-de7e50f1f5c5/?app=j6dn76"
       },
       {
        "tienda": "WinGameStore",
-       "precio": 16.69,
+       "precio": 15.79,
        "normal": 19.99,
-       "rebaja": 17,
+       "rebaja": 21,
        "moneda": "USD",
        "url": "https://itad.link/018d9386-8b2e-73ef-b6b1-de7e5ec9b7db/?app=j6dn76"
-      },
-      {
-       "tienda": "Gamesload",
-       "precio": 16.99,
-       "normal": 19.99,
-       "rebaja": 15,
-       "moneda": "USD",
-       "url": "https://itad.link/018d9386-8b2e-73ef-b6b1-de7e5f11be36/?app=j6dn76"
-      },
-      {
-       "tienda": "Zapagames",
-       "precio": 17.17,
-       "normal": 19.99,
-       "rebaja": 14,
-       "moneda": "USD",
-       "url": "https://itad.link/01a08df7-befc-734f-afe4-886f940c5568/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -8147,15 +8147,23 @@
    "precios": {
     "itad": "https://isthereanydeal.com/search/?q=LEGO%20Batman%203%3A%20Beyond%20Gotham",
     "ES": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
-       "tienda": "Steam",
+       "tienda": "GreenManGaming",
+       "precio": 4.2,
+       "normal": 19.99,
+       "rebaja": 79,
+       "moneda": "EUR",
+       "url": "https://itad.link/018d9386-8b2f-733b-8d60-103d97009994/?app=j6dn76"
+      },
+      {
+       "tienda": "Epic Game Store",
        "precio": 4.99,
        "normal": 19.99,
        "rebaja": 75,
        "moneda": "EUR",
-       "url": "https://itad.link/018d9386-8b2f-733b-8d60-103da76960d1/?app=j6dn76"
+       "url": "https://itad.link/018d959f-81c5-736a-9804-1796ac31a470/?app=j6dn76"
       },
       {
        "tienda": "AllYouPlay",
@@ -8166,36 +8174,28 @@
        "url": "https://itad.link/018d9386-8b2f-733b-8d60-103da5845763/?app=j6dn76"
       },
       {
+       "tienda": "Humble Store",
+       "precio": 5,
+       "normal": 19.99,
+       "rebaja": 75,
+       "moneda": "EUR",
+       "url": "https://itad.link/018d9386-8b2f-733b-8d60-103d97987bdb/?app=j6dn76"
+      },
+      {
+       "tienda": "GOG",
+       "precio": 7.49,
+       "normal": 29.99,
+       "rebaja": 75,
+       "moneda": "EUR",
+       "url": "https://itad.link/018d9386-8b2f-733b-8d60-103da6561ca8/?app=j6dn76"
+      },
+      {
        "tienda": "GamesPlanet US",
-       "precio": 16.56,
-       "normal": 18.4,
+       "precio": 16.74,
+       "normal": 18.61,
        "rebaja": 10,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-8b2f-733b-8d60-103d93001cea/?app=j6dn76"
-      },
-      {
-       "tienda": "Zapagames",
-       "precio": 16.93,
-       "normal": 19.99,
-       "rebaja": 15,
-       "moneda": "EUR",
-       "url": "https://itad.link/01a08df7-bf12-713f-bd87-f35dd01defe5/?app=j6dn76"
-      },
-      {
-       "tienda": "WinGameStore",
-       "precio": 18.4,
-       "normal": 18.4,
-       "rebaja": 0,
-       "moneda": "EUR",
-       "url": "https://itad.link/018d9386-8b2f-733b-8d60-103da3dd964f/?app=j6dn76"
-      },
-      {
-       "tienda": "GameBillet",
-       "precio": 18.79,
-       "normal": 19.99,
-       "rebaja": 6,
-       "moneda": "EUR",
-       "url": "https://itad.link/018d9386-8b2f-733b-8d60-103dac9da4fd/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -8204,15 +8204,31 @@
      }
     },
     "US": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
-       "tienda": "Steam",
+       "tienda": "GreenManGaming",
+       "precio": 4.15,
+       "normal": 19.99,
+       "rebaja": 79,
+       "moneda": "USD",
+       "url": "https://itad.link/018d9386-8b2f-733b-8d60-103d97009994/?app=j6dn76"
+      },
+      {
+       "tienda": "Epic Game Store",
        "precio": 4.99,
        "normal": 19.99,
        "rebaja": 75,
        "moneda": "USD",
-       "url": "https://itad.link/018d9386-8b2f-733b-8d60-103da76960d1/?app=j6dn76"
+       "url": "https://itad.link/018d959f-81c5-736a-9804-1796ac31a470/?app=j6dn76"
+      },
+      {
+       "tienda": "GOG",
+       "precio": 4.99,
+       "normal": 19.99,
+       "rebaja": 75,
+       "moneda": "USD",
+       "url": "https://itad.link/018d9386-8b2f-733b-8d60-103da6561ca8/?app=j6dn76"
       },
       {
        "tienda": "AllYouPlay",
@@ -8223,36 +8239,20 @@
        "url": "https://itad.link/018d9386-8b2f-733b-8d60-103da5845763/?app=j6dn76"
       },
       {
+       "tienda": "Humble Store",
+       "precio": 5,
+       "normal": 19.99,
+       "rebaja": 75,
+       "moneda": "USD",
+       "url": "https://itad.link/018d9386-8b2f-733b-8d60-103d97987bdb/?app=j6dn76"
+      },
+      {
        "tienda": "GameBillet",
        "precio": 16.54,
        "normal": 19.99,
        "rebaja": 17,
        "moneda": "USD",
        "url": "https://itad.link/018d9386-8b2f-733b-8d60-103dabc69263/?app=j6dn76"
-      },
-      {
-       "tienda": "Gamesload",
-       "precio": 16.99,
-       "normal": 19.99,
-       "rebaja": 15,
-       "moneda": "USD",
-       "url": "https://itad.link/018d9386-8b2f-733b-8d60-103da4c6c3f6/?app=j6dn76"
-      },
-      {
-       "tienda": "Zapagames",
-       "precio": 17.17,
-       "normal": 19.99,
-       "rebaja": 14,
-       "moneda": "USD",
-       "url": "https://itad.link/01a08df7-bf12-713f-bd87-f35dd01defe5/?app=j6dn76"
-      },
-      {
-       "tienda": "GamesPlanet US",
-       "precio": 17.99,
-       "normal": 19.99,
-       "rebaja": 10,
-       "moneda": "USD",
-       "url": "https://itad.link/018d9386-8b2f-733b-8d60-103d93001cea/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -8398,8 +8398,24 @@
    "precios": {
     "itad": "https://isthereanydeal.com/search/?q=LEGO%20Batman%3A%20Legacy%20of%20the%20Dark%20Knight",
     "ES": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
+      {
+       "tienda": "GreenManGaming",
+       "precio": 41.15,
+       "normal": 69.99,
+       "rebaja": 41,
+       "moneda": "EUR",
+       "url": "https://itad.link/0198c783-9b76-703e-8d7b-5cbe8b58679d/?app=j6dn76"
+      },
+      {
+       "tienda": "Epic Game Store",
+       "precio": 41.99,
+       "normal": 69.99,
+       "rebaja": 40,
+       "moneda": "EUR",
+       "url": "https://itad.link/019e50cb-419f-73db-a71f-a3dc3f59b880/?app=j6dn76"
+      },
       {
        "tienda": "AllYouPlay",
        "precio": 48.99,
@@ -8409,33 +8425,17 @@
        "url": "https://itad.link/019c7056-8f47-7080-a26c-7ff47b2673b0/?app=j6dn76"
       },
       {
-       "tienda": "Steam",
-       "precio": 48.99,
-       "normal": 69.99,
-       "rebaja": 30,
-       "moneda": "EUR",
-       "url": "https://itad.link/019e50b0-49e9-7090-bf8d-2f95f80b90f3/?app=j6dn76"
-      },
-      {
        "tienda": "GamesPlanet US",
-       "precio": 57.99,
-       "normal": 64.43,
+       "precio": 58.63,
+       "normal": 65.14,
        "rebaja": 10,
        "moneda": "EUR",
        "url": "https://itad.link/019d1591-c2de-72fc-8aaf-ef33614fbee2/?app=j6dn76"
       },
       {
-       "tienda": "GreenManGaming",
-       "precio": 58.79,
-       "normal": 69.99,
-       "rebaja": 16,
-       "moneda": "EUR",
-       "url": "https://itad.link/0198c783-9b76-703e-8d7b-5cbe8b58679d/?app=j6dn76"
-      },
-      {
        "tienda": "WinGameStore",
-       "precio": 60.75,
-       "normal": 64.43,
+       "precio": 61.42,
+       "normal": 65.14,
        "rebaja": 6,
        "moneda": "EUR",
        "url": "https://itad.link/019bfbad-8a13-72ed-b3b9-36956287f3eb/?app=j6dn76"
@@ -8450,13 +8450,29 @@
       }
      ],
      "minimoHistorico": {
-      "precio": 39.77,
+      "precio": 35.89,
       "moneda": "EUR"
      }
     },
     "US": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
+      {
+       "tienda": "GreenManGaming",
+       "precio": 40.66,
+       "normal": 69.99,
+       "rebaja": 42,
+       "moneda": "USD",
+       "url": "https://itad.link/0198c783-9b76-703e-8d7b-5cbe8b58679d/?app=j6dn76"
+      },
+      {
+       "tienda": "Epic Game Store",
+       "precio": 41.99,
+       "normal": 69.99,
+       "rebaja": 40,
+       "moneda": "USD",
+       "url": "https://itad.link/019e50cb-419f-73db-a71f-a3dc3f59b880/?app=j6dn76"
+      },
       {
        "tienda": "AllYouPlay",
        "precio": 48.99,
@@ -8466,28 +8482,12 @@
        "url": "https://itad.link/019c7056-8f47-7080-a26c-7ff47b2673b0/?app=j6dn76"
       },
       {
-       "tienda": "Steam",
-       "precio": 48.99,
-       "normal": 69.99,
-       "rebaja": 30,
-       "moneda": "USD",
-       "url": "https://itad.link/019e50b0-49e9-7090-bf8d-2f95f80b90f3/?app=j6dn76"
-      },
-      {
        "tienda": "GameBillet",
        "precio": 58.04,
        "normal": 69.99,
        "rebaja": 17,
        "moneda": "USD",
        "url": "https://itad.link/019c625f-fc36-704a-a9d4-0c5f2169dd19/?app=j6dn76"
-      },
-      {
-       "tienda": "GreenManGaming",
-       "precio": 58.79,
-       "normal": 69.99,
-       "rebaja": 16,
-       "moneda": "USD",
-       "url": "https://itad.link/0198c783-9b76-703e-8d7b-5cbe8b58679d/?app=j6dn76"
       },
       {
        "tienda": "Fanatical",
@@ -8507,7 +8507,7 @@
       }
      ],
      "minimoHistorico": {
-      "precio": 41.6,
+      "precio": 36.65,
       "moneda": "USD"
      }
     }
@@ -8634,7 +8634,7 @@
     "DC Comics"
    ],
    "nota": 75,
-   "votos": 295,
+   "votos": 297,
    "notaCritica": 76,
    "generos": [
     "Platform",
@@ -8651,15 +8651,31 @@
    "precios": {
     "itad": "https://isthereanydeal.com/search/?q=LEGO%20Batman%3A%20The%20Videogame",
     "ES": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
-       "tienda": "Steam",
+       "tienda": "GreenManGaming",
+       "precio": 2.52,
+       "normal": 19.99,
+       "rebaja": 87,
+       "moneda": "EUR",
+       "url": "https://itad.link/018d9386-8b31-72af-a6df-c5ff54d582a3/?app=j6dn76"
+      },
+      {
+       "tienda": "Epic Game Store",
        "precio": 2.99,
        "normal": 19.99,
        "rebaja": 85,
        "moneda": "EUR",
-       "url": "https://itad.link/018d9386-8b31-72af-a6df-c5ff60605f88/?app=j6dn76"
+       "url": "https://itad.link/018d959f-81cf-73a3-a2fd-a62bb7001f52/?app=j6dn76"
+      },
+      {
+       "tienda": "GOG",
+       "precio": 2.99,
+       "normal": 19.99,
+       "rebaja": 85,
+       "moneda": "EUR",
+       "url": "https://itad.link/018d9386-8b31-72af-a6df-c5ff5378f39b/?app=j6dn76"
       },
       {
        "tienda": "AllYouPlay",
@@ -8668,6 +8684,14 @@
        "rebaja": 85,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-8b2d-7230-895b-b940911e6e5e/?app=j6dn76"
+      },
+      {
+       "tienda": "Humble Store",
+       "precio": 3,
+       "normal": 19.99,
+       "rebaja": 85,
+       "moneda": "EUR",
+       "url": "https://itad.link/018d9386-8b31-72af-a6df-c5ff5646f83e/?app=j6dn76"
       },
       {
        "tienda": "Fortuna Digital",
@@ -8676,30 +8700,6 @@
        "rebaja": 0,
        "moneda": "EUR",
        "url": "https://itad.link/019cbeb1-afe6-73d8-83d0-c46aee3dbdd0/?app=j6dn76"
-      },
-      {
-       "tienda": "GamesPlanet UK",
-       "precio": 16.13,
-       "normal": 17.93,
-       "rebaja": 10,
-       "moneda": "EUR",
-       "url": "https://itad.link/018d9386-8b31-72af-a6df-c5ff46f42fea/?app=j6dn76"
-      },
-      {
-       "tienda": "GamesPlanet US",
-       "precio": 16.56,
-       "normal": 18.4,
-       "rebaja": 10,
-       "moneda": "EUR",
-       "url": "https://itad.link/018d9386-8b31-72af-a6df-c5ff49d73609/?app=j6dn76"
-      },
-      {
-       "tienda": "Zapagames",
-       "precio": 16.93,
-       "normal": 19.99,
-       "rebaja": 15,
-       "moneda": "EUR",
-       "url": "https://itad.link/01a08df7-bef0-72e4-a55a-ac5975fa0eb8/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -8708,15 +8708,31 @@
      }
     },
     "US": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
-       "tienda": "Steam",
+       "tienda": "GreenManGaming",
+       "precio": 2.49,
+       "normal": 19.99,
+       "rebaja": 88,
+       "moneda": "USD",
+       "url": "https://itad.link/018d9386-8b31-72af-a6df-c5ff54d582a3/?app=j6dn76"
+      },
+      {
+       "tienda": "Epic Game Store",
        "precio": 2.99,
        "normal": 19.99,
        "rebaja": 85,
        "moneda": "USD",
-       "url": "https://itad.link/018d9386-8b31-72af-a6df-c5ff60605f88/?app=j6dn76"
+       "url": "https://itad.link/018d959f-81cf-73a3-a2fd-a62bb7001f52/?app=j6dn76"
+      },
+      {
+       "tienda": "GOG",
+       "precio": 2.99,
+       "normal": 19.99,
+       "rebaja": 85,
+       "moneda": "USD",
+       "url": "https://itad.link/018d9386-8b31-72af-a6df-c5ff5378f39b/?app=j6dn76"
       },
       {
        "tienda": "AllYouPlay",
@@ -8727,36 +8743,20 @@
        "url": "https://itad.link/018d9386-8b2d-7230-895b-b940911e6e5e/?app=j6dn76"
       },
       {
+       "tienda": "Humble Store",
+       "precio": 3,
+       "normal": 19.99,
+       "rebaja": 85,
+       "moneda": "USD",
+       "url": "https://itad.link/018d9386-8b31-72af-a6df-c5ff5646f83e/?app=j6dn76"
+      },
+      {
        "tienda": "GameBillet",
        "precio": 16.54,
        "normal": 19.99,
        "rebaja": 17,
        "moneda": "USD",
        "url": "https://itad.link/018d9386-8b2d-7230-895b-b9409599c8e2/?app=j6dn76"
-      },
-      {
-       "tienda": "Gamesload",
-       "precio": 16.99,
-       "normal": 19.99,
-       "rebaja": 15,
-       "moneda": "USD",
-       "url": "https://itad.link/018d9386-8b2d-7230-895b-b9409008b8de/?app=j6dn76"
-      },
-      {
-       "tienda": "Zapagames",
-       "precio": 17.17,
-       "normal": 19.99,
-       "rebaja": 14,
-       "moneda": "USD",
-       "url": "https://itad.link/01a08df7-bef0-72e4-a55a-ac5975fa0eb8/?app=j6dn76"
-      },
-      {
-       "tienda": "GamesPlanet UK",
-       "precio": 17.53,
-       "normal": 19.48,
-       "rebaja": 10,
-       "moneda": "USD",
-       "url": "https://itad.link/018d9386-8b31-72af-a6df-c5ff46f42fea/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -8868,15 +8868,23 @@
    "precios": {
     "itad": "https://isthereanydeal.com/search/?q=LEGO%20DC%20Super-Villains",
     "ES": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
-       "tienda": "Steam",
+       "tienda": "GreenManGaming",
+       "precio": 5.04,
+       "normal": 39.99,
+       "rebaja": 87,
+       "moneda": "EUR",
+       "url": "https://itad.link/018d9386-8b33-72b8-91af-e4f44f0216f9/?app=j6dn76"
+      },
+      {
+       "tienda": "GOG",
        "precio": 5.99,
        "normal": 39.99,
        "rebaja": 85,
        "moneda": "EUR",
-       "url": "https://itad.link/018d9386-8b33-72b8-91af-e4f45763e624/?app=j6dn76"
+       "url": "https://itad.link/018d9386-8b33-72b8-91af-e4f45d073e3b/?app=j6dn76"
       },
       {
        "tienda": "AllYouPlay",
@@ -8887,9 +8895,17 @@
        "url": "https://itad.link/018d9386-8b33-72b8-91af-e4f4585403b1/?app=j6dn76"
       },
       {
+       "tienda": "Humble Store",
+       "precio": 6,
+       "normal": 39.99,
+       "rebaja": 85,
+       "moneda": "EUR",
+       "url": "https://itad.link/018d9386-8b33-72b8-91af-e4f44f5b32d2/?app=j6dn76"
+      },
+      {
        "tienda": "GamesPlanet US",
-       "precio": 31.29,
-       "normal": 36.81,
+       "precio": 31.64,
+       "normal": 37.22,
        "rebaja": 15,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-8b33-72b8-91af-e4f44e34b6bc/?app=j6dn76"
@@ -8901,22 +8917,6 @@
        "rebaja": 15,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-8b33-72b8-91af-e4f454d7b77a/?app=j6dn76"
-      },
-      {
-       "tienda": "GamesPlanet DE",
-       "precio": 33.99,
-       "normal": 39.99,
-       "rebaja": 15,
-       "moneda": "EUR",
-       "url": "https://itad.link/018d9386-8b33-72b8-91af-e4f44dd2b7c6/?app=j6dn76"
-      },
-      {
-       "tienda": "GamesPlanet FR",
-       "precio": 33.99,
-       "normal": 39.99,
-       "rebaja": 15,
-       "moneda": "EUR",
-       "url": "https://itad.link/018d9386-8b33-72b8-91af-e4f44de56130/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -8925,15 +8925,23 @@
      }
     },
     "US": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
-       "tienda": "Steam",
+       "tienda": "GreenManGaming",
+       "precio": 4.98,
+       "normal": 39.99,
+       "rebaja": 88,
+       "moneda": "USD",
+       "url": "https://itad.link/018d9386-8b33-72b8-91af-e4f44f0216f9/?app=j6dn76"
+      },
+      {
+       "tienda": "GOG",
        "precio": 5.99,
        "normal": 39.99,
        "rebaja": 85,
        "moneda": "USD",
-       "url": "https://itad.link/018d9386-8b33-72b8-91af-e4f45763e624/?app=j6dn76"
+       "url": "https://itad.link/018d9386-8b33-72b8-91af-e4f45d073e3b/?app=j6dn76"
       },
       {
        "tienda": "AllYouPlay",
@@ -8942,6 +8950,14 @@
        "rebaja": 85,
        "moneda": "USD",
        "url": "https://itad.link/018d9386-8b33-72b8-91af-e4f4585403b1/?app=j6dn76"
+      },
+      {
+       "tienda": "Humble Store",
+       "precio": 6,
+       "normal": 39.99,
+       "rebaja": 85,
+       "moneda": "USD",
+       "url": "https://itad.link/018d9386-8b33-72b8-91af-e4f44f5b32d2/?app=j6dn76"
       },
       {
        "tienda": "GameBillet",
@@ -8958,22 +8974,6 @@
        "rebaja": 15,
        "moneda": "USD",
        "url": "https://itad.link/018d9386-8b33-72b8-91af-e4f455a88303/?app=j6dn76"
-      },
-      {
-       "tienda": "GamesPlanet US",
-       "precio": 33.99,
-       "normal": 39.99,
-       "rebaja": 15,
-       "moneda": "USD",
-       "url": "https://itad.link/018d9386-8b33-72b8-91af-e4f44e34b6bc/?app=j6dn76"
-      },
-      {
-       "tienda": "Zapagames",
-       "precio": 34.95,
-       "normal": 39.99,
-       "rebaja": 13,
-       "moneda": "USD",
-       "url": "https://itad.link/01a08df7-c2e7-7288-b469-a9e2007f511d/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -9092,7 +9092,7 @@
    "precios": {
     "itad": "https://isthereanydeal.com/search/?q=LEGO%20Marvel%20Super%20Heroes",
     "ES": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
        "tienda": "Muve",
@@ -9103,6 +9103,14 @@
        "url": "https://itad.link/019ff5e2-ea82-701e-981b-40540f6a1d2b/?app=j6dn76"
       },
       {
+       "tienda": "GreenManGaming",
+       "precio": 3.36,
+       "normal": 19.99,
+       "rebaja": 83,
+       "moneda": "EUR",
+       "url": "https://itad.link/018d9386-8be2-7234-accc-7e9cec90b11d/?app=j6dn76"
+      },
+      {
        "tienda": "Muve",
        "precio": 3.9,
        "normal": 3.9,
@@ -9111,14 +9119,6 @@
        "url": "https://itad.link/01a21c44-b4b0-701c-8efa-3c4afbd4326f/?app=j6dn76"
       },
       {
-       "tienda": "Steam",
-       "precio": 3.99,
-       "normal": 19.99,
-       "rebaja": 80,
-       "moneda": "EUR",
-       "url": "https://itad.link/018d9386-8be2-7234-accc-7e9cfb67fe25/?app=j6dn76"
-      },
-      {
        "tienda": "AllYouPlay",
        "precio": 4,
        "normal": 19.99,
@@ -9127,20 +9127,20 @@
        "url": "https://itad.link/018d9386-8be2-7234-accc-7e9cfa00aede/?app=j6dn76"
       },
       {
-       "tienda": "WinGameStore",
-       "precio": 15.36,
-       "normal": 18.4,
-       "rebaja": 17,
+       "tienda": "Humble Store",
+       "precio": 4,
+       "normal": 19.99,
+       "rebaja": 80,
        "moneda": "EUR",
-       "url": "https://itad.link/018d9386-8be2-7234-accc-7e9cf8f0ebda/?app=j6dn76"
+       "url": "https://itad.link/018d9386-8be2-7234-accc-7e9cec91c1a8/?app=j6dn76"
       },
       {
-       "tienda": "GamesPlanet UK",
-       "precio": 16.13,
-       "normal": 17.93,
-       "rebaja": 10,
+       "tienda": "WinGameStore",
+       "precio": 14.7,
+       "normal": 18.61,
+       "rebaja": 21,
        "moneda": "EUR",
-       "url": "https://itad.link/018d9386-8be2-7234-accc-7e9cdf7cc419/?app=j6dn76"
+       "url": "https://itad.link/018d9386-8be2-7234-accc-7e9cf8f0ebda/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -9149,15 +9149,15 @@
      }
     },
     "US": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
-       "tienda": "Steam",
-       "precio": 3.99,
+       "tienda": "GreenManGaming",
+       "precio": 3.32,
        "normal": 19.99,
-       "rebaja": 80,
+       "rebaja": 83,
        "moneda": "USD",
-       "url": "https://itad.link/018d9386-8be2-7234-accc-7e9cf5a882ac/?app=j6dn76"
+       "url": "https://itad.link/018d9386-8be2-7234-accc-7e9cec90b11d/?app=j6dn76"
       },
       {
        "tienda": "AllYouPlay",
@@ -9166,6 +9166,22 @@
        "rebaja": 80,
        "moneda": "USD",
        "url": "https://itad.link/018d9386-8be2-7234-accc-7e9cfa00aede/?app=j6dn76"
+      },
+      {
+       "tienda": "Humble Store",
+       "precio": 4,
+       "normal": 19.99,
+       "rebaja": 80,
+       "moneda": "USD",
+       "url": "https://itad.link/018d9386-8be2-7234-accc-7e9cec91c1a8/?app=j6dn76"
+      },
+      {
+       "tienda": "WinGameStore",
+       "precio": 15.79,
+       "normal": 19.99,
+       "rebaja": 21,
+       "moneda": "USD",
+       "url": "https://itad.link/018d9386-8be2-7234-accc-7e9cf8f0ebda/?app=j6dn76"
       },
       {
        "tienda": "GameBillet",
@@ -9176,28 +9192,12 @@
        "url": "https://itad.link/018d9386-8be2-7234-accc-7e9d0207f862/?app=j6dn76"
       },
       {
-       "tienda": "WinGameStore",
-       "precio": 16.69,
-       "normal": 19.99,
-       "rebaja": 17,
-       "moneda": "USD",
-       "url": "https://itad.link/018d9386-8be2-7234-accc-7e9cf8f0ebda/?app=j6dn76"
-      },
-      {
        "tienda": "Gamesload",
        "precio": 16.99,
        "normal": 19.99,
        "rebaja": 15,
        "moneda": "USD",
        "url": "https://itad.link/018d9386-8be2-7234-accc-7e9cf985e52b/?app=j6dn76"
-      },
-      {
-       "tienda": "Zapagames",
-       "precio": 17.17,
-       "normal": 19.99,
-       "rebaja": 14,
-       "moneda": "USD",
-       "url": "https://itad.link/01a08df7-bf05-7127-a787-6406f4c7857a/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -9292,15 +9292,15 @@
    "precios": {
     "itad": "https://isthereanydeal.com/search/?q=LEGO%20Marvel%20Super%20Heroes%202",
     "ES": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
-       "tienda": "Steam",
-       "precio": 5.99,
+       "tienda": "GreenManGaming",
+       "precio": 5.04,
        "normal": 29.99,
-       "rebaja": 80,
+       "rebaja": 83,
        "moneda": "EUR",
-       "url": "https://itad.link/018d9386-8be3-7326-a22d-334fd2fc87c8/?app=j6dn76"
+       "url": "https://itad.link/018d9386-8be3-7326-a22d-334fc8b14f42/?app=j6dn76"
       },
       {
        "tienda": "AllYouPlay",
@@ -9311,9 +9311,17 @@
        "url": "https://itad.link/018d9386-8be3-7326-a22d-334fd2293236/?app=j6dn76"
       },
       {
+       "tienda": "Humble Store",
+       "precio": 6,
+       "normal": 29.99,
+       "rebaja": 80,
+       "moneda": "EUR",
+       "url": "https://itad.link/018d9386-8be3-7326-a22d-334fc8f4d3e5/?app=j6dn76"
+      },
+      {
        "tienda": "WinGameStore",
-       "precio": 18.4,
-       "normal": 18.4,
+       "precio": 18.61,
+       "normal": 18.61,
        "rebaja": 0,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-8be3-7326-a22d-334fcfdca82f/?app=j6dn76"
@@ -9333,14 +9341,6 @@
        "rebaja": 15,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-8be3-7326-a22d-334fd093d163/?app=j6dn76"
-      },
-      {
-       "tienda": "GameBillet",
-       "precio": 28.19,
-       "normal": 29.99,
-       "rebaja": 6,
-       "moneda": "EUR",
-       "url": "https://itad.link/018d9386-8be3-7326-a22d-334fd6266f3b/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -9349,15 +9349,15 @@
      }
     },
     "US": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
-       "tienda": "Steam",
-       "precio": 3.99,
+       "tienda": "GreenManGaming",
+       "precio": 3.32,
        "normal": 19.99,
-       "rebaja": 80,
+       "rebaja": 83,
        "moneda": "USD",
-       "url": "https://itad.link/018d9386-8be3-7326-a22d-334fd2fc87c8/?app=j6dn76"
+       "url": "https://itad.link/018d9386-8be3-7326-a22d-334fc8b14f42/?app=j6dn76"
       },
       {
        "tienda": "AllYouPlay",
@@ -9366,6 +9366,14 @@
        "rebaja": 80,
        "moneda": "USD",
        "url": "https://itad.link/018d9386-8be3-7326-a22d-334fd2293236/?app=j6dn76"
+      },
+      {
+       "tienda": "Humble Store",
+       "precio": 4,
+       "normal": 19.99,
+       "rebaja": 80,
+       "moneda": "USD",
+       "url": "https://itad.link/018d9386-8be3-7326-a22d-334fc8f4d3e5/?app=j6dn76"
       },
       {
        "tienda": "GameBillet",
@@ -9390,14 +9398,6 @@
        "rebaja": 14,
        "moneda": "USD",
        "url": "https://itad.link/01a08df7-c227-725e-8bbb-fa0adc506ee6/?app=j6dn76"
-      },
-      {
-       "tienda": "Fanatical",
-       "precio": 18.99,
-       "normal": 19.99,
-       "rebaja": 5,
-       "moneda": "USD",
-       "url": "https://itad.link/018d9386-8be4-725c-9245-544f374d796e/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -9560,15 +9560,15 @@
    "precios": {
     "itad": "https://isthereanydeal.com/search/?q=LEGO%20Marvel's%20Avengers",
     "ES": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
-       "tienda": "Steam",
-       "precio": 5.99,
+       "tienda": "GreenManGaming",
+       "precio": 5.04,
        "normal": 29.99,
-       "rebaja": 80,
+       "rebaja": 83,
        "moneda": "EUR",
-       "url": "https://itad.link/018d9386-8be0-7181-9697-17b0e20cb98f/?app=j6dn76"
+       "url": "https://itad.link/018d9386-8bdf-70cd-820b-8ed09a553b53/?app=j6dn76"
       },
       {
        "tienda": "AllYouPlay",
@@ -9579,36 +9579,36 @@
        "url": "https://itad.link/018d9386-8be0-7181-9697-17b0dd272e17/?app=j6dn76"
       },
       {
+       "tienda": "Humble Store",
+       "precio": 6,
+       "normal": 29.99,
+       "rebaja": 80,
+       "moneda": "EUR",
+       "url": "https://itad.link/018d9386-8bdf-70cd-820b-8ed0ae278052/?app=j6dn76"
+      },
+      {
        "tienda": "GamesPlanet US",
-       "precio": 16.56,
-       "normal": 18.4,
+       "precio": 16.74,
+       "normal": 18.61,
        "rebaja": 10,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-8bdf-70cd-820b-8ed0ab70590a/?app=j6dn76"
       },
       {
        "tienda": "WinGameStore",
-       "precio": 18.4,
-       "normal": 18.4,
+       "precio": 18.61,
+       "normal": 18.61,
        "rebaja": 0,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-8be0-7181-9697-17b0da64d2b1/?app=j6dn76"
       },
       {
        "tienda": "GamesPlanet UK",
-       "precio": 23.91,
-       "normal": 29.89,
+       "precio": 23.9,
+       "normal": 29.88,
        "rebaja": 20,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-8bdf-70cd-820b-8ed0aa4cee85/?app=j6dn76"
-      },
-      {
-       "tienda": "GamesPlanet DE",
-       "precio": 23.99,
-       "normal": 29.99,
-       "rebaja": 20,
-       "moneda": "EUR",
-       "url": "https://itad.link/018d9386-8bdf-70cd-820b-8ed0aa9d22d7/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -9617,15 +9617,15 @@
      }
     },
     "US": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
-       "tienda": "Steam",
-       "precio": 3.99,
+       "tienda": "GreenManGaming",
+       "precio": 3.32,
        "normal": 19.99,
-       "rebaja": 80,
+       "rebaja": 83,
        "moneda": "USD",
-       "url": "https://itad.link/018d9386-8be0-7181-9697-17b0e20cb98f/?app=j6dn76"
+       "url": "https://itad.link/018d9386-8bdf-70cd-820b-8ed09a553b53/?app=j6dn76"
       },
       {
        "tienda": "AllYouPlay",
@@ -9634,6 +9634,14 @@
        "rebaja": 80,
        "moneda": "USD",
        "url": "https://itad.link/018d9386-8be0-7181-9697-17b0dd272e17/?app=j6dn76"
+      },
+      {
+       "tienda": "Humble Store",
+       "precio": 4,
+       "normal": 19.99,
+       "rebaja": 80,
+       "moneda": "USD",
+       "url": "https://itad.link/018d9386-8bdf-70cd-820b-8ed0ae278052/?app=j6dn76"
       },
       {
        "tienda": "GameBillet",
@@ -9658,14 +9666,6 @@
        "rebaja": 14,
        "moneda": "USD",
        "url": "https://itad.link/01a08df7-bf66-7073-9580-ed716b99b7b6/?app=j6dn76"
-      },
-      {
-       "tienda": "GamesPlanet US",
-       "precio": 17.99,
-       "normal": 19.99,
-       "rebaja": 10,
-       "moneda": "USD",
-       "url": "https://itad.link/018d9386-8bdf-70cd-820b-8ed0ab70590a/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -10066,7 +10066,7 @@
     "Kabam"
    ],
    "nota": 70,
-   "votos": 41,
+   "votos": 42,
    "notaCritica": null,
    "generos": [
     "Fighting",
@@ -10081,7 +10081,7 @@
    "precios": {
     "itad": "https://isthereanydeal.com/search/?q=Marvel%20Contest%20of%20Champions",
     "ES": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
        "tienda": "Steam",
@@ -10095,7 +10095,7 @@
      "minimoHistorico": null
     },
     "US": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
        "tienda": "Steam",
@@ -10183,7 +10183,7 @@
    "precios": {
     "itad": "https://isthereanydeal.com/search/?q=Marvel%20Cosmic%20Invasion",
     "ES": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
        "tienda": "Microsoft Store",
@@ -10208,7 +10208,7 @@
      }
     },
     "US": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
        "tienda": "Microsoft Store",
@@ -10972,7 +10972,7 @@
    "precios": {
     "itad": "https://isthereanydeal.com/search/?q=Marvel%20Puzzle%20Quest",
     "ES": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
        "tienda": "Steam",
@@ -10989,7 +10989,7 @@
      }
     },
     "US": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
        "tienda": "Steam",
@@ -11096,7 +11096,7 @@
    "nombre": "Marvel Rivals",
    "url": "https://www.igdb.com/games/marvel-rivals",
    "fecha": "2024-12-06",
-   "portada": "codcqn",
+   "portada": "codxci",
    "capturas": [
     "scripy",
     "scripz",
@@ -11153,7 +11153,7 @@
    "precios": {
     "itad": "https://isthereanydeal.com/search/?q=Marvel%20Rivals",
     "ES": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
        "tienda": "Steam",
@@ -11175,7 +11175,7 @@
      "minimoHistorico": null
     },
     "US": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
        "tienda": "Steam",
@@ -11280,7 +11280,7 @@
    "precios": {
     "itad": "https://isthereanydeal.com/search/?q=Marvel%20Snap",
     "ES": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
        "tienda": "Steam",
@@ -11294,7 +11294,7 @@
      "minimoHistorico": null
     },
     "US": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
        "tienda": "Steam",
@@ -11884,12 +11884,20 @@
    "precios": {
     "itad": "https://isthereanydeal.com/search/?q=Marvel%20Tokon%3A%20Fighting%20Souls",
     "ES": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
+       "tienda": "Epic Game Store",
+       "precio": 48.99,
+       "normal": 69.99,
+       "rebaja": 30,
+       "moneda": "EUR",
+       "url": "https://itad.link/019fd7a1-0b32-7197-a5cd-f0febf7edb6d/?app=j6dn76"
+      },
+      {
        "tienda": "WinGameStore",
-       "precio": 59.83,
-       "normal": 59.83,
+       "precio": 60.49,
+       "normal": 60.49,
        "rebaja": 0,
        "moneda": "EUR",
        "url": "https://itad.link/01a0448a-acd2-70dd-8a36-e62efdd8017a/?app=j6dn76"
@@ -11920,19 +11928,11 @@
       },
       {
        "tienda": "GamesPlanet UK",
-       "precio": 64.57,
-       "normal": 71.75,
+       "precio": 64.55,
+       "normal": 71.72,
        "rebaja": 10,
        "moneda": "EUR",
        "url": "https://itad.link/019c9a00-064a-700d-ac74-2b7ef737c670/?app=j6dn76"
-      },
-      {
-       "tienda": "GameBillet",
-       "precio": 65.79,
-       "normal": 69.99,
-       "rebaja": 6,
-       "moneda": "EUR",
-       "url": "https://itad.link/019d3ec3-c97c-7216-89a1-430b439fb87a/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -11941,8 +11941,16 @@
      }
     },
     "US": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
+      {
+       "tienda": "Epic Game Store",
+       "precio": 41.99,
+       "normal": 59.99,
+       "rebaja": 30,
+       "moneda": "USD",
+       "url": "https://itad.link/019fd7a1-0b32-7197-a5cd-f0febf7edb6d/?app=j6dn76"
+      },
       {
        "tienda": "GameBillet",
        "precio": 53.95,
@@ -11966,14 +11974,6 @@
        "rebaja": 10,
        "moneda": "USD",
        "url": "https://itad.link/0198a88b-44d2-7024-b07c-f199de3829c2/?app=j6dn76"
-      },
-      {
-       "tienda": "Epic Game Store",
-       "precio": 59.99,
-       "normal": 59.99,
-       "rebaja": 0,
-       "moneda": "USD",
-       "url": "https://itad.link/019fd7a1-0b32-7197-a5cd-f0febf7edb6d/?app=j6dn76"
       },
       {
        "tienda": "Fanatical",
@@ -12243,16 +12243,8 @@
      "nombre": "PS4"
     },
     {
-     "id": 5,
-     "nombre": "Wii"
-    },
-    {
      "id": 6,
      "nombre": "PC"
-    },
-    {
-     "id": 38,
-     "nombre": "PSP"
     },
     {
      "id": 12,
@@ -12261,10 +12253,6 @@
     {
      "id": 49,
      "nombre": "XONE"
-    },
-    {
-     "id": 8,
-     "nombre": "PS2"
     }
    ],
    "desarrollo": [
@@ -12620,15 +12608,23 @@
    "precios": {
     "itad": "https://isthereanydeal.com/search/?q=Marvel%20vs.%20Capcom%3A%20Infinite",
     "ES": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
        "tienda": "GamesPlanet US",
-       "precio": 6.85,
-       "normal": 36.81,
+       "precio": 6.92,
+       "normal": 37.22,
        "rebaja": 81,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-9339-70d1-b3a8-cf0f2dcce550/?app=j6dn76"
+      },
+      {
+       "tienda": "Fanatical",
+       "precio": 6.99,
+       "normal": 39.99,
+       "rebaja": 83,
+       "moneda": "EUR",
+       "url": "https://itad.link/018d9386-9339-70d1-b3a8-cf0f466b134a/?app=j6dn76"
       },
       {
        "tienda": "GamesPlanet DE",
@@ -12649,7 +12645,7 @@
       {
        "tienda": "GamesPlanet UK",
        "precio": 7.82,
-       "normal": 41.85,
+       "normal": 41.83,
        "rebaja": 81,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-9339-70d1-b3a8-cf0f2c87f2f8/?app=j6dn76"
@@ -12661,14 +12657,6 @@
        "rebaja": 80,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-9339-70d1-b3a8-cf0f2fcae918/?app=j6dn76"
-      },
-      {
-       "tienda": "Zapagames",
-       "precio": 32.01,
-       "normal": 39.99,
-       "rebaja": 20,
-       "moneda": "EUR",
-       "url": "https://itad.link/01a08df7-c4ab-71a7-8ca0-c2228b30d925/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -12677,8 +12665,16 @@
      }
     },
     "US": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
+      {
+       "tienda": "Fanatical",
+       "precio": 6.99,
+       "normal": 39.99,
+       "rebaja": 83,
+       "moneda": "USD",
+       "url": "https://itad.link/018d9386-9339-70d1-b3a8-cf0f466b134a/?app=j6dn76"
+      },
       {
        "tienda": "GamesPlanet US",
        "precio": 7.44,
@@ -12696,36 +12692,28 @@
        "url": "https://itad.link/018d9386-9339-70d1-b3a8-cf0f32424691/?app=j6dn76"
       },
       {
-       "tienda": "Humble Store",
-       "precio": 8,
-       "normal": 39.99,
-       "rebaja": 80,
-       "moneda": "USD",
-       "url": "https://itad.link/018d9386-9339-70d1-b3a8-cf0f2fcae918/?app=j6dn76"
-      },
-      {
        "tienda": "GamesPlanet DE",
-       "precio": 8.08,
-       "normal": 43.44,
+       "precio": 7.99,
+       "normal": 42.96,
        "rebaja": 81,
        "moneda": "USD",
        "url": "https://itad.link/018d9386-9339-70d1-b3a8-cf0f2d2998df/?app=j6dn76"
       },
       {
        "tienda": "GamesPlanet FR",
-       "precio": 8.08,
-       "normal": 43.44,
+       "precio": 7.99,
+       "normal": 42.96,
        "rebaja": 81,
        "moneda": "USD",
        "url": "https://itad.link/018d9386-9339-70d1-b3a8-cf0f2db5e55a/?app=j6dn76"
       },
       {
-       "tienda": "GamesPlanet UK",
-       "precio": 8.5,
-       "normal": 45.46,
-       "rebaja": 81,
+       "tienda": "Humble Store",
+       "precio": 8,
+       "normal": 39.99,
+       "rebaja": 80,
        "moneda": "USD",
-       "url": "https://itad.link/018d9386-9339-70d1-b3a8-cf0f2c87f2f8/?app=j6dn76"
+       "url": "https://itad.link/018d9386-9339-70d1-b3a8-cf0f2fcae918/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -12847,7 +12835,7 @@
     "Crystal Dynamics"
    ],
    "nota": 66,
-   "votos": 184,
+   "votos": 185,
    "notaCritica": 73,
    "generos": [
     "Role-playing (RPG)",
@@ -13100,7 +13088,7 @@
     "Square Enix"
    ],
    "nota": 81,
-   "votos": 410,
+   "votos": 411,
    "notaCritica": 81,
    "generos": [
     "Shooter",
@@ -13114,8 +13102,32 @@
    "precios": {
     "itad": "https://isthereanydeal.com/search/?q=Marvel's%20Guardians%20of%20the%20Galaxy",
     "ES": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
+      {
+       "tienda": "Fanatical",
+       "precio": 7.79,
+       "normal": 59.99,
+       "rebaja": 87,
+       "moneda": "EUR",
+       "url": "https://itad.link/01a20e1a-a41e-70cb-948a-3a588096890b/?app=j6dn76"
+      },
+      {
+       "tienda": "Playsum",
+       "precio": 8.64,
+       "normal": 59.99,
+       "rebaja": 86,
+       "moneda": "EUR",
+       "url": "https://itad.link/019a5540-8073-71c6-bb17-32650189638b/?app=j6dn76"
+      },
+      {
+       "tienda": "Epic Game Store",
+       "precio": 8.99,
+       "normal": 59.99,
+       "rebaja": 85,
+       "moneda": "EUR",
+       "url": "https://itad.link/018d959e-6843-70b4-906d-927d0dbb823b/?app=j6dn76"
+      },
       {
        "tienda": "AllYouPlay",
        "precio": 9,
@@ -13125,44 +13137,20 @@
        "url": "https://itad.link/01920e9c-1641-7336-8bcd-c5725b6ca6fd/?app=j6dn76"
       },
       {
-       "tienda": "Playsum",
+       "tienda": "Gamesporium",
        "precio": 9,
        "normal": 59.99,
        "rebaja": 85,
        "moneda": "EUR",
-       "url": "https://itad.link/019a5540-8073-71c6-bb17-32650189638b/?app=j6dn76"
+       "url": "https://itad.link/01a12125-3af6-7362-b1b5-21a11ac96f6a/?app=j6dn76"
       },
       {
-       "tienda": "Microsoft Store",
-       "precio": 10.49,
-       "normal": 69.99,
+       "tienda": "Humble Store",
+       "precio": 9,
+       "normal": 59.99,
        "rebaja": 85,
        "moneda": "EUR",
-       "url": "https://itad.link/018d9386-9332-70e0-80f5-d04d8ed3f3d0/?app=j6dn76"
-      },
-      {
-       "tienda": "GamesPlanet US",
-       "precio": 49.7,
-       "normal": 55.23,
-       "rebaja": 10,
-       "moneda": "EUR",
-       "url": "https://itad.link/018d9386-9332-70e0-80f5-d04d97cde038/?app=j6dn76"
-      },
-      {
-       "tienda": "GamesPlanet UK",
-       "precio": 53.81,
-       "normal": 60.39,
-       "rebaja": 11,
-       "moneda": "EUR",
-       "url": "https://itad.link/018d9386-9332-70e0-80f5-d04d966ef761/?app=j6dn76"
-      },
-      {
-       "tienda": "GamesPlanet FR",
-       "precio": 53.99,
-       "normal": 59.99,
-       "rebaja": 10,
-       "moneda": "EUR",
-       "url": "https://itad.link/018d9386-9332-70e0-80f5-d04d96ddde9b/?app=j6dn76"
+       "url": "https://itad.link/018d9386-9332-70e0-80f5-d04d8bbe18ad/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -13171,8 +13159,24 @@
      }
     },
     "US": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
+      {
+       "tienda": "Fanatical",
+       "precio": 7.79,
+       "normal": 59.99,
+       "rebaja": 87,
+       "moneda": "USD",
+       "url": "https://itad.link/01a20e1a-a41e-70cb-948a-3a588096890b/?app=j6dn76"
+      },
+      {
+       "tienda": "Playsum",
+       "precio": 8.64,
+       "normal": 59.99,
+       "rebaja": 86,
+       "moneda": "USD",
+       "url": "https://itad.link/019a5540-8073-71c6-bb17-32650189638b/?app=j6dn76"
+      },
       {
        "tienda": "Microsoft Store",
        "precio": 8.99,
@@ -13182,44 +13186,28 @@
        "url": "https://itad.link/018d9386-9332-70e0-80f5-d04d8ed3f3d0/?app=j6dn76"
       },
       {
-       "tienda": "Playsum",
+       "tienda": "Epic Game Store",
+       "precio": 8.99,
+       "normal": 59.99,
+       "rebaja": 85,
+       "moneda": "USD",
+       "url": "https://itad.link/018d959e-6843-70b4-906d-927d0dbb823b/?app=j6dn76"
+      },
+      {
+       "tienda": "Humble Store",
        "precio": 9,
        "normal": 59.99,
        "rebaja": 85,
        "moneda": "USD",
-       "url": "https://itad.link/019a5540-8073-71c6-bb17-32650189638b/?app=j6dn76"
+       "url": "https://itad.link/018d9386-9332-70e0-80f5-d04d8bbe18ad/?app=j6dn76"
       },
       {
-       "tienda": "GamesPlanet US",
-       "precio": 53.99,
-       "normal": 59.99,
-       "rebaja": 10,
+       "tienda": "Gamesporium",
+       "precio": 9.67,
+       "normal": 64.49,
+       "rebaja": 85,
        "moneda": "USD",
-       "url": "https://itad.link/018d9386-9332-70e0-80f5-d04d97cde038/?app=j6dn76"
-      },
-      {
-       "tienda": "Fanatical",
-       "precio": 56.39,
-       "normal": 59.99,
-       "rebaja": 6,
-       "moneda": "USD",
-       "url": "https://itad.link/01a20e1a-a41e-70cb-948a-3a588096890b/?app=j6dn76"
-      },
-      {
-       "tienda": "GamesPlanet UK",
-       "precio": 58.45,
-       "normal": 65.6,
-       "rebaja": 11,
-       "moneda": "USD",
-       "url": "https://itad.link/018d9386-9332-70e0-80f5-d04d966ef761/?app=j6dn76"
-      },
-      {
-       "tienda": "GamesPlanet FR",
-       "precio": 58.65,
-       "normal": 65.16,
-       "rebaja": 10,
-       "moneda": "USD",
-       "url": "https://itad.link/018d9386-9332-70e0-80f5-d04d96ddde9b/?app=j6dn76"
+       "url": "https://itad.link/01a12125-3af6-7362-b1b5-21a11ac96f6a/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -13370,7 +13358,13 @@
    "url": "https://www.igdb.com/games/marvels-iron-man",
    "fecha": "2027-12-31",
    "portada": "codugj",
-   "capturas": [],
+   "capturas": [
+    "sc1751a",
+    "sc1751c",
+    "sc17519",
+    "sc1751d",
+    "sc1751b"
+   ],
    "fondo": "ar75jf",
    "trailer": "qb2ngsLuFd8",
    "plataformas": [
@@ -13402,7 +13396,7 @@
    "modos": [
     "Single player"
    ],
-   "steam": null,
+   "steam": 2494670,
    "precios": null,
    "ediciones": []
   },
@@ -13531,20 +13525,28 @@
    "precios": {
     "itad": "https://isthereanydeal.com/search/?q=Marvel's%20Midnight%20Suns",
     "ES": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
+       "tienda": "Epic Game Store",
+       "precio": 5.99,
+       "normal": 59.99,
+       "rebaja": 90,
+       "moneda": "EUR",
+       "url": "https://itad.link/018d959d-5762-7073-b9a8-b72e99f38868/?app=j6dn76"
+      },
+      {
        "tienda": "GamesPlanet US",
-       "precio": 49.7,
-       "normal": 55.23,
+       "precio": 50.25,
+       "normal": 55.84,
        "rebaja": 10,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-9333-7086-a5a3-aca828e1579d/?app=j6dn76"
       },
       {
        "tienda": "WinGameStore",
-       "precio": 50.16,
-       "normal": 55.23,
+       "precio": 50.72,
+       "normal": 55.84,
        "rebaja": 9,
        "moneda": "EUR",
        "url": "https://itad.link/018fa171-9ee4-7226-aaa7-7bb4f5bc893d/?app=j6dn76"
@@ -13559,37 +13561,37 @@
       },
       {
        "tienda": "GamesPlanet UK",
-       "precio": 53.81,
-       "normal": 59.79,
+       "precio": 53.79,
+       "normal": 59.77,
        "rebaja": 10,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-9335-72af-b645-e078c3d1d88b/?app=j6dn76"
       },
       {
        "tienda": "GamesPlanet UK",
-       "precio": 53.81,
-       "normal": 59.79,
+       "precio": 53.79,
+       "normal": 59.77,
        "rebaja": 10,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-9333-7086-a5a3-aca8272ae6a2/?app=j6dn76"
-      },
-      {
-       "tienda": "GamesPlanet DE",
-       "precio": 53.99,
-       "normal": 59.99,
-       "rebaja": 10,
-       "moneda": "EUR",
-       "url": "https://itad.link/018d9386-9335-72af-b645-e078c48eaf0d/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
-      "precio": 7.28,
+      "precio": 5.99,
       "moneda": "EUR"
      }
     },
     "US": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
+      {
+       "tienda": "Epic Game Store",
+       "precio": 5.99,
+       "normal": 59.99,
+       "rebaja": 90,
+       "moneda": "USD",
+       "url": "https://itad.link/018d959d-5762-7073-b9a8-b72e99f38868/?app=j6dn76"
+      },
       {
        "tienda": "GameBillet",
        "precio": 50.39,
@@ -13629,18 +13631,10 @@
        "rebaja": 10,
        "moneda": "USD",
        "url": "https://itad.link/018d9386-9333-7086-a5a3-aca828e1579d/?app=j6dn76"
-      },
-      {
-       "tienda": "IndieGala Store",
-       "precio": 59.99,
-       "normal": 59.99,
-       "rebaja": 0,
-       "moneda": "USD",
-       "url": "https://itad.link/018d9586-1b15-70b3-96a6-ffab168e8249/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
-      "precio": 7.1,
+      "precio": 5.99,
       "moneda": "USD"
      }
     }
@@ -13762,7 +13756,7 @@
     "Sony Interactive Entertainment"
    ],
    "nota": 88,
-   "votos": 2226,
+   "votos": 2233,
    "notaCritica": 90,
    "generos": [
     "Hack and slash/Beat 'em up",
@@ -13775,28 +13769,36 @@
    "precios": {
     "itad": "https://isthereanydeal.com/search/?q=Marvel's%20Spider-Man",
     "ES": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
+       "tienda": "Epic Game Store",
+       "precio": 23.99,
+       "normal": 59.99,
+       "rebaja": 60,
+       "moneda": "EUR",
+       "url": "https://itad.link/018d959d-82dd-7176-aa37-4ec6f5c79276/?app=j6dn76"
+      },
+      {
        "tienda": "GamesPlanet US",
-       "precio": 49.7,
-       "normal": 55.23,
+       "precio": 50.25,
+       "normal": 55.84,
        "rebaja": 10,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-9338-71ed-919d-23250b185761/?app=j6dn76"
       },
       {
        "tienda": "WinGameStore",
-       "precio": 51.08,
-       "normal": 55.23,
+       "precio": 51.65,
+       "normal": 55.84,
        "rebaja": 8,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-9338-71ed-919d-23251c6578ea/?app=j6dn76"
       },
       {
        "tienda": "GamesPlanet UK",
-       "precio": 53.81,
-       "normal": 59.79,
+       "precio": 53.79,
+       "normal": 59.77,
        "rebaja": 10,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-9338-71ed-919d-2325091ef880/?app=j6dn76"
@@ -13816,14 +13818,6 @@
        "rebaja": 10,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-9338-71ed-919d-2325096ff3fd/?app=j6dn76"
-      },
-      {
-       "tienda": "GameBillet",
-       "precio": 56.39,
-       "normal": 59.99,
-       "rebaja": 6,
-       "moneda": "EUR",
-       "url": "https://itad.link/018d9386-9338-71ed-919d-2325156a3da6/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -13832,8 +13826,16 @@
      }
     },
     "US": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
+      {
+       "tienda": "Epic Game Store",
+       "precio": 23.99,
+       "normal": 59.99,
+       "rebaja": 60,
+       "moneda": "USD",
+       "url": "https://itad.link/018d959d-82dd-7176-aa37-4ec6f5c79276/?app=j6dn76"
+      },
       {
        "tienda": "GameBillet",
        "precio": 29.99,
@@ -13860,27 +13862,19 @@
       },
       {
        "tienda": "GamesPlanet UK",
-       "precio": 58.45,
-       "normal": 64.95,
+       "precio": 57.81,
+       "normal": 64.23,
        "rebaja": 10,
        "moneda": "USD",
        "url": "https://itad.link/018d9386-9338-71ed-919d-2325091ef880/?app=j6dn76"
       },
       {
        "tienda": "GamesPlanet DE",
-       "precio": 58.65,
-       "normal": 65.16,
+       "precio": 58.01,
+       "normal": 64.45,
        "rebaja": 10,
        "moneda": "USD",
        "url": "https://itad.link/018d9386-9338-71ed-919d-23250a2fb7d9/?app=j6dn76"
-      },
-      {
-       "tienda": "GamesPlanet FR",
-       "precio": 58.65,
-       "normal": 65.16,
-       "rebaja": 10,
-       "moneda": "USD",
-       "url": "https://itad.link/018d9386-9338-71ed-919d-2325096ff3fd/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -13996,7 +13990,7 @@
     "Sony Interactive Entertainment"
    ],
    "nota": 83,
-   "votos": 411,
+   "votos": 412,
    "notaCritica": 82,
    "generos": [
     "Hack and slash/Beat 'em up",
@@ -14009,20 +14003,28 @@
    "precios": {
     "itad": "https://isthereanydeal.com/search/?q=Marvel's%20Spider-Man%202",
     "ES": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
+       "tienda": "Epic Game Store",
+       "precio": 40.19,
+       "normal": 59.99,
+       "rebaja": 33,
+       "moneda": "EUR",
+       "url": "https://itad.link/0192a181-a10b-730a-9322-15f029e4857c/?app=j6dn76"
+      },
+      {
        "tienda": "WinGameStore",
-       "precio": 52,
-       "normal": 55.23,
+       "precio": 52.58,
+       "normal": 55.84,
        "rebaja": 6,
        "moneda": "EUR",
        "url": "https://itad.link/0194dbbd-a122-7285-a6b3-f07bdcdcb7a8/?app=j6dn76"
       },
       {
        "tienda": "GamesPlanet UK",
-       "precio": 53.81,
-       "normal": 59.79,
+       "precio": 53.79,
+       "normal": 59.77,
        "rebaja": 10,
        "moneda": "EUR",
        "url": "https://itad.link/0194b80c-e8ad-704b-bca3-80d5157e8459/?app=j6dn76"
@@ -14050,14 +14052,6 @@
        "rebaja": 6,
        "moneda": "EUR",
        "url": "https://itad.link/0194b868-2900-71a9-85e6-6212acb961ee/?app=j6dn76"
-      },
-      {
-       "tienda": "Gamesload",
-       "precio": 59.99,
-       "normal": 59.99,
-       "rebaja": 0,
-       "moneda": "EUR",
-       "url": "https://itad.link/0194db46-d81f-70ba-b770-63392e9e7687/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -14066,8 +14060,16 @@
      }
     },
     "US": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
+      {
+       "tienda": "Epic Game Store",
+       "precio": 40.19,
+       "normal": 59.99,
+       "rebaja": 33,
+       "moneda": "USD",
+       "url": "https://itad.link/0192a181-a10b-730a-9322-15f029e4857c/?app=j6dn76"
+      },
       {
        "tienda": "GameBillet",
        "precio": 50.39,
@@ -14099,14 +14101,6 @@
        "rebaja": 0,
        "moneda": "USD",
        "url": "https://itad.link/0194db46-e508-71cc-9f00-ac6b8a86edeb/?app=j6dn76"
-      },
-      {
-       "tienda": "Epic Game Store",
-       "precio": 59.99,
-       "normal": 59.99,
-       "rebaja": 0,
-       "moneda": "USD",
-       "url": "https://itad.link/0192a181-a10b-730a-9322-15f029e4857c/?app=j6dn76"
       },
       {
        "tienda": "GamersGate",
@@ -14203,7 +14197,7 @@
     "Sony Interactive Entertainment"
    ],
    "nota": 84,
-   "votos": 608,
+   "votos": 610,
    "notaCritica": 89,
    "generos": [
     "Hack and slash/Beat 'em up",
@@ -14212,32 +14206,40 @@
    "modos": [
     "Single player"
    ],
-   "steam": 1817190,
+   "steam": 2306990,
    "precios": {
     "itad": "https://isthereanydeal.com/search/?q=Marvel's%20Spider-Man%3A%20Miles%20Morales",
     "ES": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
+       "tienda": "Epic Game Store",
+       "precio": 19.99,
+       "normal": 49.99,
+       "rebaja": 60,
+       "moneda": "EUR",
+       "url": "https://itad.link/018d959d-576b-70e6-8ceb-da4bbe32a9c3/?app=j6dn76"
+      },
+      {
        "tienda": "GamesPlanet US",
-       "precio": 41.42,
-       "normal": 46.02,
+       "precio": 41.87,
+       "normal": 46.53,
        "rebaja": 10,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-9337-72c7-b96f-ecf0621c6f88/?app=j6dn76"
       },
       {
        "tienda": "WinGameStore",
-       "precio": 42.34,
-       "normal": 46.02,
+       "precio": 42.81,
+       "normal": 46.53,
        "rebaja": 8,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-9338-71ed-919d-2324ffca6fcd/?app=j6dn76"
       },
       {
        "tienda": "GamesPlanet UK",
-       "precio": 43.05,
-       "normal": 47.83,
+       "precio": 43.03,
+       "normal": 47.81,
        "rebaja": 10,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-9337-72c7-b96f-ecf0616fad14/?app=j6dn76"
@@ -14257,14 +14259,6 @@
        "rebaja": 10,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-9337-72c7-b96f-ecf061787371/?app=j6dn76"
-      },
-      {
-       "tienda": "GameBillet",
-       "precio": 46.99,
-       "normal": 49.99,
-       "rebaja": 6,
-       "moneda": "EUR",
-       "url": "https://itad.link/018d9386-9337-72c7-b96f-ecf06cb933ac/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -14273,8 +14267,16 @@
      }
     },
     "US": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
+      {
+       "tienda": "Epic Game Store",
+       "precio": 19.99,
+       "normal": 49.99,
+       "rebaja": 60,
+       "moneda": "USD",
+       "url": "https://itad.link/018d959d-576b-70e6-8ceb-da4bbe32a9c3/?app=j6dn76"
+      },
       {
        "tienda": "GameBillet",
        "precio": 28.99,
@@ -14301,27 +14303,19 @@
       },
       {
        "tienda": "GamesPlanet UK",
-       "precio": 46.76,
-       "normal": 51.96,
+       "precio": 46.24,
+       "normal": 51.38,
        "rebaja": 10,
        "moneda": "USD",
        "url": "https://itad.link/018d9386-9337-72c7-b96f-ecf0616fad14/?app=j6dn76"
       },
       {
        "tienda": "GamesPlanet DE",
-       "precio": 48.87,
-       "normal": 54.3,
+       "precio": 48.34,
+       "normal": 53.71,
        "rebaja": 10,
        "moneda": "USD",
        "url": "https://itad.link/018d9386-9337-72c7-b96f-ecf061e5a4f6/?app=j6dn76"
-      },
-      {
-       "tienda": "GamesPlanet FR",
-       "precio": 48.87,
-       "normal": 54.3,
-       "rebaja": 10,
-       "moneda": "USD",
-       "url": "https://itad.link/018d9386-9337-72c7-b96f-ecf061787371/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -14994,16 +14988,8 @@
    "precios": {
     "itad": "https://isthereanydeal.com/search/?q=Scribblenauts%20Unmasked%3A%20A%20DC%20Comics%20Adventure",
     "ES": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
-      {
-       "tienda": "Steam",
-       "precio": 1.99,
-       "normal": 19.99,
-       "rebaja": 90,
-       "moneda": "EUR",
-       "url": "https://itad.link/018d9386-c285-7053-9e11-63ea66493be3/?app=j6dn76"
-      },
       {
        "tienda": "AllYouPlay",
        "precio": 2,
@@ -15011,6 +14997,14 @@
        "rebaja": 90,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-c285-7053-9e11-63ea7e3a3b33/?app=j6dn76"
+      },
+      {
+       "tienda": "Humble Store",
+       "precio": 2,
+       "normal": 19.99,
+       "rebaja": 90,
+       "moneda": "EUR",
+       "url": "https://itad.link/018d9386-c285-7053-9e11-63ea77653232/?app=j6dn76"
       },
       {
        "tienda": "Zapagames",
@@ -15030,8 +15024,8 @@
       },
       {
        "tienda": "WinGameStore",
-       "precio": 18.4,
-       "normal": 18.4,
+       "precio": 18.61,
+       "normal": 18.61,
        "rebaja": 0,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-c285-7053-9e11-63ea7d2d3559/?app=j6dn76"
@@ -15051,16 +15045,8 @@
      }
     },
     "US": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
-      {
-       "tienda": "Steam",
-       "precio": 1.99,
-       "normal": 19.99,
-       "rebaja": 90,
-       "moneda": "USD",
-       "url": "https://itad.link/018d9386-c285-7053-9e11-63ea66493be3/?app=j6dn76"
-      },
       {
        "tienda": "AllYouPlay",
        "precio": 2,
@@ -15068,6 +15054,14 @@
        "rebaja": 90,
        "moneda": "USD",
        "url": "https://itad.link/018d9386-c285-7053-9e11-63ea7e3a3b33/?app=j6dn76"
+      },
+      {
+       "tienda": "Humble Store",
+       "precio": 2,
+       "normal": 19.99,
+       "rebaja": 90,
+       "moneda": "USD",
+       "url": "https://itad.link/018d9386-c285-7053-9e11-63ea77653232/?app=j6dn76"
       },
       {
        "tienda": "GameBillet",
@@ -15222,7 +15216,7 @@
     "Parker Brothers"
    ],
    "nota": 54,
-   "votos": 20,
+   "votos": 19,
    "notaCritica": null,
    "generos": [
     "Platform"
@@ -15656,7 +15650,7 @@
     "Success"
    ],
    "nota": 56,
-   "votos": 307,
+   "votos": 308,
    "notaCritica": 35,
    "generos": [
     "Hack and slash/Beat 'em up",
@@ -17065,7 +17059,7 @@
     "Activision"
    ],
    "nota": 72,
-   "votos": 143,
+   "votos": 144,
    "notaCritica": 70,
    "generos": [
     "Fighting",
@@ -17150,7 +17144,7 @@
     "Activision"
    ],
    "nota": 70,
-   "votos": 5,
+   "votos": 6,
    "notaCritica": null,
    "generos": [
     "Hack and slash/Beat 'em up",
@@ -17287,15 +17281,23 @@
    "precios": {
     "itad": "https://isthereanydeal.com/search/?q=Suicide%20Squad%3A%20Kill%20the%20Justice%20League",
     "ES": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
-       "tienda": "Steam",
+       "tienda": "GreenManGaming",
+       "precio": 2.94,
+       "normal": 69.99,
+       "rebaja": 96,
+       "moneda": "EUR",
+       "url": "https://itad.link/018d9386-d629-7249-ad1f-1c15cf7c7f69/?app=j6dn76"
+      },
+      {
+       "tienda": "Epic Game Store",
        "precio": 3.49,
        "normal": 69.99,
        "rebaja": 95,
        "moneda": "EUR",
-       "url": "https://itad.link/018d9386-d62a-720c-8011-b8729b9f023f/?app=j6dn76"
+       "url": "https://itad.link/018e7b5e-19a6-7361-a494-c1f90616432f/?app=j6dn76"
       },
       {
        "tienda": "AllYouPlay",
@@ -17307,8 +17309,8 @@
       },
       {
        "tienda": "GamesPlanet US",
-       "precio": 57.99,
-       "normal": 64.43,
+       "precio": 58.63,
+       "normal": 65.14,
        "rebaja": 10,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-d629-7249-ad1f-1c15d45310fb/?app=j6dn76"
@@ -17323,19 +17325,11 @@
       },
       {
        "tienda": "WinGameStore",
-       "precio": 60.29,
-       "normal": 64.43,
+       "precio": 60.96,
+       "normal": 65.14,
        "rebaja": 6,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-d629-7249-ad1f-1c15d0a9a5bf/?app=j6dn76"
-      },
-      {
-       "tienda": "GamesPlanet DE",
-       "precio": 62.99,
-       "normal": 69.99,
-       "rebaja": 10,
-       "moneda": "EUR",
-       "url": "https://itad.link/018d9386-d629-7249-ad1f-1c15d4144b1e/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -17344,15 +17338,23 @@
      }
     },
     "US": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
-       "tienda": "Steam",
+       "tienda": "GreenManGaming",
+       "precio": 2.91,
+       "normal": 69.99,
+       "rebaja": 96,
+       "moneda": "USD",
+       "url": "https://itad.link/018d9386-d629-7249-ad1f-1c15cf7c7f69/?app=j6dn76"
+      },
+      {
+       "tienda": "Epic Game Store",
        "precio": 3.49,
        "normal": 69.99,
        "rebaja": 95,
        "moneda": "USD",
-       "url": "https://itad.link/018d9386-d62a-720c-8011-b8729b9f023f/?app=j6dn76"
+       "url": "https://itad.link/018e7b5e-19a6-7361-a494-c1f90616432f/?app=j6dn76"
       },
       {
        "tienda": "AllYouPlay",
@@ -17385,14 +17387,6 @@
        "rebaja": 10,
        "moneda": "USD",
        "url": "https://itad.link/018d9386-d629-7249-ad1f-1c15d45310fb/?app=j6dn76"
-      },
-      {
-       "tienda": "PlayerLand",
-       "precio": 62.99,
-       "normal": 69.99,
-       "rebaja": 10,
-       "moneda": "USD",
-       "url": "https://itad.link/019bfb09-4a6c-71ee-bf0f-119401a77bf9/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -17699,7 +17693,7 @@
     "DC Comics"
    ],
    "nota": 19,
-   "votos": 34,
+   "votos": 35,
    "notaCritica": null,
    "generos": [
     "Shooter",
@@ -19081,7 +19075,7 @@
    "igdb": 83898,
    "nombre": "The Amazing Spider-Man",
    "url": "https://www.igdb.com/games/the-amazing-spider-man--3",
-   "fecha": "1990-12-31",
+   "fecha": "1990-07-01",
    "portada": "co2dp3",
    "capturas": [
     "sc5j7n",
@@ -20493,12 +20487,20 @@
    "precios": {
     "itad": "https://isthereanydeal.com/search/?q=Ultimate%20Marvel%20vs.%20Capcom%203",
     "ES": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
+       "tienda": "Fanatical",
+       "precio": 6.49,
+       "normal": 24.99,
+       "rebaja": 74,
+       "moneda": "EUR",
+       "url": "https://itad.link/0198c7b6-0b29-7078-aed7-1bc3d8607e32/?app=j6dn76"
+      },
+      {
        "tienda": "GamesPlanet UK",
-       "precio": 6.75,
-       "normal": 23.91,
+       "precio": 6.74,
+       "normal": 23.9,
        "rebaja": 72,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-eb45-7061-bc92-223dd80e5a01/?app=j6dn76"
@@ -20529,19 +20531,11 @@
       },
       {
        "tienda": "Zapagames",
-       "precio": 19.66,
+       "precio": 19.65,
        "normal": 24.99,
        "rebaja": 21,
        "moneda": "EUR",
        "url": "https://itad.link/01a08df7-dda3-725e-a519-148c32650142/?app=j6dn76"
-      },
-      {
-       "tienda": "WinGameStore",
-       "precio": 21.62,
-       "normal": 23.01,
-       "rebaja": 6,
-       "moneda": "EUR",
-       "url": "https://itad.link/018d9386-eb45-7061-bc92-223ddff1d120/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -20550,8 +20544,16 @@
      }
     },
     "US": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
+      {
+       "tienda": "Fanatical",
+       "precio": 6.49,
+       "normal": 24.99,
+       "rebaja": 74,
+       "moneda": "USD",
+       "url": "https://itad.link/0198c7b6-0b29-7078-aed7-1bc3d8f69e6f/?app=j6dn76"
+      },
       {
        "tienda": "GamesPlanet US",
        "precio": 6.99,
@@ -20591,14 +20593,6 @@
        "rebaja": 6,
        "moneda": "USD",
        "url": "https://itad.link/018d9386-eb45-7061-bc92-223ddff1d120/?app=j6dn76"
-      },
-      {
-       "tienda": "Zapagames",
-       "precio": 23.59,
-       "normal": 24.99,
-       "rebaja": 6,
-       "moneda": "USD",
-       "url": "https://itad.link/01a08df7-dda8-71eb-97f2-7c4161249bd5/?app=j6dn76"
       }
      ],
      "minimoHistorico": {
@@ -20845,7 +20839,7 @@
     "Taito"
    ],
    "nota": 70,
-   "votos": 5,
+   "votos": 6,
    "notaCritica": null,
    "generos": [
     "Hack and slash/Beat 'em up"
@@ -21038,13 +21032,13 @@
    "precios": {
     "itad": "https://isthereanydeal.com/search/?q=Watchmen%3A%20The%20End%20Is%20Nigh",
     "ES": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
        "tienda": "Steam",
-       "precio": 1.24,
+       "precio": 4.99,
        "normal": 4.99,
-       "rebaja": 75,
+       "rebaja": 0,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-f4c2-728f-b3cd-088aea2beab9/?app=j6dn76"
       }
@@ -21055,13 +21049,13 @@
      }
     },
     "US": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
        "tienda": "Steam",
-       "precio": 1.24,
+       "precio": 4.99,
        "normal": 4.99,
-       "rebaja": 75,
+       "rebaja": 0,
        "moneda": "USD",
        "url": "https://itad.link/018d9386-f4c2-728f-b3cd-088aea2beab9/?app=j6dn76"
       }
@@ -21139,13 +21133,13 @@
    "precios": {
     "itad": "https://isthereanydeal.com/search/?q=Watchmen%3A%20The%20End%20is%20Nigh%20Part%202",
     "ES": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
        "tienda": "Steam",
-       "precio": 1.24,
+       "precio": 4.99,
        "normal": 4.99,
-       "rebaja": 75,
+       "rebaja": 0,
        "moneda": "EUR",
        "url": "https://itad.link/018d9386-f4c2-728f-b3cd-088af08bd073/?app=j6dn76"
       }
@@ -21156,13 +21150,13 @@
      }
     },
     "US": {
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-14",
      "ofertas": [
       {
        "tienda": "Steam",
-       "precio": 1.24,
+       "precio": 4.99,
        "normal": 4.99,
-       "rebaja": 75,
+       "rebaja": 0,
        "moneda": "USD",
        "url": "https://itad.link/018d9386-f4c2-728f-b3cd-088af08bd073/?app=j6dn76"
       }

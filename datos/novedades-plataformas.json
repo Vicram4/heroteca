@@ -672,6 +672,126 @@
     "id": "x-men-fenix-oscura",
     "modo": "plataforma",
     "plataforma": "fuboTV"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "batman-1989",
+    "modo": "plataforma",
+    "plataforma": "Tivify"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "batman-begins",
+    "modo": "plataforma",
+    "plataforma": "Tivify"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "batman-forever",
+    "modo": "plataforma",
+    "plataforma": "Tivify"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "batman-vuelve",
+    "modo": "plataforma",
+    "plataforma": "Tivify"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "batman-y-robin",
+    "modo": "plataforma",
+    "plataforma": "Tivify"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "el-escuadron-suicida",
+    "modo": "plataforma",
+    "plataforma": "fuboTV"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "el-hombre-de-acero",
+    "modo": "plataforma",
+    "plataforma": "Tivify"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "ghost-rider-el-motorista-fantasma",
+    "modo": "plataforma",
+    "plataforma": "Movistar Plus+"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "ghost-rider-el-motorista-fantasma",
+    "modo": "plataforma",
+    "plataforma": "Movistar Plus+ Ficción Total"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "hulk",
+    "modo": "plataforma",
+    "plataforma": "Tivify"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "joker",
+    "modo": "plataforma",
+    "plataforma": "Prime Video"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "joker-folie-a-deux",
+    "modo": "plataforma",
+    "plataforma": "Prime Video"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "supergirl-2026",
+    "modo": "plataforma",
+    "plataforma": "fuboTV"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "superman",
+    "modo": "plataforma",
+    "plataforma": "Tivify"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "superman-ii-la-aventura-continua",
+    "modo": "plataforma",
+    "plataforma": "Tivify"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "superman-iv-en-busca-de-la-paz",
+    "modo": "plataforma",
+    "plataforma": "Tivify"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "vengadores-infinity-war",
+    "modo": "plataforma",
+    "plataforma": "Tivify"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "vengadores-la-era-de-ultron",
+    "modo": "plataforma",
+    "plataforma": "Tivify"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "venom",
+    "modo": "plataforma",
+    "plataforma": "Tivify"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "venom-habra-matanza",
+    "modo": "plataforma",
+    "plataforma": "Tivify"
    }
   ],
   "salidas": [
@@ -1226,6 +1346,30 @@
     "id": "venom-habra-matanza",
     "modo": "plataforma",
     "plataforma": "Tivify"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "batman",
+    "modo": "plataforma",
+    "plataforma": "fuboTV"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "blade-trinity",
+    "modo": "plataforma",
+    "plataforma": "Tivify"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "constantine",
+    "modo": "plataforma",
+    "plataforma": "Tivify"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "shazam",
+    "modo": "plataforma",
+    "plataforma": "fuboTV"
    }
   ]
  },
@@ -2022,6 +2166,114 @@
     "id": "wonder-woman-2017",
     "modo": "plataforma",
     "plataforma": "tru TV"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "batman-begins",
+    "modo": "plataforma",
+    "plataforma": "fuboTV"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "clayface",
+    "modo": "digital",
+    "plataforma": "Amazon Video"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "clayface",
+    "modo": "digital",
+    "plataforma": "Apple TV"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "clayface",
+    "modo": "digital",
+    "plataforma": "Fandango At Home"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "clayface",
+    "modo": "digital",
+    "plataforma": "Google Play Movies"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "clayface",
+    "modo": "digital",
+    "plataforma": "Plex"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "clayface",
+    "modo": "digital",
+    "plataforma": "YouTube"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "el-caballero-oscuro",
+    "modo": "plataforma",
+    "plataforma": "fuboTV"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "el-caballero-oscuro-la-leyenda-renace",
+    "modo": "plataforma",
+    "plataforma": "fuboTV"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "la-cosa-del-pantano",
+    "modo": "plataforma",
+    "plataforma": "Philo"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "the-boys-t1",
+    "modo": "plataforma",
+    "plataforma": "Tubi TV"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "the-boys-t2",
+    "modo": "plataforma",
+    "plataforma": "Tubi TV"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "the-boys-t3",
+    "modo": "plataforma",
+    "plataforma": "Tubi TV"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "the-boys-t4",
+    "modo": "plataforma",
+    "plataforma": "Tubi TV"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "the-boys-t5",
+    "modo": "plataforma",
+    "plataforma": "Tubi TV"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "wonder-woman-1984",
+    "modo": "plataforma",
+    "plataforma": "TBS"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "wonder-woman-1984",
+    "modo": "plataforma",
+    "plataforma": "TNT"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "wonder-woman-1984",
+    "modo": "plataforma",
+    "plataforma": "tru TV"
    }
   ],
   "salidas": [
@@ -2666,6 +2918,66 @@
     "id": "the-batman",
     "modo": "plataforma",
     "plataforma": "tru TV"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "black-adam",
+    "modo": "plataforma",
+    "plataforma": "TNT"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "shazam-la-furia-de-los-dioses",
+    "modo": "plataforma",
+    "plataforma": "TBS"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "shazam-la-furia-de-los-dioses",
+    "modo": "plataforma",
+    "plataforma": "tru TV"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "supergirl-t1",
+    "modo": "plataforma",
+    "plataforma": "fuboTV"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "supergirl-t2",
+    "modo": "plataforma",
+    "plataforma": "fuboTV"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "supergirl-t3",
+    "modo": "plataforma",
+    "plataforma": "fuboTV"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "supergirl-t4",
+    "modo": "plataforma",
+    "plataforma": "fuboTV"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "supergirl-t5",
+    "modo": "plataforma",
+    "plataforma": "fuboTV"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "supergirl-t6",
+    "modo": "plataforma",
+    "plataforma": "fuboTV"
+   },
+   {
+    "fecha": "2026-12-14",
+    "id": "superman-iii",
+    "modo": "plataforma",
+    "plataforma": "Philo"
    }
   ]
  }
