@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-14",
+ "fecha": "2026-12-21",
  "fuente": "Grand Comics Database (comics.org), CC BY-SA 4.0",
  "series": {
   "17672": {
@@ -22,7 +22,7 @@
    "hasta": 2006,
    "numeros": 4,
    "formato": null,
-   "fecha": "2026-11-29"
+   "fecha": "2026-12-21"
   },
   "29554": {
    "nombre": "Lobezno: Honor",
@@ -88,7 +88,7 @@
    "hasta": 2009,
    "numeros": 9,
    "formato": "limited series",
-   "fecha": "2026-11-29"
+   "fecha": "2026-12-21"
   },
   "35583": {
    "nombre": "El Guantelete del Infinito",
@@ -99,7 +99,7 @@
    "hasta": 1998,
    "numeros": 2,
    "formato": null,
-   "fecha": "2026-11-29"
+   "fecha": "2026-12-21"
   },
   "35831": {
    "nombre": "Marvel Gold: Los Vengadores: La Guerra Kree-Skrull",
@@ -132,7 +132,7 @@
    "hasta": 2006,
    "numeros": 1,
    "formato": "one-shot",
-   "fecha": "2026-11-29"
+   "fecha": "2026-12-21"
   },
   "36295": {
    "nombre": "Aniquilación",
@@ -143,7 +143,7 @@
    "hasta": 2007,
    "numeros": 4,
    "formato": null,
-   "fecha": "2026-11-29"
+   "fecha": "2026-12-21"
   },
   "36324": {
    "nombre": "Best of Marvel Essentials: Lobezno: Honor",
@@ -484,7 +484,7 @@
    "hasta": 2014,
    "numeros": 1,
    "formato": "número único",
-   "fecha": "2026-11-29"
+   "fecha": "2026-12-21"
   },
   "81007": {
    "nombre": "Predicador",
@@ -572,7 +572,7 @@
    "hasta": 2016,
    "numeros": 1,
    "formato": "Número Único",
-   "fecha": "2026-11-29"
+   "fecha": "2026-12-21"
   },
   "109919": {
    "nombre": "JLA: La Nueva Frontera",
@@ -781,32 +781,32 @@
   "v-de-vendetta": "2026-12-14",
   "watchmen": "2026-12-14",
   "wonder-woman-dioses-y-mortales": "2026-12-14",
-  "y-el-ultimo-hombre": "2026-11-29",
-  "amazing-fantasy-15": "2026-11-29",
-  "aniquilacion": "2026-11-29",
-  "caballero-luna-lemire": "2026-11-29",
-  "capitana-marvel-deconnick": "2026-11-29",
-  "castigador-bienvenido-frank": "2026-11-29",
-  "civil-war": "2026-11-29",
-  "daredevil-born-again": "2026-11-29",
-  "dias-del-futuro-pasado": "2026-11-29",
-  "dinastia-de-m": "2026-11-29",
-  "el-demonio-en-una-botella": "2026-11-29",
-  "el-guantelete-del-infinito": "2026-11-29",
-  "el-soldado-de-invierno": "2026-11-29",
-  "el-thor-de-walt-simonson": "2026-11-29",
-  "el-viejo-logan": "2026-11-29",
-  "extremis": "2026-11-29",
-  "guardianes-de-la-galaxia-2008": "2026-11-29",
-  "invasion-secreta": "2026-11-29",
-  "la-guerra-kree-skrull": "2026-11-29",
-  "la-muerte-del-capitan-america": "2026-11-29",
-  "la-noche-que-murio-gwen-stacy": "2026-11-29",
-  "la-saga-de-fenix-oscura": "2026-11-29",
-  "la-trilogia-de-galactus": "2026-11-29",
-  "la-ultima-caceria-de-kraven": "2026-11-29",
-  "la-vision-2015": "2026-11-29",
-  "las-guerras-secretas-1984": "2026-11-29",
+  "y-el-ultimo-hombre": "2026-12-21",
+  "amazing-fantasy-15": "2026-12-21",
+  "aniquilacion": "2026-12-21",
+  "caballero-luna-lemire": "2026-12-21",
+  "capitana-marvel-deconnick": "2026-12-21",
+  "castigador-bienvenido-frank": "2026-12-21",
+  "civil-war": "2026-12-21",
+  "daredevil-born-again": "2026-12-21",
+  "dias-del-futuro-pasado": "2026-12-21",
+  "dinastia-de-m": "2026-12-21",
+  "el-demonio-en-una-botella": "2026-12-21",
+  "el-guantelete-del-infinito": "2026-12-21",
+  "el-soldado-de-invierno": "2026-12-21",
+  "el-thor-de-walt-simonson": "2026-12-21",
+  "el-viejo-logan": "2026-12-21",
+  "extremis": "2026-12-21",
+  "guardianes-de-la-galaxia-2008": "2026-12-21",
+  "invasion-secreta": "2026-12-21",
+  "la-guerra-kree-skrull": "2026-12-21",
+  "la-muerte-del-capitan-america": "2026-12-21",
+  "la-noche-que-murio-gwen-stacy": "2026-12-21",
+  "la-saga-de-fenix-oscura": "2026-12-21",
+  "la-trilogia-de-galactus": "2026-12-21",
+  "la-ultima-caceria-de-kraven": "2026-12-21",
+  "la-vision-2015": "2026-12-21",
+  "las-guerras-secretas-1984": "2026-12-21",
   "lobezno-1982": "2026-11-29",
   "lobezno-arma-x": "2026-11-29",
   "los-eternos-de-kirby": "2026-11-29",
