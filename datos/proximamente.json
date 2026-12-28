@@ -65,6 +65,36 @@
    "universo": "dc"
   },
   {
+   "clave": "movie-1887704",
+   "duracion": 225,
+   "en": {
+    "fondo": null,
+    "poster": null,
+    "sinopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+    "titulo": "Russos' Avengers: Doomsday",
+    "trailer": null
+   },
+   "es": {
+    "fondo": null,
+    "poster": null,
+    "sinopsis": "",
+    "titulo": "Russos' Avengers: Doomsday",
+    "trailer": null
+   },
+   "fecha": "2027-04-27",
+   "ficha": null,
+   "ruta": {
+    "en": "russos-avengers-doomsday",
+    "es": "russos-avengers-doomsday"
+   },
+   "tipo": "pelicula",
+   "tmdb": {
+    "id": 1887704,
+    "tipo": "movie"
+   },
+   "universo": "marvel"
+  },
+  {
    "cines": {
     "US": "2027-06-18"
    },
@@ -262,14 +292,14 @@
    "duracion": 165,
    "en": {
     "fondo": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-    "poster": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+    "poster": "/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
     "sinopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
     "titulo": "Avengers: Doomsday",
     "trailer": "irVNGjRFZGk"
    },
    "es": {
     "fondo": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-    "poster": "/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
+    "poster": "/nmEtVZZVtjZV5rOJ3CwUSqD98Zc.jpg",
     "sinopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
     "titulo": "Vengadores: Doomsday",
     "trailer": "kZ2Nhqkx3-I"
@@ -319,36 +349,6 @@
    "universo": "marvel"
   },
   {
-   "clave": "movie-1887704",
-   "duracion": 225,
-   "en": {
-    "fondo": null,
-    "poster": null,
-    "sinopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-    "titulo": "Russos' Avengers: Doomsday",
-    "trailer": null
-   },
-   "es": {
-    "fondo": null,
-    "poster": null,
-    "sinopsis": "",
-    "titulo": "Russos' Avengers: Doomsday",
-    "trailer": null
-   },
-   "fecha": "2027-04-27",
-   "ficha": null,
-   "ruta": {
-    "en": "russos-avengers-doomsday",
-    "es": "russos-avengers-doomsday"
-   },
-   "tipo": "pelicula",
-   "tmdb": {
-    "id": 1887704,
-    "tipo": "movie"
-   },
-   "universo": "marvel"
-  },
-  {
    "cines": {
     "ES": "2027-07-09",
     "US": "2027-07-09"
@@ -390,12 +390,12 @@
    "en": {
     "fondo": "/rytc6Lf4447C0CDncwFa4gxe0vY.jpg",
     "poster": "/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg",
-    "sinopsis": "An upcoming film in Phase Six of the Marvel Cinematic Universe (MCU) and the finale of The Multiverse Saga. TBA.",
+    "sinopsis": "An upcoming film in Phase Six of the Marvel Cinematic Universe (MCU) and the finale of The Multiverse Saga. Plot TBA.",
     "titulo": "Avengers: Secret Wars",
     "trailer": null
    },
    "es": {
-    "fondo": "/gVP6f18IOg9XPaSvTJlT4vJZbVV.jpg",
+    "fondo": "/rytc6Lf4447C0CDncwFa4gxe0vY.jpg",
     "poster": "/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg",
     "sinopsis": "Segunda de las dos películas de Los Vengadores para la Fase 6 del MCU.",
     "titulo": "Vengadores: Secret Wars",
@@ -453,14 +453,14 @@
    },
    "clave": "movie-1293690",
    "en": {
-    "fondo": "/30avL0vOOqlbN5kODDZZHDwbkr8.jpg",
+    "fondo": null,
     "poster": "/jSn3jOzI91dOx4aVdfMrirWXH6R.jpg",
     "sinopsis": "A film set in the Marvel Cinematic Universe (MCU) based on the Marvel Comics team. Plot TBA.",
     "titulo": "Untitled X-Men Film",
     "trailer": null
    },
    "es": {
-    "fondo": "/30avL0vOOqlbN5kODDZZHDwbkr8.jpg",
+    "fondo": null,
     "poster": "/jSn3jOzI91dOx4aVdfMrirWXH6R.jpg",
     "sinopsis": "Película ambientada en el Universo Cinematográfico de Marvel (MCU) basada en el equipo de Marvel Comics. Argumento por confirmar.",
     "titulo": "Untitled X-Men Film",
@@ -485,14 +485,14 @@
    },
    "clave": "movie-1738010",
    "en": {
-    "fondo": "/8ZuU1bCXvqcHdFIIiJAtkGRPw1j.jpg",
+    "fondo": "/v4uIYO7prW3bbMgEEPAghn7Lz9y.jpg",
     "poster": "/zgC1zo3lyujoEiIMnUrHltvPmZg.jpg",
     "sinopsis": "A film set in the Marvel Cinematic Universe (MCU) based on the Marvel Comics character of the same name. Plot TBA.",
     "titulo": "Ghost Rider",
     "trailer": null
    },
    "es": {
-    "fondo": "/8ZuU1bCXvqcHdFIIiJAtkGRPw1j.jpg",
+    "fondo": "/v4uIYO7prW3bbMgEEPAghn7Lz9y.jpg",
     "poster": "/zgC1zo3lyujoEiIMnUrHltvPmZg.jpg",
     "sinopsis": "Película ambientada en el Universo Cinematográfico de Marvel (MCU) basada en el personaje de Marvel Comics del mismo nombre. Argumento por confirmar.",
     "titulo": "Ghost Rider",
@@ -576,6 +576,6 @@
    "universo": "marvel"
   }
  ],
- "fecha": "2026-12-21",
+ "fecha": "2026-12-28",
  "fuente": "TMDB"
 }
