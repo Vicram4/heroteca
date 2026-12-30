@@ -12,7 +12,7 @@ Taylor Kitsch plays him in [X-Men Origins: Wolverine](/marvel/x-men-origenes-lob
 
 ### Cinematic Universe
 
-Channing Tatum is in the announced cast of [Avengers: Doomsday](/proximamente/vengadores-doomsday/), alongside the X-Men from Fox's films.
+Channing Tatum appears in [Avengers: Doomsday](/marvel/vengadores-doomsday/), alongside the X-Men from Fox's films.
 
 ### Animation
 

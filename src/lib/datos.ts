@@ -154,6 +154,7 @@ function mezclar(d: TituloEntrada['data'], x?: DatosTmdb, id?: string): Mezcla {
     deTmdb.add('argumento');
     deTmdb.add('argumento-traducido');
   }
+  const aMano = d.conexiones.postCreditos.map((p) => p.momento).filter(Boolean);
   return {
     argumento,
     reparto: elegir('reparto', d.reparto, x?.reparto) ?? [],
@@ -170,7 +171,8 @@ function mezclar(d: TituloEntrada['data'], x?: DatosTmdb, id?: string): Mezcla {
     fondoTmdb: x?.fondo,
     temporadas: d.temporadas ?? x?.temporadas,
     generos: x?.generos ?? [],
-    escenasCreditos: x?.escenasCreditos ?? [],
+    // Las escenas escritas a mano (con su `momento`) mandan: TMDB cuenta como escena hasta una dedicatoria
+    escenasCreditos: aMano.length ? (['durante', 'despues'] as const).filter((m) => aMano.includes(m)) : (x?.escenasCreditos ?? []),
     deTmdb,
   };
 }

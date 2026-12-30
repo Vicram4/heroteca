@@ -8,4 +8,4 @@ Nick Spencer and Daniel Acuña create him in 2015 for the series *Captain Americ
 
 ### Cinematic Universe
 
-Danny Ramirez plays him in [The Falcon and the Winter Soldier](/marvel/the-falcon-and-the-winter-soldier-t1/), from 2021, as the lieutenant who helps Sam track the Flag Smashers. In [Captain America: Brave New World](/marvel/capitan-america-brave-new-world/), from 2025, he is already the new Falcon. Ramirez is in the announced cast of [Avengers: Doomsday](/proximamente/vengadores-doomsday/).
+Danny Ramirez plays him in [The Falcon and the Winter Soldier](/marvel/the-falcon-and-the-winter-soldier-t1/), from 2021, as the lieutenant who helps Sam track the Flag Smashers. In [Captain America: Brave New World](/marvel/capitan-america-brave-new-world/), from 2025, he is already the new Falcon. Ramirez appears in [Avengers: Doomsday](/marvel/vengadores-doomsday/).

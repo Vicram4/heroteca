@@ -21,4 +21,4 @@ Aparece en los cómics desde la llegada de Scott Lang como Ant-Man, a finales de
 
 ### Universo Cinematográfico
 
-Abby Ryder Fortson la interpreta de niña en [Ant-Man](/marvel/ant-man-2015/) y [Ant-Man y la Avispa](/marvel/ant-man-y-la-avispa/), y Emma Fuhrmann, ya adolescente, en [Vengadores: Endgame](/marvel/vengadores-endgame/). Kathryn Newton la retoma en [Ant-Man y la Avispa: Quantumanía](/marvel/ant-man-y-la-avispa-quantumania/), donde ||se pone su propio traje y lucha en el Reino Cuántico junto a su padre||. Newton está en el reparto anunciado de [Vengadores: Doomsday](/proximamente/vengadores-doomsday/).
+Abby Ryder Fortson la interpreta de niña en [Ant-Man](/marvel/ant-man-2015/) y [Ant-Man y la Avispa](/marvel/ant-man-y-la-avispa/), y Emma Fuhrmann, ya adolescente, en [Vengadores: Endgame](/marvel/vengadores-endgame/). Kathryn Newton la retoma en [Ant-Man y la Avispa: Quantumanía](/marvel/ant-man-y-la-avispa-quantumania/), donde ||se pone su propio traje y lucha en el Reino Cuántico junto a su padre||. Newton sale en [Vengadores: Doomsday](/marvel/vengadores-doomsday/).

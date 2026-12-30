@@ -25,7 +25,7 @@ Taylor Kitsch lo interpreta en [X-Men orígenes: Lobezno](/marvel/x-men-origenes
 
 ### Universo Cinematográfico
 
-Channing Tatum está en el reparto anunciado de [Vengadores: Doomsday](/proximamente/vengadores-doomsday/), junto a los X-Men de las películas de Fox.
+Channing Tatum sale en [Vengadores: Doomsday](/marvel/vengadores-doomsday/), junto a los X-Men de las películas de Fox.
 
 ### Animación
 

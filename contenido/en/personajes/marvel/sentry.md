@@ -8,4 +8,4 @@ Paul Jenkins and Jae Lee create him in 2000 with a clever idea: presenting him a
 
 ### Cinematic Universe
 
-Lewis Pullman plays him in [Thunderbolts*](/marvel/thunderbolts/), from 2025, as a lost young man used for an experiment. ||In the end he joins Yelena and the others, who start presenting themselves as the New Avengers.|| Pullman is in the announced cast of [Avengers: Doomsday](/proximamente/vengadores-doomsday/).
+Lewis Pullman plays him in [Thunderbolts*](/marvel/thunderbolts/), from 2025, as a lost young man used for an experiment. ||In the end he joins Yelena and the others, who start presenting themselves as the New Avengers.|| Pullman appears in [Avengers: Doomsday](/marvel/vengadores-doomsday/).

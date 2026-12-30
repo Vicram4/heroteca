@@ -80,12 +80,19 @@ export interface Especial {
   /** Kit del día del estreno, con spoilers: solo se publica con `publicado: true` */
   final?: {
     publicado: boolean;
+    /** AAAA-MM-DD en que se publicó (para los datos estructurados); `revisado` da la última revisión */
+    publicadoEl?: string;
     /** Escenas durante y después de los créditos, en orden */
     poscreditos: { momento: 'durante' | 'despues'; texto: Bilingue }[];
     /** Cómo acaba, en párrafos */
     final: Bilingue[];
     /** Apariciones sorpresa */
     cameos: { quien: Bilingue; texto: Bilingue }[];
+    /**
+     * Actores de esas apariciones, con el nombre de TMDB: no salen en el reparto de la ficha ni en las páginas de
+     * personajes y actores, para no destripar la película. Cuando ya no sea secreto, se vacía la lista.
+     */
+    sorpresas?: string[];
     /** Qué significa para lo que viene, en párrafos */
     significado: Bilingue[];
     fuentes: Fuente[];
@@ -94,13 +101,13 @@ export interface Especial {
 }
 
 export const ESPECIALES: Record<number, Especial> = {
-  // Vengadores: Doomsday. Revisado con la web el 29 de noviembre de 2026.
+  // Vengadores: Doomsday. Revisado con la web el 31 de diciembre de 2026, ya estrenada.
   1003596: {
     universo: 'marvel',
     ruta: { es: 'vengadores-doomsday', en: 'avengers-doomsday' },
     titulo: { es: 'Vengadores: Doomsday', en: 'Avengers: Doomsday' },
     direccion: ['Anthony Russo', 'Joe Russo'],
-    revisado: '2026-11-29',
+    revisado: '2026-12-31',
     hechos: [
       {
         es: 'La dirigen Anthony y Joe Russo, los mismos de Capitán América: El soldado de invierno, Civil War, Infinity War y Endgame. El guion es de Stephen McFeely y Michael Waldron, la música de Alan Silvestri y la produce Kevin Feige para Marvel Studios.',
@@ -123,30 +130,38 @@ export const ESPECIALES: Record<number, Especial> = {
         en: 'It was shot from April to September 2025 at Pinewood Studios in England, with location work in England and Bahrain.',
       },
       {
-        es: 'No se proyecta en IMAX, porque esas salas tienen Dune: Parte tres por las mismas fechas. Su formato especial es Infinity Vision: un sello de Disney para salas grandes que cumplen sus requisitos de imagen y sonido, no una tecnología nueva.',
-        en: 'It is not playing in IMAX, because those screens have Dune: Part Three on the same dates. Its premium format is Infinity Vision: a Disney certification for large auditoriums that meet its picture and sound standards, not a new technology.',
+        es: 'No se estrenó en IMAX, porque esas salas tenían Dune: Parte tres por las mismas fechas. Su formato especial es Infinity Vision: un sello de Disney para salas grandes que cumplen sus requisitos de imagen y sonido, no una tecnología nueva.',
+        en: 'It did not open in IMAX, because those screens had Dune: Part Three on the same dates. Its premium format is Infinity Vision: a Disney certification for large auditoriums that meet its picture and sound standards, not a new technology.',
       },
       {
-        es: 'El estreno mundial es el 14 de diciembre de 2026 en el Intuit Dome de Los Ángeles.',
-        en: 'The world premiere is on December 14, 2026, at the Intuit Dome in Los Angeles.',
+        es: 'El estreno mundial fue el 14 de diciembre de 2026 en el Intuit Dome de Los Ángeles, y en España llegó a los cines el jueves 17.',
+        en: 'The world premiere was on December 14, 2026, at the Intuit Dome in Los Angeles, and it opened in US cinemas on Friday the 18th.',
       },
       {
-        es: 'En España vendió más de 90.000 entradas en las primeras 48 horas de preventa, según Disney. El tráiler final, del 23 de noviembre, sumó 563 millones de visualizaciones en 24 horas.',
+        es: 'En España se vendieron más de 90.000 entradas en las primeras 48 horas de preventa, según Disney. El tráiler final, del 23 de noviembre, sumó 563 millones de visualizaciones en 24 horas.',
         en: 'In Spain it sold more than 90,000 tickets in the first 48 hours of presales, according to Disney. The final trailer, released on November 23, drew 563 million views in 24 hours.',
+      },
+      {
+        es: 'Dura 2 horas y 31 minutos (151 minutos), según la clasificación británica por edades (BBFC). La cifra de 165 minutos que circuló durante meses no era la buena.',
+        en: 'It runs 2 hours and 31 minutes (151 minutes), according to the British film classification board (BBFC). The 165-minute figure that circulated for months was wrong.',
+      },
+      {
+        es: 'Tiene una escena al final de todos los créditos. En los primeros días solo se vio en las salas Infinity Vision; tras las quejas del público, Disney la añadió al resto de copias.',
+        en: 'It has one scene after all the credits. In the first days it was only shown on Infinity Vision screens; after complaints from audiences, Disney added it to the rest of the prints.',
+      },
+      {
+        es: 'A 30 de diciembre de 2026 llevaba recaudados más de 1.600 millones de dólares en todo el mundo. La crítica está dividida (39 % de reseñas positivas en Rotten Tomatoes) y el público de Estados Unidos le puso una B en CinemaScore.',
+        en: 'As of December 30, 2026, it had grossed more than $1.6 billion worldwide. Critics are split (39% positive reviews on Rotten Tomatoes) and US audiences gave it a B on CinemaScore.',
       },
     ],
     sinConfirmar: [
       {
-        es: 'La duración: Joe Russo habla de unas dos horas y media (unos 150 minutos), pero Marvel no ha publicado una cifra oficial. Durante meses circuló otra de 165 minutos.',
-        en: 'The runtime: Joe Russo has spoken of about two and a half hours (around 150 minutes), but Marvel has not published an official figure. A 165-minute figure circulated for months.',
+        es: 'La fecha de llegada a Disney+: Disney todavía no la ha anunciado.',
+        en: 'The Disney+ release date: Disney hasn’t announced it yet.',
       },
       {
-        es: 'Spider-Man, Lobezno, Deadpool y Doctor Strange salen en muchas noticias, pero no están en el reparto que ha anunciado Marvel. Tampoco Kate Bishop (Hailee Steinfeld).',
-        en: 'Spider-Man, Wolverine, Deadpool and Doctor Strange appear in many reports, but they are not in the cast Marvel has announced. Neither is Kate Bishop (Hailee Steinfeld).',
-      },
-      {
-        es: 'Cuántas escenas poscréditos tiene y quién sale en ellas: se sabrá el día del estreno.',
-        en: 'How many post-credits scenes it has and who is in them: we’ll know on release day.',
+        es: 'El reparto de voces en castellano: no hemos encontrado una lista publicada por Disney ni por un medio fiable.',
+        en: 'The Castilian Spanish voice cast: we haven’t found a list published by Disney or by a reliable outlet.',
       },
     ],
     fechas: [
@@ -330,8 +345,8 @@ export const ESPECIALES: Record<number, Especial> = {
     plataforma: {
       pregunta: { es: '¿Cuándo llega Vengadores: Doomsday a Disney+?', en: 'When is Avengers: Doomsday coming to Disney+?' },
       respuesta: {
-        es: 'Disney no ha anunciado la fecha: primero se estrena solo en cines. Como referencia, Thunderbolts* y Los Cuatro Fantásticos: Primeros pasos llegaron a Disney+ unos tres o cuatro meses después de su estreno en cines, pero no es una fecha confirmada. Esta página se actualizará cuando se anuncie.',
-        en: 'Disney hasn’t announced a date: it opens in cinemas only. For reference, Thunderbolts* and The Fantastic Four: First Steps reached Disney+ about three to four months after their theatrical release, but that is not a confirmed date. This page will be updated once it’s announced.',
+        es: 'Disney no ha anunciado la fecha: de momento solo se ve en cines. Como referencia, Thunderbolts* y Los Cuatro Fantásticos: Primeros pasos llegaron a Disney+ unos tres o cuatro meses después de su estreno en cines, pero no es una fecha confirmada. Esta página se actualizará cuando se anuncie.',
+        en: 'Disney hasn’t announced a date: for now it is only in cinemas. For reference, Thunderbolts* and The Fantastic Four: First Steps reached Disney+ about three to four months after their theatrical release, but that is not a confirmed date. This page will be updated once it’s announced.',
       },
     },
     despues: {
@@ -347,20 +362,99 @@ export const ESPECIALES: Record<number, Especial> = {
       ],
     },
     final: {
-      // El día del estreno: rellenar con críticas fiables y poner publicado: true (ver docs/MANUAL.md)
-      publicado: false,
-      poscreditos: [],
-      final: [],
-      cameos: [],
-      significado: [],
-      fuentes: [],
+      publicado: true,
+      publicadoEl: '2026-12-31',
+      poscreditos: [
+        {
+          momento: 'despues',
+          texto: {
+            es: 'En Battleworld, un grupo de Hulks rojos cabalga a lomos de dinosaurios, con uno rojo al frente: un guiño a Devil Dinosaur, el tiranosaurio de los cómics de Marvel. Es muy corta y varios medios la relacionan con Planet Hulk. A mitad de los créditos no hay escena, sino una tarjeta en recuerdo de Patrick Stewart.',
+            en: 'On Battleworld, a group of Red Hulks rides on the backs of dinosaurs, with a red one in the lead: a nod to Devil Dinosaur, the tyrannosaur from Marvel comics. It is very short, and several outlets link it to Planet Hulk. There is no mid-credits scene, only a card in memory of Patrick Stewart.',
+          },
+        },
+      ],
+      final: [
+        {
+          es: 'Doom se presenta como aliado: dice que quiere ayudar a Reed Richards a mantener separados los tres últimos universos. En realidad es él quien provoca las incursiones, los choques entre universos: mató a Loki y arrancó el corazón de Yggdrasil, el árbol que sostenía el multiverso. Lo mueve la venganza. Su mujer y su hijo murieron en un accidente ligado a la llegada a su universo de Steve Rogers y Peggy Carter, a los que Loki había escondido allí de la AVT.',
+          en: 'Doom presents himself as an ally: he says he wants to help Reed Richards keep the last three universes apart. In fact he is the one causing the incursions, the collisions between universes: he killed Loki and tore out the heart of Yggdrasil, the tree that held the multiverse together. Revenge drives him. His wife and son died in an accident tied to the arrival in his universe of Steve Rogers and Peggy Carter, whom Loki had hidden there from the TVA.',
+        },
+        {
+          es: 'En la batalla, Scott Lang muere al destruir uno de los cañones. Doom apunta otro contra la Tierra de los X-Men, que desaparece con buena parte del equipo. Thor recibe el poder de Odín y está a punto de ganar, pero duda cuando le quita la máscara y ve la cara de Tony Stark, y Doom lo mata.',
+          en: 'During the battle, Scott Lang dies destroying one of the cannons. Doom turns another on the X-Men’s Earth, which vanishes along with much of the team. Thor receives Odin’s power and comes close to winning, but he hesitates when he unmasks Doom and sees Tony Stark’s face, and Doom kills him.',
+        },
+        {
+          es: 'Cuando chocan los dos últimos universos, Doom sacrifica a James, el hijo de Steve y Peggy, y completa su ritual: nace Battleworld, un mundo hecho con trozos de otros en el que los héroes capturados tienen vidas y recuerdos nuevos. Él lo gobierna como Dios Emperador, con los 4 Fantásticos a su servicio. Steve parece conservar la memoria: es un gladiador al que el público llama «Nómada».',
+          en: 'When the last two universes collide, Doom sacrifices James, Steve and Peggy’s son, and completes his ritual: Battleworld is born, a world made from pieces of others where the captured heroes have new lives and memories. He rules it as God Emperor, with the Fantastic Four at his service. Steve seems to have kept his memory: he is a gladiator the crowd calls “Nomad”.',
+        },
+        {
+          es: 'La última imagen antes de los créditos es una nave con el rótulo «Stark Solutions» que se estrella en Battleworld. Dentro va otro Tony Stark, también interpretado por Robert Downey Jr. Algunos medios la cuentan como la primera escena poscréditos, aunque va antes de ellos.',
+          en: 'The last image before the credits is a ship marked “Stark Solutions” crashing on Battleworld. Inside is another Tony Stark, also played by Robert Downey Jr. Some outlets count it as the first post-credits scene, although it comes before them.',
+        },
+      ],
+      cameos: [
+        {
+          quien: { es: 'Tobey Maguire (Spider-Man)', en: 'Tobey Maguire (Spider-Man)' },
+          texto: { es: 'Sale al principio: su universo se destruye al chocar con el de los X-Men.', en: 'He appears at the start: his universe is destroyed when it collides with that of the X-Men.' },
+        },
+        {
+          quien: { es: 'Hugh Jackman y Ryan Reynolds (Lobezno y Deadpool)', en: 'Hugh Jackman and Ryan Reynolds (Wolverine and Deadpool)' },
+          texto: { es: 'Están con los X-Men al principio y más tarde entre los prisioneros de Doom.', en: 'They are with the X-Men at the start and later among Doom’s prisoners.' },
+        },
+        {
+          quien: { es: 'Tom Holland (Spider-Man)', en: 'Tom Holland (Spider-Man)' },
+          texto: { es: 'Es uno de los héroes que Doom tiene cautivos.', en: 'He is one of the heroes Doom is holding captive.' },
+        },
+        {
+          quien: { es: 'Elizabeth Olsen (Bruja Escarlata)', en: 'Elizabeth Olsen (Scarlet Witch)' },
+          texto: { es: 'También está entre los cautivos.', en: 'She is also among the captives.' },
+        },
+        {
+          quien: { es: 'Benedict Cumberbatch, Benedict Wong, Brie Larson y Mark Ruffalo', en: 'Benedict Cumberbatch, Benedict Wong, Brie Larson and Mark Ruffalo' },
+          texto: { es: 'Doctor Strange, Wong, Capitana Marvel y Hulk se ven un momento entre los prisioneros.', en: 'Doctor Strange, Wong, Captain Marvel and Hulk are briefly seen among the prisoners.' },
+        },
+      ],
+      // Hailee Steinfeld e Iman Vellani: solo las lista TMDB, así que no se cuentan arriba
+      sorpresas: [
+        'Tobey Maguire',
+        'Hugh Jackman',
+        'Ryan Reynolds',
+        'Tom Holland',
+        'Elizabeth Olsen',
+        'Benedict Cumberbatch',
+        'Benedict Wong',
+        'Brie Larson',
+        'Mark Ruffalo',
+        'Hailee Steinfeld',
+        'Iman Vellani',
+      ],
+      significado: [
+        {
+          es: 'Vengadores: Secret Wars, que llega el 17 de diciembre de 2027, empieza donde acaba esta: en Battleworld. Es el mismo escenario del cómic Secret Wars de 2015, de Jonathan Hickman y Esad Ribić, en el que Doom también gobierna como un dios un mundo hecho con restos de otros.',
+          en: 'Avengers: Secret Wars, out on December 17, 2027, picks up where this one ends: on Battleworld. It is the same setting as the 2015 Secret Wars comic by Jonathan Hickman and Esad Ribić, in which Doom also rules like a god over a world made from the remains of others.',
+        },
+        {
+          es: 'En ese cómic, un grupo de supervivientes recuerda el multiverso y se rebela contra Doom. Por eso muchos medios creen que Steve, que parece acordarse de todo, tendrá ese papel, y que el otro Tony Stark acabará frente a un Doom con su misma cara. Marvel no lo ha confirmado.',
+          en: 'In that comic, a group of survivors remembers the multiverse and rebels against Doom. That is why many outlets expect Steve, who seems to remember everything, to take on that role, and the other Tony Stark to end up facing a Doom with his own face. Marvel hasn’t confirmed it.',
+        },
+      ],
+      fuentes: [
+        { nombre: 'TheWrap, final explicado', url: 'https://www.thewrap.com/creative-content/movies/avengers-doomsday-ending-explained-secret-wars/' },
+        { nombre: 'Looper, final explicado', url: 'https://www.looper.com/2348737/avengers-doomsday-ending-explained-doctor-doom-battleworld-tony-stark/' },
+        { nombre: 'ComicBookMovie, final explicado', url: 'https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-ending-explained-doctor-dooms-plan-the-final-incursion-and-what-happens-next-a231542' },
+        { nombre: 'Inverse, final explicado', url: 'https://www.inverse.com/entertainment/avengers-doomsday-ending-explained-secret-wars' },
+        { nombre: 'SYFY WIRE, el final y Secret Wars', url: 'https://www.syfy.com/syfy-wire/what-avengers-doomsdays-ending-means-ahead-of-avengers-secret-wars' },
+        { nombre: 'Kotaku, la escena poscréditos', url: 'https://kotaku.com/avengers-doomsday-post-credits-scene-infinity-vision-2001010455' },
+        { nombre: '3DJuegos, final explicado', url: 'https://www.3djuegos.com/tv-series/noticias/final-vengadores-doomsday-explicado-que-ha-pasado-multiverso-que-sus-escenas-poscreditos-mejor-pista-que-nos-espera' },
+        { nombre: 'Complex, la escena poscréditos', url: 'https://complex.com/pop-culture/a/backwoodsaltar/avengers-doomsday-post-credit-scene' },
+      ],
     },
     fuentes: [
       { nombre: 'Wikipedia (en), «Avengers: Doomsday»', url: 'https://en.wikipedia.org/wiki/Avengers:_Doomsday' },
       { nombre: 'Disney+, reparto y personajes', url: 'https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters' },
       { nombre: 'Disney España (prensa), preventa', url: 'https://prensa.disney.es/noticias/vengadores:doomsdaysuperalas90.000entradasvendidasenlasprimeras48horasdepreventaenespa%C3%B1a' },
       { nombre: 'Que.es, estreno adelantado en España', url: 'https://www.que.es/2026/10/04/vengadores-doomsday-estreno-espana/' },
-      { nombre: 'Que.es, duración según Joe Russo', url: 'https://www.que.es/2026/11/28/vengadores-doomsday-duracion-estreno/' },
+      { nombre: 'ComicBookMovie, clasificación y duración según la BBFC', url: 'https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-bbfc-rating-and-runtime-revealed-as-first-footage-preview-details-surface-a231306' },
+      { nombre: 'Kotaku, la escena poscréditos en las salas Infinity Vision', url: 'https://kotaku.com/avengers-doomsday-post-credits-scene-infinity-vision-2001010455' },
       { nombre: 'Empire, estreno en Reino Unido', url: 'https://www.empireonline.com/movies/news/avengers-doomsday-officially-sets-earlier-uk-cinema-release/' },
       { nombre: 'Que.es, visualizaciones del tráiler final', url: 'https://www.que.es/2026/11/28/vengadores-doomsday-trailer-record-visitas/' },
       { nombre: 'Axios, Infinity Vision', url: 'https://www.axios.com/2026/07/20/avengers-doomsday-trailer-marvel-infinity-vision' },

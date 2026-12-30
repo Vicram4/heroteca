@@ -17,4 +17,4 @@ Ken Bald y Syd Shores la crean para *Marvel Mystery Comics* #82, de 1947, en ple
 
 ### Universo Cinematográfico
 
-Mabel Cadena la interpreta en [Black Panther: Wakanda Forever](/marvel/black-panther-wakanda-forever/), de 2022, como una de las guerreras de [Talokan](/marvel/wiki/talokan/). Cadena está en el reparto anunciado de [Vengadores: Doomsday](/proximamente/vengadores-doomsday/).
+Mabel Cadena la interpreta en [Black Panther: Wakanda Forever](/marvel/black-panther-wakanda-forever/), de 2022, como una de las guerreras de [Talokan](/marvel/wiki/talokan/). Cadena sale en [Vengadores: Doomsday](/marvel/vengadores-doomsday/).

@@ -25,11 +25,7 @@ export interface ExtraEstreno {
 }
 
 export const EXTRAS_ESTRENOS: Record<number, ExtraEstreno> = {
-  // Vengadores: Doomsday. España: jueves 17 de diciembre (Disney España adelantó el estreno en octubre de 2026;
-  // el tráiler final español lo dice: «Jueves 17 de diciembre solo en cines»). TMDB seguía con el 18 el 29 de noviembre.
-  // Duración: TMDB daba 165 minutos; Joe Russo habló de unos 150 en noviembre de 2026 (no hay cifra oficial).
-  1003596: {
-    cines: { ES: '2026-12-17' },
-    duracion: { minutos: 150, oficial: false, fuente: { es: 'Joe Russo, uno de sus directores', en: 'co-director Joe Russo' } },
-  },
+  // Vengadores: Doomsday. Duración: 151 minutos según la clasificación británica (BBFC); TMDB seguía con 165 el 31 de
+  // diciembre de 2026. La ficha lleva la misma cifra en `duracion`. Las fechas de cines ya son las buenas en TMDB.
+  1003596: { duracion: { minutos: 151, oficial: true } },
 };

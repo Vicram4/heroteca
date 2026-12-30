@@ -8,4 +8,4 @@ Bill Everett creates him in 1939, the same year the company that would become Ma
 
 ### Cinematic Universe
 
-Tenoch Huerta Mejía plays him in [Black Panther: Wakanda Forever](/marvel/black-panther-wakanda-forever/), from 2022, which swaps Atlantis for Talokan, an undersea kingdom inspired by Maya culture, where he is called K'uk'ulkan. ||After clashing with Wakanda, he ends up agreeing a truce with Shuri.|| Huerta is in the announced cast of [Avengers: Doomsday](/proximamente/vengadores-doomsday/), with Mabel Cadena as his cousin Namora.
+Tenoch Huerta Mejía plays him in [Black Panther: Wakanda Forever](/marvel/black-panther-wakanda-forever/), from 2022, which swaps Atlantis for Talokan, an undersea kingdom inspired by Maya culture, where he is called K'uk'ulkan. ||After clashing with Wakanda, he ends up agreeing a truce with Shuri.|| Huerta appears in [Avengers: Doomsday](/marvel/vengadores-doomsday/), with Mabel Cadena as his cousin Namora.

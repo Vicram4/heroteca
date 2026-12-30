@@ -25,7 +25,7 @@ Alan Cumming lo interpreta en [X-Men 2](/marvel/x-men-2/), de 2003, que empieza 
 
 ### Universo Cinematográfico
 
-Alan Cumming vuelve al papel en [Vengadores: Doomsday](/proximamente/vengadores-doomsday/), más de veinte años después, con el resto de los X-Men de las películas de Fox.
+Alan Cumming vuelve al papel en [Vengadores: Doomsday](/marvel/vengadores-doomsday/), más de veinte años después, con el resto de los X-Men de las películas de Fox.
 
 ### Animación
 

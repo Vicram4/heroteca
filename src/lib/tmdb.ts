@@ -3,6 +3,7 @@
  * (lo genera scripts/sincronizar_tmdb.py). Al compilar no se contacta con TMDB.
  */
 import correcciones from '../../datos/correcciones-tmdb.json';
+import { ESPECIALES } from '../config/especiales';
 
 export interface CapituloTmdb {
   codigo: string;
@@ -63,6 +64,14 @@ const correctorDe = (idioma: 'es' | 'en') => {
       .trim() as T;
 };
 
+/** Quita del reparto las apariciones sorpresa (`final.sorpresas` en config/especiales.ts): si no, destripan la película. */
+const sinSorpresas = (d: DatosTmdb) => {
+  const sorpresas = d.tipo === 'movie' ? ESPECIALES[d.id]?.final?.sorpresas : undefined;
+  if (!sorpresas) return {};
+  const visible = (r: { actor: string }) => !sorpresas.includes(r.actor);
+  return { reparto: d.reparto?.filter(visible), cameos: d.cameos?.filter(visible) };
+};
+
 const corregirDatos = (datos: Record<string, DatosTmdb>, idioma: 'es' | 'en') => {
   const corregir = correctorDe(idioma);
   return Object.fromEntries(
@@ -72,6 +81,7 @@ const corregirDatos = (datos: Record<string, DatosTmdb>, idioma: 'es' | 'en') =>
         ...d,
         titulo: corregir(d.titulo),
         sinopsis: corregir(d.sinopsis),
+        ...sinSorpresas(d),
         capitulos: d.capitulos?.map((c) => ({ ...c, titulo: corregir(c.titulo), sinopsis: corregir(c.sinopsis) })),
       },
     ]),

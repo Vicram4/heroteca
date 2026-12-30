@@ -6,4 +6,4 @@ It was created for [Black Panther: Wakanda Forever](/marvel/black-panther-wakand
 
 ## On screen
 
-||In Wakanda Forever, Namor wants Wakanda to join Talokan against the rest of the world, and the clash between the two kingdoms ends in a truce with Shuri.|| Tenoch Huerta Mejía (Namor) and Mabel Cadena (Namora) are in the announced cast of [Avengers: Doomsday](/proximamente/vengadores-doomsday/).
+||In Wakanda Forever, Namor wants Wakanda to join Talokan against the rest of the world, and the clash between the two kingdoms ends in a truce with Shuri.|| Tenoch Huerta Mejía (Namor) and Mabel Cadena (Namora) appear in [Avengers: Doomsday](/marvel/vengadores-doomsday/).

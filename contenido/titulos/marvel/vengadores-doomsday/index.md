@@ -1,6 +1,4 @@
 ---
-# BORRADOR: no se publica mientras esté en docs/borradores/. Ver «Día del estreno de Vengadores: Doomsday» en docs/MANUAL.md.
-# Al publicarlo, moverlo a contenido/titulos/marvel/vengadores-doomsday/index.md y borrar estas dos líneas de aviso.
 titulo: 'Vengadores: Doomsday'
 otrosTitulos:
 - 'Avengers: Doomsday'
@@ -12,8 +10,8 @@ numero: 102
 sagas:
 - fase-6
 anio: 2026
-# Época: sin confirmar antes del estreno. Revisar el día del estreno (Wikipedia, «Marvel Cinematic Universe timeline»).
-epoca: 'sin fecha'
+epoca: '2029'
+duracion: 151
 tmdb:
   id: 1003596
   tipo: movie
@@ -25,9 +23,8 @@ conexiones:
   - deadpool-y-wolverine
   - thunderbolts
   - los-cuatro-fantasticos-primeros-pasos
-  # El día del estreno, con fuente fiable (y lo mismo en src/config/estrenos.ts):
-  # postCreditos:
-  # - momento: durante
-  #   texto: "…"
-  #   textoEn: "…"
+  postCreditos:
+  - momento: despues
+    texto: "En Battleworld, un grupo de Hulks rojos cabalga a lomos de dinosaurios, con uno rojo al frente: un guiño a Devil Dinosaur. Al principio solo se vio en las salas Infinity Vision."
+    textoEn: "On Battleworld, a group of Red Hulks rides on the backs of dinosaurs, with a red one in the lead: a nod to Devil Dinosaur. At first it was only shown on Infinity Vision screens."
 ---

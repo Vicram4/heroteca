@@ -128,8 +128,8 @@ export const GUIAS: Guia[] = [
     descripcion:
       'Las películas y series que conviene ver antes de Vengadores: Doomsday (diciembre de 2026): lo imprescindible, el multiverso, los héroes que vuelven y los X-Men de siempre.',
     intro: [
-      'Vengadores: Doomsday llega a los cines en diciembre de 2026 y junta a medio Universo Marvel: los Vengadores que quedan, los Thunderbolts*, los Cuatro Fantásticos, Wakanda y, por primera vez, los X-Men de las películas de Fox. Delante de todos, Robert Downey Jr. como Doctor Doom.',
-      'No hace falta verlo todo. La primera ruta es lo imprescindible para llegar con la historia clara; las demás amplían según el personaje que más te interese. La selección sigue el reparto anunciado por Marvel Studios y las guías de visionado más citadas; hasta el estreno no se sabrá qué pesa de verdad en la trama.',
+      'Vengadores: Doomsday llegó a los cines en diciembre de 2026 y junta a medio Universo Marvel: los Vengadores que quedan, los Thunderbolts*, los Cuatro Fantásticos, Wakanda y, por primera vez, los X-Men de las películas de Fox. Delante de todos, Robert Downey Jr. como Doctor Doom.',
+      'No hace falta verlo todo. La primera ruta es lo imprescindible para llegar con la historia clara; las demás amplían según el personaje que más te interese. La selección sigue el reparto de la película y las guías de visionado más citadas, y no cuenta nada de la trama de Doomsday.',
     ],
     tipo: 'rutas',
     secciones: [],
@@ -155,11 +155,11 @@ export const GUIAS: Guia[] = [
       },
       {
         titulo: 'Los héroes que vuelven',
-        texto: 'De dónde vienen Sam Wilson, Bucky, Yelena, Shuri, Namor y Shang-Chi, todos en el reparto anunciado.',
+        texto: 'De dónde vienen Sam Wilson, Bucky, Yelena, Shuri, Namor y Shang-Chi, todos en el reparto.',
         ids: ['the-falcon-and-the-winter-soldier-t1', 'capitan-america-brave-new-world', 'viuda-negra', 'black-panther-wakanda-forever', 'shang-chi-y-la-leyenda-de-los-diez-anillos'],
         en: {
           titulo: 'The returning heroes',
-          texto: 'Where Sam Wilson, Bucky, Yelena, Shuri, Namor and Shang-Chi come from, all in the announced cast.',
+          texto: 'Where Sam Wilson, Bucky, Yelena, Shuri, Namor and Shang-Chi come from, all in the cast.',
         },
       },
       {
@@ -178,8 +178,8 @@ export const GUIAS: Guia[] = [
       descripcion:
         'The films and series worth watching before Avengers: Doomsday (December 2026): the essentials, the multiverse, the returning heroes and the original X-Men.',
       intro: [
-        'Avengers: Doomsday hits cinemas in December 2026 and brings together half the Marvel Universe: the remaining Avengers, the Thunderbolts*, the Fantastic Four, Wakanda and, for the first time, the X-Men from the Fox films. Facing them all, Robert Downey Jr. as Doctor Doom.',
-        'You don’t need to watch everything. The first route is the essentials to arrive with the story clear; the others go further depending on the characters you care about most. The selection follows the cast announced by Marvel Studios and the most cited watch guides; until release, nobody knows what will really matter to the plot.',
+        'Avengers: Doomsday hit cinemas in December 2026 and brings together half the Marvel Universe: the remaining Avengers, the Thunderbolts*, the Fantastic Four, Wakanda and, for the first time, the X-Men from the Fox films. Facing them all, Robert Downey Jr. as Doctor Doom.',
+        'You don’t need to watch everything. The first route is the essentials to arrive with the story clear; the others go further depending on the characters you care about most. The selection follows the film’s cast and the most cited watch guides, and gives nothing away about the plot of Doomsday.',
       ],
     },
   },

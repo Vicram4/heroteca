@@ -17,4 +17,4 @@ Roy Thomas y John Buscema lo crean para *The Avengers* #62, de 1969, como un vil
 
 ### Universo Cinematográfico
 
-Winston Duke lo convierte en un personaje mucho más rico en [Black Panther](/marvel/black-panther/), de 2018, donde reta a T'Challa por el trono. ||Después le salva la vida y le da su apoyo contra Killmonger.|| Vuelve a luchar por Wakanda en [Vengadores: Infinity War](/marvel/vengadores-infinity-war/), [Vengadores: Endgame](/marvel/vengadores-endgame/) y [Black Panther: Wakanda Forever](/marvel/black-panther-wakanda-forever/), y Duke está en el reparto anunciado de [Vengadores: Doomsday](/proximamente/vengadores-doomsday/).
+Winston Duke lo convierte en un personaje mucho más rico en [Black Panther](/marvel/black-panther/), de 2018, donde reta a T'Challa por el trono. ||Después le salva la vida y le da su apoyo contra Killmonger.|| Vuelve a luchar por Wakanda en [Vengadores: Infinity War](/marvel/vengadores-infinity-war/), [Vengadores: Endgame](/marvel/vengadores-endgame/) y [Black Panther: Wakanda Forever](/marvel/black-panther-wakanda-forever/), y Duke sale en [Vengadores: Doomsday](/marvel/vengadores-doomsday/).

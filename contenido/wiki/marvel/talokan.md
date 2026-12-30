@@ -25,4 +25,4 @@ Es una creación de [Black Panther: Wakanda Forever](/marvel/black-panther-wakan
 
 ## En pantalla
 
-||En Wakanda Forever, Namor quiere que Wakanda se alíe con Talokan contra el resto del mundo, y el choque entre los dos reinos termina en una tregua con Shuri.|| Tenoch Huerta Mejía (Namor) y Mabel Cadena (Namora) están en el reparto anunciado de [Vengadores: Doomsday](/proximamente/vengadores-doomsday/).
+||En Wakanda Forever, Namor quiere que Wakanda se alíe con Talokan contra el resto del mundo, y el choque entre los dos reinos termina en una tregua con Shuri.|| Tenoch Huerta Mejía (Namor) y Mabel Cadena (Namora) salen en [Vengadores: Doomsday](/marvel/vengadores-doomsday/).

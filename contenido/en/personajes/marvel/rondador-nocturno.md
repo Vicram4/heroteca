@@ -12,7 +12,7 @@ Alan Cumming plays him in [X2](/marvel/x-men-2/), from 2003, which opens with hi
 
 ### Cinematic Universe
 
-Alan Cumming returns to the role in [Avengers: Doomsday](/proximamente/vengadores-doomsday/), more than twenty years later, alongside the rest of the X-Men from Fox's films.
+Alan Cumming returns to the role in [Avengers: Doomsday](/marvel/vengadores-doomsday/), more than twenty years later, alongside the rest of the X-Men from Fox's films.
 
 ### Animation
 

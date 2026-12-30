@@ -22,4 +22,4 @@ Nick Spencer y Daniel Acuña lo crean en 2015 para la serie *Captain America: Sa
 
 ### Universo Cinematográfico
 
-Danny Ramirez lo interpreta en [The Falcon and the Winter Soldier](/marvel/the-falcon-and-the-winter-soldier-t1/), de 2021, como el teniente que ayuda a Sam a seguir el rastro de los Sin Bandera. En [Capitán América: Brave New World](/marvel/capitan-america-brave-new-world/), de 2025, ya es el nuevo Falcon. Ramirez está en el reparto anunciado de [Vengadores: Doomsday](/proximamente/vengadores-doomsday/).
+Danny Ramirez lo interpreta en [The Falcon and the Winter Soldier](/marvel/the-falcon-and-the-winter-soldier-t1/), de 2021, como el teniente que ayuda a Sam a seguir el rastro de los Sin Bandera. En [Capitán América: Brave New World](/marvel/capitan-america-brave-new-world/), de 2025, ya es el nuevo Falcon. Ramirez sale en [Vengadores: Doomsday](/marvel/vengadores-doomsday/).

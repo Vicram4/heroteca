@@ -21,7 +21,7 @@ Joseph Culp plays him in the unreleased [The Fantastic Four](/marvel/the-fantast
 
 ### Cinematic Universe
 
-Marvel announced at San Diego Comic-Con in July 2024 that Robert Downey Jr., Iron Man from 2008 to 2019, would play Doctor Doom. ||He surfaces in the post-credits scene of [The Fantastic Four: First Steps](/marvel/los-cuatro-fantasticos-primeros-pasos/), with his face hidden.|| He is the villain of [Avengers: Doomsday](/proximamente/vengadores-doomsday/), directed by Anthony and Joe Russo.
+Marvel announced at San Diego Comic-Con in July 2024 that Robert Downey Jr., Iron Man from 2008 to 2019, would play Doctor Doom. ||He surfaces in the post-credits scene of [The Fantastic Four: First Steps](/marvel/los-cuatro-fantasticos-primeros-pasos/), with his face hidden.|| He is the villain of [Avengers: Doomsday](/marvel/vengadores-doomsday/), directed by Anthony and Joe Russo.
 
 ### Animation
 

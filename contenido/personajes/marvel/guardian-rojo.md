@@ -21,4 +21,4 @@ Roy Thomas y John Buscema lo crean para *The Avengers* #43, de 1967. En los cóm
 
 ### Universo Cinematográfico
 
-David Harbour lo interpreta en [Viuda Negra](/marvel/viuda-negra/), de 2021, como el supersoldado que hizo de padre de Natasha y [Yelena](/marvel/personajes/yelena-belova/) en una familia falsa de espías. Vuelve en [Thunderbolts*](/marvel/thunderbolts/), de 2025, y Harbour está en el reparto anunciado de [Vengadores: Doomsday](/proximamente/vengadores-doomsday/).
+David Harbour lo interpreta en [Viuda Negra](/marvel/viuda-negra/), de 2021, como el supersoldado que hizo de padre de Natasha y [Yelena](/marvel/personajes/yelena-belova/) en una familia falsa de espías. Vuelve en [Thunderbolts*](/marvel/thunderbolts/), de 2025, y Harbour sale en [Vengadores: Doomsday](/marvel/vengadores-doomsday/).

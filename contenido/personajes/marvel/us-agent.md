@@ -20,4 +20,4 @@ Mark Gruenwald y Paul Neary lo crean en 1986 en *Captain America* #323 como Supe
 
 ### Universo Cinematográfico
 
-Wyatt Russell lo interpreta en [The Falcon and the Winter Soldier](/marvel/the-falcon-and-the-winter-soldier-t1/), de 2021, como el Capitán América que el gobierno presenta tras la marcha de Steve. ||Tras matar a un hombre a la vista de todos, le retiran el título, y Valentina Allegra de Fontaine lo recluta como U.S. Agent.|| Vuelve en [Thunderbolts*](/marvel/thunderbolts/), de 2025, y Russell está en el reparto anunciado de [Vengadores: Doomsday](/proximamente/vengadores-doomsday/).
+Wyatt Russell lo interpreta en [The Falcon and the Winter Soldier](/marvel/the-falcon-and-the-winter-soldier-t1/), de 2021, como el Capitán América que el gobierno presenta tras la marcha de Steve. ||Tras matar a un hombre a la vista de todos, le retiran el título, y Valentina Allegra de Fontaine lo recluta como U.S. Agent.|| Vuelve en [Thunderbolts*](/marvel/thunderbolts/), de 2025, y Russell sale en [Vengadores: Doomsday](/marvel/vengadores-doomsday/).

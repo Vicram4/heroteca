@@ -291,21 +291,21 @@
    "clave": "movie-1003596",
    "duracion": 165,
    "en": {
-    "fondo": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-    "poster": "/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
+    "fondo": "/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
+    "poster": "/hMotqODyfCeyKCgZSrjAskZ10zt.jpg",
     "sinopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
     "titulo": "Avengers: Doomsday",
     "trailer": "irVNGjRFZGk"
    },
    "es": {
-    "fondo": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-    "poster": "/nmEtVZZVtjZV5rOJ3CwUSqD98Zc.jpg",
+    "fondo": "/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
+    "poster": "/iubN6I1prMUt03JPw7N7W0FD8Em.jpg",
     "sinopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
     "titulo": "Vengadores: Doomsday",
     "trailer": "kZ2Nhqkx3-I"
    },
    "fecha": "2026-12-16",
-   "ficha": null,
+   "ficha": "marvel/vengadores-doomsday",
    "ruta": {
     "en": "avengers-doomsday",
     "es": "vengadores-doomsday"
@@ -460,7 +460,7 @@
     "trailer": null
    },
    "es": {
-    "fondo": null,
+    "fondo": "/6LyOKq70BT52qYlxLzAZ65H4DX7.jpg",
     "poster": "/jSn3jOzI91dOx4aVdfMrirWXH6R.jpg",
     "sinopsis": "Película ambientada en el Universo Cinematográfico de Marvel (MCU) basada en el equipo de Marvel Comics. Argumento por confirmar.",
     "titulo": "Untitled X-Men Film",
@@ -576,6 +576,6 @@
    "universo": "marvel"
   }
  ],
- "fecha": "2026-12-28",
+ "fecha": "2026-12-31",
  "fuente": "TMDB"
 }

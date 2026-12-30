@@ -8,4 +8,4 @@ Roy Thomas and John Buscema create him for *The Avengers* #62, from 1969, as a v
 
 ### Cinematic Universe
 
-Winston Duke turns him into a much richer character in [Black Panther](/marvel/black-panther/), from 2018, where he challenges T'Challa for the throne. ||Later he saves his life and backs him against Killmonger.|| He fights for Wakanda again in [Avengers: Infinity War](/marvel/vengadores-infinity-war/), [Avengers: Endgame](/marvel/vengadores-endgame/) and [Black Panther: Wakanda Forever](/marvel/black-panther-wakanda-forever/), and Duke is in the announced cast of [Avengers: Doomsday](/proximamente/vengadores-doomsday/).
+Winston Duke turns him into a much richer character in [Black Panther](/marvel/black-panther/), from 2018, where he challenges T'Challa for the throne. ||Later he saves his life and backs him against Killmonger.|| He fights for Wakanda again in [Avengers: Infinity War](/marvel/vengadores-infinity-war/), [Avengers: Endgame](/marvel/vengadores-endgame/) and [Black Panther: Wakanda Forever](/marvel/black-panther-wakanda-forever/), and Duke appears in [Avengers: Doomsday](/marvel/vengadores-doomsday/).

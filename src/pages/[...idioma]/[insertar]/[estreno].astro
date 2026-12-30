@@ -2,11 +2,9 @@
 import { conIdiomas, idiomaDe, textos, LOCALE } from '../../../i18n';
 import { todosLosEstrenos, type Estreno } from '../../../lib/proximamente';
 export function getStaticPaths() {
-  // Solo los estrenos sin ficha (los que tienen ficha redirigen a ella en Próximamente)
+  // También los que ya tienen ficha: el recuadro puede seguir puesto en otra web
   return conIdiomas(
-    todosLosEstrenos()
-      .filter((e) => !e.ficha)
-      .map((e) => ({ params: { insertar: 'insertar', estreno: e.ruta.es }, props: { e } })),
+    todosLosEstrenos().map((e) => ({ params: { insertar: 'insertar', estreno: e.ruta.es }, props: { e } })),
     (r) => ({ insertar: 'embed', estreno: (r.props as { e: Estreno }).e.ruta.en }),
   );
 }
@@ -20,7 +18,7 @@ export function getStaticPaths() {
 import condensada800 from '@fontsource/barlow-condensed/files/barlow-condensed-latin-800-normal.woff2?url';
 import { SITE } from '../../../config/site';
 import { GUIAS, guiaLoc } from '../../../config/guias';
-import { fechaDe, enEmision, textosEstreno } from '../../../lib/proximamente';
+import { enlaceEstreno as rutaEstreno, fechaDe, enEmision, textosEstreno } from '../../../lib/proximamente';
 import { paisDe } from '../../../lib/dondever';
 import { imagenTmdb } from '../../../lib/tmdb';
 import { rutaEnIdioma } from '../../../i18n/rutas';
@@ -36,7 +34,7 @@ const absoluta = async (ruta: string) => new URL(await rutaEnIdioma(ruta, idioma
 const guiaBase = GUIAS.find((g) => g.antesDe === e.tmdb.id);
 const guia = guiaBase && guiaLoc(guiaBase, idioma);
 const enlaceGuia = guia ? await absoluta(`/${guia.universo}/guias/${guiaBase!.id}/`) : undefined;
-const enlaceEstreno = await absoluta(`/proximamente/${e.ruta.es}/`);
+const enlaceEstreno = await absoluta(rutaEstreno(e));
 const rotulo = e.tipo === 'pelicula' ? p.enCines : enEmision(e) ? p.proximoEpisodio(e.temporada ?? 1, e.episodio ?? 1) : p.seEstrena;
 const diasAlPublicar = Math.max(0, Math.ceil((Date.parse(`${dia}T00:00:00Z`) - Date.now()) / 86400000));
 const yaRotulo = e.tipo === 'pelicula' ? p.insertarEnCines : p.insertarEstrenada;

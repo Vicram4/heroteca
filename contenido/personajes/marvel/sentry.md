@@ -20,4 +20,4 @@ Paul Jenkins y Jae Lee lo crean en 2000 con una idea ingeniosa: presentarlo como
 
 ### Universo Cinematográfico
 
-Lewis Pullman lo interpreta en [Thunderbolts*](/marvel/thunderbolts/), de 2025, como un joven perdido al que han usado para un experimento. ||Al final se une a Yelena y los demás, que pasan a presentarse como los Nuevos Vengadores.|| Pullman está en el reparto anunciado de [Vengadores: Doomsday](/proximamente/vengadores-doomsday/).
+Lewis Pullman lo interpreta en [Thunderbolts*](/marvel/thunderbolts/), de 2025, como un joven perdido al que han usado para un experimento. ||Al final se une a Yelena y los demás, que pasan a presentarse como los Nuevos Vengadores.|| Pullman sale en [Vengadores: Doomsday](/marvel/vengadores-doomsday/).

@@ -21,4 +21,4 @@ David Michelinie y Bob Layton crean al Fantasma original para *Iron Man* #219, d
 
 ### Universo Cinematográfico
 
-Hannah John-Kamen interpreta a Ava Starr en [Ant-Man y la Avispa](/marvel/ant-man-y-la-avispa/), de 2018, una versión nueva del personaje: la hija de un científico que trabajó con Hank Pym, atrapada entre dimensiones tras un accidente. Vuelve en [Thunderbolts*](/marvel/thunderbolts/), de 2025, y John-Kamen está en el reparto anunciado de [Vengadores: Doomsday](/proximamente/vengadores-doomsday/).
+Hannah John-Kamen interpreta a Ava Starr en [Ant-Man y la Avispa](/marvel/ant-man-y-la-avispa/), de 2018, una versión nueva del personaje: la hija de un científico que trabajó con Hank Pym, atrapada entre dimensiones tras un accidente. Vuelve en [Thunderbolts*](/marvel/thunderbolts/), de 2025, y John-Kamen sale en [Vengadores: Doomsday](/marvel/vengadores-doomsday/).

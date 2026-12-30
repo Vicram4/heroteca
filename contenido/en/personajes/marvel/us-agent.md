@@ -8,4 +8,4 @@ Mark Gruenwald and Paul Neary create him in 1986 in *Captain America* #323 as Su
 
 ### Cinematic Universe
 
-Wyatt Russell plays him in [The Falcon and the Winter Soldier](/marvel/the-falcon-and-the-winter-soldier-t1/), from 2021, as the Captain America the government unveils after Steve's departure. ||After he kills a man in front of everyone, he is stripped of the title, and Valentina Allegra de Fontaine recruits him as U.S. Agent.|| He returns in [Thunderbolts*](/marvel/thunderbolts/), from 2025, and Russell is in the announced cast of [Avengers: Doomsday](/proximamente/vengadores-doomsday/).
+Wyatt Russell plays him in [The Falcon and the Winter Soldier](/marvel/the-falcon-and-the-winter-soldier-t1/), from 2021, as the Captain America the government unveils after Steve's departure. ||After he kills a man in front of everyone, he is stripped of the title, and Valentina Allegra de Fontaine recruits him as U.S. Agent.|| He returns in [Thunderbolts*](/marvel/thunderbolts/), from 2025, and Russell appears in [Avengers: Doomsday](/marvel/vengadores-doomsday/).

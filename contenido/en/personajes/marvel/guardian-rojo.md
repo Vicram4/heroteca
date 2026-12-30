@@ -8,4 +8,4 @@ Roy Thomas and John Buscema create him for *The Avengers* #43, from 1967. In the
 
 ### Cinematic Universe
 
-David Harbour plays him in [Black Widow](/marvel/viuda-negra/), from 2021, as the super-soldier who played father to Natasha and [Yelena](/marvel/personajes/yelena-belova/) in a fake family of spies. He returns in [Thunderbolts*](/marvel/thunderbolts/), from 2025, and Harbour is in the announced cast of [Avengers: Doomsday](/proximamente/vengadores-doomsday/).
+David Harbour plays him in [Black Widow](/marvel/viuda-negra/), from 2021, as the super-soldier who played father to Natasha and [Yelena](/marvel/personajes/yelena-belova/) in a fake family of spies. He returns in [Thunderbolts*](/marvel/thunderbolts/), from 2025, and Harbour appears in [Avengers: Doomsday](/marvel/vengadores-doomsday/).

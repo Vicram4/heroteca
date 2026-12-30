@@ -20,4 +20,4 @@ Bill Everett lo crea en 1939, el mismo año en que nace la editorial que luego s
 
 ### Universo Cinematográfico
 
-Tenoch Huerta Mejía lo interpreta en [Black Panther: Wakanda Forever](/marvel/black-panther-wakanda-forever/), de 2022, que cambia la Atlántida por Talokan, un reino submarino inspirado en la cultura maya; allí lo llaman K'uk'ulkan. ||Tras enfrentarse a Wakanda, acaba pactando una tregua con Shuri.|| Huerta está en el reparto anunciado de [Vengadores: Doomsday](/proximamente/vengadores-doomsday/), con Mabel Cadena como su prima Namora.
+Tenoch Huerta Mejía lo interpreta en [Black Panther: Wakanda Forever](/marvel/black-panther-wakanda-forever/), de 2022, que cambia la Atlántida por Talokan, un reino submarino inspirado en la cultura maya; allí lo llaman K'uk'ulkan. ||Tras enfrentarse a Wakanda, acaba pactando una tregua con Shuri.|| Huerta sale en [Vengadores: Doomsday](/marvel/vengadores-doomsday/), con Mabel Cadena como su prima Namora.
