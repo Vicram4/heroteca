@@ -1,0 +1,5 @@
+# Paquetes de Python de la tarea semanal de GitHub (.github/workflows/donde-ver.yml), con su huella: pip se niega a
+# instalar otro archivo. Para actualizarlo, cambiar la versión y la huella de la rueda cp312 manylinux x86_64
+# (https://pypi.org/project/PyYAML/#files).
+pyyaml==6.0.5 \
+    --hash=sha256:16aa9de7f6e3f71936a4bd131b00fe968a35c5964ae7a2af6395c69686860426

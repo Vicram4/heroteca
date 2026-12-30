@@ -5,6 +5,8 @@
 # Va después de «Noticias» (06:43 UTC) para que Vercel ya haya publicado los cambios. No necesita ninguna clave
 # secreta: la de IndexNow es pública y está en public/<clave>.txt. La lista de páginas de la vez anterior se guarda
 # en la caché de GitHub Actions.
+# Seguridad: las acciones van fijadas por su huella (no por la etiqueta, que se puede mover), la tarea tiene solo los
+# permisos que necesita y la credencial para subir cambios no queda en el disco: solo la ve el paso que sube.
 name: Avisar a los buscadores (IndexNow)
 
 on:
@@ -12,26 +14,31 @@ on:
     - cron: '17 8 * * *' # cada día a las 08:17 UTC (evitar minutos :00 y :30)
   workflow_dispatch: # también se puede lanzar a mano desde la pestaña Actions
 
-permissions:
-  contents: write
+permissions: {}
 
 jobs:
   avisar:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
         with:
           fetch-depth: 0 # historial completo, para las fechas de alta de las fichas
-      - uses: actions/setup-node@v5
+          persist-credentials: false
+      - uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444 # v5.0.0
         with:
           node-version: '22'
           cache: npm
       - name: Compilar para actualizar las fechas de las páginas
         run: |
-          npm ci
+          npm ci --ignore-scripts
           node scripts/fechas_alta.mjs
           npm run build
       - name: Subir las fechas
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           if git diff --quiet -- datos/fechas-paginas.json datos/fichas-alta.json; then
             echo "Sin cambios"
@@ -41,10 +48,13 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add datos/fechas-paginas.json datos/fichas-alta.json
           git commit -m "Fechas de las páginas para el mapa del sitio ($(date -u +%Y-%m-%d))"
+          # La credencial va por el entorno: ni queda en el disco ni se ve en la lista de procesos
+          export GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.https://github.com/.extraheader
+          export GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
           git pull --rebase
           git push
       - name: Recuperar la lista de la vez anterior
-        uses: actions/cache/restore@v4
+        uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
         with:
           path: indexnow-urls.txt
           key: indexnow-${{ github.run_id }}
@@ -52,7 +62,7 @@ jobs:
       - name: Enviar las páginas nuevas o modificadas
         run: node scripts/indexnow.mjs indexnow-urls.txt
       - name: Guardar la lista para la próxima vez
-        uses: actions/cache/save@v4
+        uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
         with:
           path: indexnow-urls.txt
           key: indexnow-${{ github.run_id }}

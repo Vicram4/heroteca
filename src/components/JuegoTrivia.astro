@@ -5,6 +5,7 @@
  * las fichas. La partida del día y la racha de días jugados se guardan en el navegador.
  */
 import { textos } from '../i18n';
+import { jsonSeguro } from '../lib/json';
 
 export interface PeliculaTrivia {
   /** Identificador de la ficha: fija el orden, para que las preguntas sean iguales en los dos idiomas */
@@ -58,8 +59,8 @@ const textosCliente = {
     <button type="button" class="pastilla" data-compartir>{j.compartir}</button>
     <p class="aviso" data-aviso role="status"></p>
   </div>
-  <script type="application/json" data-datos set:html={JSON.stringify(peliculas)} />
-  <script type="application/json" data-textos set:html={JSON.stringify(textosCliente)} />
+  <script type="application/json" data-datos set:html={jsonSeguro(peliculas)} />
+  <script type="application/json" data-textos set:html={jsonSeguro(textosCliente)} />
 </div>
 
 <script>

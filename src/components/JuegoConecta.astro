@@ -5,6 +5,7 @@
  * Las parejas salen al azar, a 2 o 3 saltos, y el navegador calcula el camino más corto para compararlo al acabar.
  */
 import { textos } from '../i18n';
+import { jsonSeguro } from '../lib/json';
 
 export interface DatosConecta {
   /** Actores: nombre y página */
@@ -50,8 +51,8 @@ const textosCliente = {
     <button type="button" class="pastilla" data-rendirse>{j.conectaRendirse}</button>
     <button type="button" class="pastilla" data-otra>{j.conectaOtra}</button>
   </div>
-  <script type="application/json" data-datos set:html={JSON.stringify(datos)} />
-  <script type="application/json" data-textos set:html={JSON.stringify(textosCliente)} />
+  <script type="application/json" data-datos set:html={jsonSeguro(datos)} />
+  <script type="application/json" data-textos set:html={jsonSeguro(textosCliente)} />
 </div>
 
 <script>

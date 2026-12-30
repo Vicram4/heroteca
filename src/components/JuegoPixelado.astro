@@ -5,6 +5,7 @@
  * cartel casi nítido. Un fallo termina la ronda y muestra el cartel.
  */
 import { textos } from '../i18n';
+import { jsonSeguro } from '../lib/json';
 
 export interface CartelJuego {
   n: string;
@@ -45,8 +46,8 @@ const plantillas = { nombre: j.pixelado, copiado: j.copiado, final: j.final(97, 
     </div>
     <p class="aviso" data-aviso role="status"></p>
   </div>
-  <script type="application/json" data-datos set:html={JSON.stringify(carteles)} />
-  <script type="application/json" data-plantillas set:html={JSON.stringify(plantillas)} />
+  <script type="application/json" data-datos set:html={jsonSeguro(carteles)} />
+  <script type="application/json" data-plantillas set:html={jsonSeguro(plantillas)} />
 </div>
 
 <script>

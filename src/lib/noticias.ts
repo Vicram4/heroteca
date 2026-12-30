@@ -22,7 +22,8 @@ export const fechaNoticias = () => new Date(datos.fecha);
 
 /** Noticias del idioma (más recientes primero), opcionalmente de un universo. */
 export function noticiasDe(idioma: Idioma, universo?: string, maximo?: number) {
-  const lista = (datos[idioma] ?? []).filter((n) => !universo || n.universos.includes(universo));
+  // Los enlaces vienen de los RSS de otras webs: solo se publican los https:// (nunca javascript: ni similares)
+  const lista = (datos[idioma] ?? []).filter((n) => n.enlace.startsWith('https://') && (!universo || n.universos.includes(universo)));
   return maximo ? lista.slice(0, maximo) : lista;
 }
 

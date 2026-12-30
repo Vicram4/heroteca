@@ -4,6 +4,7 @@
  * más veces lo ha interpretado en la colección). Al comprobar se marca cada uno y se muestra la respuesta.
  */
 import { textos } from '../i18n';
+import { jsonSeguro } from '../lib/json';
 
 export interface ParejaInterprete {
   /** Personaje, su intérprete principal y la página del personaje */
@@ -27,8 +28,8 @@ const plantillas = { ver: j.verFicha, elige: j.eligeActor, aciertos: j.aciertosI
     <button type="button" class="pastilla" data-otra-vez hidden>{j.otraVez}</button>
   </div>
   <p class="resultado" data-resultado role="status"></p>
-  <script type="application/json" data-datos set:html={JSON.stringify(parejas)} />
-  <script type="application/json" data-plantillas set:html={JSON.stringify(plantillas)} />
+  <script type="application/json" data-datos set:html={jsonSeguro(parejas)} />
+  <script type="application/json" data-plantillas set:html={jsonSeguro(plantillas)} />
 </div>
 
 <script>

@@ -17,6 +17,7 @@ import { apariciones } from '../../lib/personajes';
 import { rutaEnIdioma } from '../../i18n/rutas';
 import { personajeLoc } from '../../i18n/datos';
 import type { ItemWrapped } from '../../lib/wrapped';
+import { jsonSeguro } from '../../lib/json';
 
 const tx = textos(Astro.url);
 const a = tx.miAno;
@@ -70,9 +71,9 @@ const textosCliente = {
   migas={[{ nombre: 'Heroteca', url: '/' }, { nombre: tx.progreso.titulo, url: '/mi-progreso/' }, { nombre: a.titulo, url: '/mi-ano/' }]}
 >
   <div class="contenedor mi-ano" data-mi-ano>
-    <script type="application/json" data-items set:html={JSON.stringify(items).replace(/</g, '\\u003c')} />
-    <script type="application/json" data-nombres set:html={JSON.stringify(nombres).replace(/</g, '\\u003c')} />
-    <script type="application/json" data-textos set:html={JSON.stringify(textosCliente).replace(/</g, '\\u003c')} />
+    <script type="application/json" data-items set:html={jsonSeguro(items)} />
+    <script type="application/json" data-nombres set:html={jsonSeguro(nombres)} />
+    <script type="application/json" data-textos set:html={jsonSeguro(textosCliente)} />
 
     <h1>{a.titulo}</h1>
     <p class="entradilla">{a.intro}</p>

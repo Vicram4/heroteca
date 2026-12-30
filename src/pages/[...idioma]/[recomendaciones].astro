@@ -17,6 +17,7 @@ import { plataformasIncluidas, paisDe } from '../../lib/dondever';
 import { rutaEnIdioma } from '../../i18n/rutas';
 import { personajeLoc } from '../../i18n/datos';
 import type { Item, Tono } from '../../lib/recomendar';
+import { jsonSeguro } from '../../lib/json';
 
 const tx = textos(Astro.url);
 const r = tx.recomendar;
@@ -283,8 +284,8 @@ const num = (p: string) => preguntas.indexOf(p) + 1;
       </div>
     </section>
 
-    <script type="application/json" data-items set:html={JSON.stringify(items)} />
-    <script type="application/json" data-textos set:html={JSON.stringify(textosCliente)} />
+    <script type="application/json" data-items set:html={jsonSeguro(items)} />
+    <script type="application/json" data-textos set:html={jsonSeguro(textosCliente)} />
   </div>
 </Base>
 

@@ -14,6 +14,7 @@ import { textoDuracion } from '../../lib/maraton';
 import { seccionLoc, sagaLoc } from '../../i18n/datos';
 import { rutaEnIdioma } from '../../i18n/rutas';
 import { guiasDe } from '../../config/guias';
+import { jsonSeguro } from '../../lib/json';
 
 const tx = textos(Astro.url);
 const m = tx.maraton;
@@ -177,9 +178,9 @@ const textosCliente = {
       <p class="nota">{m.notaTabla}</p>
     </section>
 
-    <script type="application/json" data-items set:html={JSON.stringify(items)} />
-    <script type="application/json" data-grupos set:html={JSON.stringify(grupos.map((g) => g.opciones.map((o) => o.i)))} />
-    <script type="application/json" data-textos set:html={JSON.stringify(textosCliente)} />
+    <script type="application/json" data-items set:html={jsonSeguro(items)} />
+    <script type="application/json" data-grupos set:html={jsonSeguro(grupos.map((g) => g.opciones.map((o) => o.i)))} />
+    <script type="application/json" data-textos set:html={jsonSeguro(textosCliente)} />
   </div>
 </Base>
 

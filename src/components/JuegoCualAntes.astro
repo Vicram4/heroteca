@@ -5,6 +5,7 @@
  * modo se guarda en el navegador.
  */
 import { textos } from '../i18n';
+import { jsonSeguro } from '../lib/json';
 
 export interface TituloJuego {
   n: string;
@@ -33,7 +34,7 @@ const j = tx.juegos;
   <div class="pareja" data-pareja></div>
   <p class="resultado" data-resultado role="status"></p>
   <button type="button" class="pastilla principal" data-siguiente hidden>{j.siguiente} →</button>
-  <script type="application/json" data-datos set:html={JSON.stringify(titulos)} />
+  <script type="application/json" data-datos set:html={jsonSeguro(titulos)} />
 </div>
 
 <script>
@@ -63,9 +64,12 @@ const j = tx.juegos;
           boton.type = 'button';
           boton.className = 'carta';
           boton.setAttribute('aria-label', (caja.dataset.elegir ?? '').replace('{x}', t.n));
-          boton.innerHTML = `<span class="cartel">${t.img ? `<img src="${t.img}" alt="" width="185" height="278" loading="eager">` : ''}</span><span class="nombre"></span><span class="anio" hidden></span>`;
-          boton.querySelector('.nombre')!.textContent = t.n;
-          boton.querySelector('.anio')!.textContent = t.vt;
+          const pieza = (clase: string, texto = '') => Object.assign(document.createElement('span'), { className: clase, textContent: texto });
+          const cartel = pieza('cartel');
+          if (t.img) cartel.append(Object.assign(document.createElement('img'), { alt: '', width: 185, height: 278, src: t.img }));
+          const anio = pieza('anio', t.vt);
+          anio.hidden = true;
+          boton.append(cartel, pieza('nombre', t.n), anio);
           boton.addEventListener('click', () => elegir(t, a, b));
           return boton;
         }),

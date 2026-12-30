@@ -9,6 +9,7 @@ import { satteri } from '@astrojs/markdown-satteri';
 import sitemap from '@astrojs/sitemap';
 import { SITE } from './src/config/site.ts';
 import { spoilers } from './src/lib/markdown-spoilers.mjs';
+import { seguridad } from './src/integraciones/seguridad.mjs';
 
 /**
  * Versión inglesa: en las páginas de dist/en/, los enlaces internos pasan a su dirección inglesa
@@ -65,6 +66,7 @@ function enlacesEnIngles() {
  * y la tarea diaria de IndexNow lo sube al repositorio (así una página no «cambia» cada vez que Vercel compila).
  */
 function fechasEnElMapa() {
+  const SOBRA = '<!--sobra-->';
   return {
     name: 'heroteca-fechas-mapa',
     hooks: {
@@ -84,6 +86,7 @@ function fechasEnElMapa() {
           const nuevo = await reemplazarAsync(xml, /<loc>([^<]+)<\/loc>/g, async (/** @type {string} */ todo, /** @type {string} */ loc) => {
             const ruta = new URL(loc).pathname;
             const html = await readFile(path.join(raizDist, ruta, ruta.endsWith('/') ? 'index.html' : ''), 'utf8').catch(() => '');
+            if (/<meta name="robots" content="noindex"/.test(html)) return SOBRA;
             const principal = html.match(/<main[\s\S]*<\/main>/)?.[0];
             if (!principal) return todo;
             const h = createHash('sha1').update(principal).digest('hex').slice(0, 16);
@@ -91,7 +94,8 @@ function fechasEnElMapa() {
             fechas[ruta] = { h, f };
             return `${todo}<lastmod>${f}</lastmod>`;
           });
-          await writeFile(rutaMapa, nuevo);
+          // Una página que pide no indexarse no puede estar en el mapa (Google lo marca como error)
+          await writeFile(rutaMapa, nuevo.replace(new RegExp(`<url>${SOBRA}</url>`, 'g'), ''));
         }
         const ordenadas = Object.fromEntries(Object.entries(fechas).sort(([a], [b]) => a.localeCompare(b)));
         await writeFile(archivo, JSON.stringify(ordenadas, null, 0).replace(/},"/g, '},\n"') + '\n');
@@ -135,6 +139,8 @@ export default defineConfig({
     }),
     enlacesEnIngles(),
     fechasEnElMapa(),
+    // La última: calcula la huella de los scripts sobre el HTML definitivo
+    seguridad(),
   ],
   markdown: {
     // ||texto|| en las fichas → spoiler oculto

@@ -5,6 +5,7 @@
  * Puntos por ronda: 5 menos las pistas extra usadas (mínimo 1). Todo en el navegador con los datos incrustados.
  */
 import { textos } from '../i18n';
+import { jsonSeguro } from '../lib/json';
 
 export interface PersonajeJuego {
   id: string;
@@ -72,8 +73,8 @@ const plantillas = {
     </div>
     <p class="aviso" data-aviso role="status"></p>
   </div>
-  <script type="application/json" data-datos set:html={JSON.stringify(personajes)} />
-  <script type="application/json" data-plantillas set:html={JSON.stringify(plantillas)} />
+  <script type="application/json" data-datos set:html={jsonSeguro(personajes)} />
+  <script type="application/json" data-plantillas set:html={jsonSeguro(plantillas)} />
 </div>
 
 <script>

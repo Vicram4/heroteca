@@ -5,6 +5,7 @@
  * enlaza la ficha. Al final, la puntuación, la guía «Qué ver antes de…» y el botón de compartir.
  */
 import { textos } from '../i18n';
+import { jsonSeguro } from '../lib/json';
 
 export interface PreguntaQuizCliente {
   p: string;
@@ -52,8 +53,8 @@ const textosCliente = {
     </p>
     <p class="aviso" data-aviso role="status"></p>
   </div>
-  <script type="application/json" data-datos set:html={JSON.stringify(preguntas)} />
-  <script type="application/json" data-textos set:html={JSON.stringify(textosCliente)} />
+  <script type="application/json" data-datos set:html={jsonSeguro(preguntas)} />
+  <script type="application/json" data-textos set:html={jsonSeguro(textosCliente)} />
 </div>
 
 <script>

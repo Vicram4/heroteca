@@ -6,6 +6,7 @@
 import { PREGUNTAS, RESULTADOS } from '../config/quien-eres';
 import { textos, idiomaDe } from '../i18n';
 import { rutaEnIdioma } from '../i18n/rutas';
+import { jsonSeguro } from '../lib/json';
 
 const tx = textos(Astro.url);
 const j = tx.juegos;
@@ -33,7 +34,7 @@ const resultados = await Promise.all(
     </div>
     <p class="aviso" data-aviso role="status"></p>
   </div>
-  <script type="application/json" data-datos set:html={JSON.stringify({ preguntas, resultados })} />
+  <script type="application/json" data-datos set:html={jsonSeguro({ preguntas, resultados })} />
 </div>
 
 <script>

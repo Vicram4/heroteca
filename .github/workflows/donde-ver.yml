@@ -4,6 +4,8 @@
 # Necesita el secreto TMDB_API_TOKEN en GitHub: Settings → Secrets and variables → Actions.
 # Videojuegos y precios (opcional): TWITCH_CLIENT_ID, TWITCH_CLIENT_SECRET e ITAD_API_KEY. Sin ellos ese paso se salta.
 # Cómics: datos del Grand Comics Database y ediciones españolas nuevas (sin clave).
+# Seguridad: las acciones van fijadas por su huella (no por la etiqueta, que se puede mover), la tarea tiene solo los
+# permisos que necesita y la credencial para subir cambios no queda en el disco: solo la ve el paso que sube.
 name: Actualizar «Dónde ver» y «Próximamente»
 
 on:
@@ -19,19 +21,24 @@ on:
         type: boolean
         default: false
 
-permissions:
-  contents: write
-  issues: write
+permissions: {}
 
 jobs:
   actualizar:
     runs-on: ubuntu-latest
+    timeout-minutes: 120
+    permissions:
+      contents: write
+      issues: write
     steps:
-      - uses: actions/checkout@v5
-      - uses: actions/setup-python@v6
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
         with:
           python-version: '3.12'
-      - run: pip install pyyaml
+      - name: Instalar PyYAML (versión y huella fijas)
+        run: 'pip install --require-hashes --only-binary :all: -r scripts/requisitos.txt'
       - name: Pedir los datos a TMDB
         env:
           TMDB_API_TOKEN: ${{ secrets.TMDB_API_TOKEN }}
@@ -40,6 +47,8 @@ jobs:
           python scripts/sincronizar_donde_ver.py
           python scripts/sincronizar_proximamente.py
           node scripts/fechas_trailers.mjs
+      - name: Instalar dependencias (en un paso sin claves)
+        run: npm ci --ignore-scripts
       - name: Videojuegos y precios (IGDB e IsThereAnyDeal)
         env:
           TWITCH_CLIENT_ID: ${{ secrets.TWITCH_CLIENT_ID }}
@@ -50,14 +59,12 @@ jobs:
             echo "Sin claves de IGDB en los secretos: se salta"
             exit 0
           fi
-          npm ci --ignore-scripts
           node scripts/sincronizar_videojuegos.mjs
       - name: Cómics (Grand Comics Database)
         # Datos de las series y ediciones españolas nuevas. El GCD limita mucho las peticiones: el script hace como mucho 50
         # y sigue la semana siguiente por donde lo dejó. Si falla, no para el resto de la tarea.
         continue-on-error: true
         run: |
-          [ -d node_modules ] || npm ci --ignore-scripts
           node scripts/sincronizar_comics.mjs --peticiones 50
       - name: Cómics, precios de portada (Metron)
         # Solo pide los cómics nuevos (los precios de portada no cambian). Necesita el secreto METRON_API_TOKEN; sin él se salta.
@@ -65,9 +72,10 @@ jobs:
         env:
           METRON_API_TOKEN: ${{ secrets.METRON_API_TOKEN }}
         run: |
-          [ -d node_modules ] || npm ci --ignore-scripts
           node scripts/precios_comics.mjs
       - name: Subir los cambios
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           if git diff --quiet -- datos/donde-ver.json datos/donde-ver-mx.json datos/donde-ver-us.json datos/proximamente.json datos/novedades-plataformas.json datos/trailers-fechas.json datos/videojuegos.json datos/comics.json datos/comics-metron.json; then
             echo "Sin cambios"
@@ -77,6 +85,9 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add datos/donde-ver.json datos/donde-ver-mx.json datos/donde-ver-us.json datos/proximamente.json datos/novedades-plataformas.json datos/trailers-fechas.json datos/videojuegos.json datos/comics.json datos/comics-metron.json
           git commit -m "Dónde ver y Próximamente: datos actualizados ($(date -u +%Y-%m-%d))"
+          # La credencial va por el entorno: ni queda en el disco ni se ve en la lista de procesos
+          export GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.https://github.com/.extraheader
+          export GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
           git pull --rebase
           git push
       - name: Resumen semanal (aviso por correo)

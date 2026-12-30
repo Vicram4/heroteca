@@ -19,6 +19,7 @@ import html
 import json
 import re
 import sys
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -28,6 +29,8 @@ DESTINO = RAIZ / 'datos' / 'noticias.json'
 DIAS = 30
 MAXIMO = 200
 RESUMEN_MAX = 220
+TITULO_MAX = 250
+PESO_MAX = 8 * 1024 * 1024  # un RSS normal no llega a 1 MB; más es un error o un abuso
 AGENTE = 'Mozilla/5.0 (compatible; HerotecaBot/1.0; +https://heroteca.vercel.app)'
 
 FUENTES = {
@@ -73,8 +76,21 @@ DC_SUELTO = re.compile(r'(?<![\w-])DC(?![\w-])')
 
 
 def texto_limpio(s):
-    s = re.sub(r'<[^>]+>', ' ', s or '')
-    return re.sub(r'\s+', ' ', html.unescape(s)).strip()
+    """Solo texto: sin etiquetas, tampoco las que aparecen al traducir &lt; y &gt;, ni caracteres de control."""
+    s = html.unescape(re.sub(r'</?[a-zA-Z!][^>]*>', ' ', s or ''))
+    s = re.sub(r'</?[a-zA-Z!][^>]*>', ' ', s)
+    s = re.sub(r'[\x00-\x08\x0b\x0c\x0e-\x1f\x7f\u202a-\u202e\u2066-\u2069]', '', s)
+    return re.sub(r'\s+', ' ', s).strip()
+
+
+def enlace_fiable(enlace, fuente):
+    """Solo https y de la misma web que el RSS: si alguien manipula un RSS, no puede llevar a los lectores a otro sitio."""
+    base = lambda u: (urllib.parse.urlsplit(u).hostname or '').removeprefix('www.')
+    try:
+        partes = urllib.parse.urlsplit(enlace)
+        return partes.scheme == 'https' and not partes.username and (base(enlace) == base(fuente) or base(enlace).endswith('.' + base(fuente)))
+    except ValueError:
+        return False
 
 
 # Coletillas que algunos RSS añaden al resumen
@@ -113,7 +129,13 @@ def fecha_iso(valor):
 
 def leer_feed(url):
     peticion = urllib.request.Request(url, headers={'User-Agent': AGENTE})
-    raiz = ET.fromstring(urllib.request.urlopen(peticion, timeout=20).read())
+    with urllib.request.urlopen(peticion, timeout=20) as respuesta:
+        datos = respuesta.read(PESO_MAX + 1)
+    if len(datos) > PESO_MAX:
+        raise ValueError('RSS demasiado grande')
+    if b'<!ENTITY' in datos:  # un RSS no las necesita; sirven para agotar la memoria del lector («billion laughs»)
+        raise ValueError('RSS con entidades propias')
+    raiz = ET.fromstring(datos)
     items = []
     for it in raiz.iter():
         etiqueta = it.tag.split('}')[-1]
@@ -127,8 +149,8 @@ def leer_feed(url):
         fecha = fecha_iso((campos.get('pubDate') if 'pubDate' in campos else campos.get('published') or campos.get('updated')).text
                           if any(k in campos for k in ('pubDate', 'published', 'updated')) else None)
         resumen = texto_limpio(campos['description'].text if 'description' in campos else (campos['summary'].text if 'summary' in campos else ''))
-        if titulo and enlace.startswith('http'):
-            items.append({'titulo': titulo, 'enlace': enlace, 'fecha': fecha, 'resumen': resumen})
+        if titulo and enlace_fiable(enlace, url):
+            items.append({'titulo': recortar(titulo, TITULO_MAX), 'enlace': enlace, 'fecha': fecha, 'resumen': resumen})
     return items
 
 

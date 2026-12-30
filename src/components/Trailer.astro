@@ -33,7 +33,7 @@ const src = imagen ?? (fondo ? imagenTmdb(fondo, 'w780') : undefined);
   document.querySelectorAll<HTMLElement>('[data-trailer]').forEach((caja) => {
     caja.querySelector('button')!.addEventListener('click', () => {
       const iframe = document.createElement('iframe');
-      iframe.src = `https://www.youtube-nocookie.com/embed/${caja.dataset.trailer}?autoplay=1&rel=0`;
+      iframe.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(caja.dataset.trailer ?? '')}?autoplay=1&rel=0`;
       iframe.title = caja.dataset.tituloIframe ?? '';
       iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
       iframe.allowFullscreen = true;

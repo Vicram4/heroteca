@@ -5,6 +5,7 @@
  */
 import { MOMENTOS_BINGO } from '../config/bingo';
 import { textos, idiomaDe } from '../i18n';
+import { jsonSeguro } from '../lib/json';
 
 const tx = textos(Astro.url);
 const j = tx.juegos;
@@ -17,8 +18,8 @@ const textosCliente = { libre: j.bingoLibre, linea: j.bingoLinea, lineas: j.bing
   <p class="marcador" data-marcador role="status"></p>
   <div class="carton" data-carton></div>
   <button type="button" class="pastilla" data-nuevo>{j.bingoNuevo}</button>
-  <script type="application/json" data-momentos set:html={JSON.stringify(momentos)} />
-  <script type="application/json" data-textos set:html={JSON.stringify(textosCliente)} />
+  <script type="application/json" data-momentos set:html={jsonSeguro(momentos)} />
+  <script type="application/json" data-textos set:html={jsonSeguro(textosCliente)} />
 </div>
 
 <script>

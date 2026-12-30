@@ -26,7 +26,7 @@ const indice = idiomaDe(Astro.url) === 'en' ? '/en/buscar.json' : '/buscar.json'
   data-sin={tx.buscador.sinResultados}
   data-resultados-txt={tx.buscador.resultados}
 >
-  <form method="dialog" class="caja-busqueda" role="search" onsubmit="return false">
+  <form method="dialog" class="caja-busqueda" role="search">
     <label for="campo-buscar" class="solo-lectores">{tx.buscador.etiqueta}</label>
     <input id="campo-buscar" type="search" autocomplete="off" spellcheck="false"
       placeholder={tx.buscador.placeholder}
@@ -50,6 +50,14 @@ const indice = idiomaDe(Astro.url) === 'en' ? '/en/buscar.json' : '/buscar.json'
 
   const normal = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 
+  /** Los resultados se montan nodo a nodo (nunca con innerHTML): los textos vienen de datos externos. */
+  function crear(etiqueta: string, clase = '', texto = '') {
+    const el = document.createElement(etiqueta);
+    if (clase) el.className = clase;
+    el.textContent = texto;
+    return el;
+  }
+
   async function cargar() {
     if (indice) return;
     estado.textContent = dialogo.dataset.cargando!;
@@ -71,7 +79,7 @@ const indice = idiomaDe(Astro.url) === 'en' ? '/en/buscar.json' : '/buscar.json'
   function buscar() {
     if (!indice) return;
     const q = normal(campo.value);
-    lista.innerHTML = '';
+    lista.replaceChildren();
     activo = -1;
     if (!q) {
       estado.textContent = dialogo.dataset.escribe!;
@@ -88,13 +96,25 @@ const indice = idiomaDe(Astro.url) === 'en' ? '/en/buscar.json' : '/buscar.json'
       const li = document.createElement('li');
       li.setAttribute('role', 'option');
       li.id = `res-${i}`;
-      li.innerHTML = `<a href="${d.u}" class="t-${d.c}" tabindex="-1">
-        ${d.i ? `<img src="${d.i}" alt="" width="40" height="53" loading="lazy">` : '<span class="sin-img"></span>'}
-        <span class="txt"><strong></strong><small></small></span>
-        <span class="num"></span></a>`;
-      li.querySelector('strong')!.textContent = d.t;
-      li.querySelector('small')!.textContent = [d.o && d.o !== d.t ? d.o : '', [d.k, d.y || ""].filter(Boolean).join(" · "), d.s].filter(Boolean).join(' · ');
-      li.querySelector('.num')!.textContent = d.n;
+      const a = document.createElement('a');
+      a.href = d.u;
+      a.className = `t-${d.c}`;
+      a.tabIndex = -1;
+      if (d.i) {
+        const img = document.createElement('img');
+        img.loading = 'lazy';
+        img.width = 40;
+        img.height = 53;
+        img.alt = '';
+        img.src = d.i;
+        a.append(img);
+      } else a.append(crear('span', 'sin-img'));
+      const txt = crear('span', 'txt');
+      const detalle = crear('small');
+      txt.append(crear('strong', '', d.t), detalle);
+      a.append(txt, crear('span', 'num', d.n));
+      li.append(a);
+      detalle.textContent = [d.o && d.o !== d.t ? d.o : '', [d.k, d.y || ""].filter(Boolean).join(" · "), d.s].filter(Boolean).join(' · ');
       lista.append(li);
     }
   }
@@ -118,6 +138,8 @@ const indice = idiomaDe(Astro.url) === 'en' ? '/en/buscar.json' : '/buscar.json'
   document.querySelectorAll('[data-abrir-buscar]').forEach((b) => b.addEventListener('click', abrir));
   dialogo.querySelector('[data-cerrar-buscar]')!.addEventListener('click', () => dialogo.close());
   dialogo.addEventListener('click', (e) => e.target === dialogo && dialogo.close());
+  // Intro abre el resultado (ver keydown): el formulario no se envía
+  dialogo.querySelector('form')!.addEventListener('submit', (e) => e.preventDefault());
   campo.addEventListener('input', buscar);
   campo.addEventListener('keydown', (e) => {
     if (e.key === 'ArrowDown') { e.preventDefault(); marcar(activo + 1); }

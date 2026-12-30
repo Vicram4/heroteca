@@ -1,5 +1,7 @@
 # Recoge cada día los titulares de Marvel y DC de los RSS de medios especializados (scripts/sincronizar_noticias.py)
 # y los sube al repositorio. Al subirse, Vercel vuelve a publicar la web sola. No necesita ninguna clave.
+# Seguridad: las acciones van fijadas por su huella (no por la etiqueta, que se puede mover), la tarea tiene solo los
+# permisos que necesita y la credencial para subir cambios no queda en el disco: solo la ve el paso que sube.
 name: Actualizar «Noticias»
 
 on:
@@ -10,20 +12,26 @@ on:
     paths: ['.github/workflows/noticias.yml']
   workflow_dispatch: # también se puede lanzar a mano desde la pestaña Actions
 
-permissions:
-  contents: write
+permissions: {}
 
 jobs:
   actualizar:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
     steps:
-      - uses: actions/checkout@v5
-      - uses: actions/setup-python@v6
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
         with:
           python-version: '3.12'
       - name: Recoger las noticias
         run: python scripts/sincronizar_noticias.py
       - name: Subir los cambios
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           if git diff --quiet -- datos/noticias.json; then
             echo "Sin cambios"
@@ -33,5 +41,8 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add datos/noticias.json
           git commit -m "Noticias: titulares actualizados ($(date -u +%Y-%m-%d))"
+          # La credencial va por el entorno: ni queda en el disco ni se ve en la lista de procesos
+          export GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.https://github.com/.extraheader
+          export GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
           git pull --rebase
           git push

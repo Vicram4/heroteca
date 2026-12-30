@@ -6,6 +6,7 @@
  * puede copiar con cuadraditos de colores.
  */
 import { textos } from '../i18n';
+import { jsonSeguro } from '../lib/json';
 
 export interface PersonajeHeroedle {
   id: string;
@@ -70,8 +71,8 @@ const textosCliente = {
     </div>
     <p class="manana">{j.manana}</p>
   </div>
-  <script type="application/json" data-datos set:html={JSON.stringify(personajes)} />
-  <script type="application/json" data-textos set:html={JSON.stringify(textosCliente)} />
+  <script type="application/json" data-datos set:html={jsonSeguro(personajes)} />
+  <script type="application/json" data-textos set:html={jsonSeguro(textosCliente)} />
 </div>
 
 <script>

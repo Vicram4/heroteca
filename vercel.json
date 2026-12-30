@@ -1,0 +1,115 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/:ruta*/index.html",
+      "destination": "/:ruta*/",
+      "permanent": true
+    },
+    {
+      "source": "/proximamente/vengadores-doomsday/",
+      "destination": "/marvel/vengadores-doomsday/",
+      "permanent": true
+    },
+    {
+      "source": "/proximamente/tu-amigo-y-vecino-spider-man-temporada-2/",
+      "destination": "/marvel/tu-amigo-y-vecino-spider-man/",
+      "permanent": true
+    },
+    {
+      "source": "/proximamente/clayface/",
+      "destination": "/dc/clayface/",
+      "permanent": true
+    },
+    {
+      "source": "/proximamente/visionquest/",
+      "destination": "/marvel/visionquest-t1/",
+      "permanent": true
+    },
+    {
+      "source": "/proximamente/a-por-jiro/",
+      "destination": "/dc/a-por-jiro/",
+      "permanent": true
+    },
+    {
+      "source": "/en/coming-soon/avengers-doomsday/",
+      "destination": "/en/marvel/avengers-doomsday/",
+      "permanent": true
+    },
+    {
+      "source": "/en/coming-soon/your-friendly-neighborhood-spider-man-season-2/",
+      "destination": "/en/marvel/your-friendly-neighborhood-spider-man/",
+      "permanent": true
+    },
+    {
+      "source": "/en/coming-soon/clayface/",
+      "destination": "/en/dc/clayface/",
+      "permanent": true
+    },
+    {
+      "source": "/en/coming-soon/visionquest/",
+      "destination": "/en/marvel/visionquest-season-1/",
+      "permanent": true
+    },
+    {
+      "source": "/en/coming-soon/get-jiro/",
+      "destination": "/en/dc/get-jiro/",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Cross-Origin-Opener-Policy",
+          "value": "same-origin-allow-popups"
+        },
+        {
+          "key": "X-Permitted-Cross-Domain-Policies",
+          "value": "none"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "accelerometer=(self \"https://www.youtube-nocookie.com\"), autoplay=(self \"https://www.youtube-nocookie.com\" \"https://embed.music.apple.com\" \"https://open.spotify.com\"), browsing-topics=(), camera=(), display-capture=(), geolocation=(), gyroscope=(self \"https://www.youtube-nocookie.com\"), hid=(), magnetometer=(), microphone=(), midi=(), payment=(), publickey-credentials-get=(), serial=(), usb=(), xr-spatial-tracking=()"
+        }
+      ]
+    },
+    {
+      "source": "/((?!insertar/|en/embed/).*)",
+      "headers": [
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "frame-ancestors 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; upgrade-insecure-requests"
+        }
+      ]
+    },
+    {
+      "source": "/(insertar|en/embed)/(.*)",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "frame-ancestors *; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests"
+        }
+      ]
+    }
+  ]
+}

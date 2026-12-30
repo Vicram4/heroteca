@@ -5,6 +5,7 @@
  * y se muestra el orden correcto con el año en que transcurre cada uno.
  */
 import { textos } from '../i18n';
+import { jsonSeguro } from '../lib/json';
 
 export interface TituloOrden {
   n: string;
@@ -31,8 +32,8 @@ const plantillas = { subir: j.subir('{x}'), bajar: j.bajar('{x}'), resultado: j.
   </div>
   <p class="resultado" data-resultado role="status"></p>
   <ol class="solucion" data-solucion hidden></ol>
-  <script type="application/json" data-datos set:html={JSON.stringify(titulos)} />
-  <script type="application/json" data-plantillas set:html={JSON.stringify(plantillas)} />
+  <script type="application/json" data-datos set:html={jsonSeguro(titulos)} />
+  <script type="application/json" data-plantillas set:html={jsonSeguro(plantillas)} />
 </div>
 
 <script>

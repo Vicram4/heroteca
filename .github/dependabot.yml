@@ -1,0 +1,25 @@
+# Dependabot propone (en un pull request) las actualizaciones de las librerías y de las acciones de GitHub.
+# Espera unos días antes de proponer una versión nueva: los paquetes manipulados suelen detectarse en ese plazo.
+# Los avisos de seguridad no esperan (se activan en Settings → Advanced Security → Dependabot).
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+      day: tuesday
+    cooldown:
+      default-days: 7
+    open-pull-requests-limit: 3
+    groups:
+      menores:
+        update-types: [minor, patch]
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 7
+    groups:
+      acciones:
+        patterns: ['*']

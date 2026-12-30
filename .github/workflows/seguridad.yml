@@ -1,0 +1,35 @@
+# Comprueba cada semana, y en cada cambio de las dependencias, que las librerías no tienen vulnerabilidades graves
+# conocidas y que cada paquete lleva la firma del registro de npm. Si falla, GitHub avisa por correo.
+# Solo lee el repositorio: no tiene ninguna clave ni puede cambiar nada.
+name: Comprobar la seguridad de las dependencias
+
+on:
+  schedule:
+    - cron: '37 9 * * 3' # miércoles a las 09:37 UTC
+  push:
+    branches: [main]
+    paths: ['package.json', 'package-lock.json', '.github/workflows/seguridad.yml']
+  pull_request:
+    paths: ['package.json', 'package-lock.json', '.github/workflows/**']
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  dependencias:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444 # v5.0.0
+        with:
+          node-version: '22'
+      - run: npm ci --ignore-scripts
+      - name: Firmas de los paquetes
+        run: npm audit signatures
+      - name: Vulnerabilidades conocidas (graves o críticas)
+        run: npm audit --audit-level=high
