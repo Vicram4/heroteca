@@ -157,6 +157,14 @@ en español y una integración de Astro los traduce al compilar las páginas ing
 - **Preparada para crecer.** Añadir un universo nuevo es crear un archivo YAML; las rutas, la navegación y la portada se generan solas.
 - **Coste cero.** Vercel (plan gratuito), TMDB (API gratuita), GitHub Actions, Cloudflare Web Analytics (estadísticas sin cookies), IndexNow (aviso diario de páginas nuevas o modificadas a Bing y otros buscadores), tipografías autoalojadas con Fontsource.
 
+### Seguridad
+
+- Sin servidor, base de datos, cuentas ni formularios: no hay nada que atacar en la web publicada.
+- Política de contenido (CSP) por página con la huella de cada script, generada al compilar. La compilación falla si aparece un origen no declarado, un enlace `javascript:` o un manejador en el HTML.
+- Cabeceras de seguridad en `vercel.json`, contenido de terceros (RSS, TMDB, IGDB) limpiado al recogerlo y al pintarlo.
+- Dependencias sin scripts de instalación, con huella y revisadas cada semana; acciones de GitHub fijadas por su huella y con los permisos justos.
+- Para avisar de un fallo: [`SECURITY.md`](SECURITY.md).
+
 ### Tecnología
 
 **Astro 7** · TypeScript · Content Collections + Zod · CSS sin frameworks · **Python** (python-docx, python-pptx, PyMuPDF, Pillow) · API de **TMDB** y datos de **JustWatch** · GitHub Actions · Vercel
@@ -181,7 +189,7 @@ contenido/   Fichas, personajes, sagas, universos, videojuegos, cómics y órden
 datos/       Datos de TMDB ya procesados y correcciones manuales
 scripts/     Extracción de documentos, emparejado con TMDB y generación de fichas (Python)
 src/         Web en Astro: páginas, componentes, esquema, lógica de orden e idiomas (src/i18n)
-.github/     Tarea semanal que actualiza «dónde ver», Próximamente y los videojuegos
+.github/     Tareas automáticas: datos semanales, noticias, aviso a buscadores y revisión de seguridad
 docs/        Manual de uso y capturas
 ```
 

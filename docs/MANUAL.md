@@ -479,34 +479,29 @@ portada muestra «Ya en cines» con el final explicado.
 poscréditos (`momento` durante o después), cómo acaba, los cameos y qué significa, cada parte oculta tras un aviso de
 spoiler; y las fuentes. Se escribe con textos propios a partir de **al menos dos críticas fiables** publicadas ese día.
 
-### Día del estreno de Vengadores: Doomsday (jueves 17 de diciembre de 2026 en España)
+### Día de un gran estreno: pasos (hechos con Vengadores: Doomsday en diciembre de 2026)
 
-Estrena el 16 en Reino Unido, el 17 en España y casi toda Latinoamérica, y el 18 en EE. UU. La ficha está preparada como
-borrador en `docs/borradores/vengadores-doomsday/index.md` (número 102 del UMC, fase 6, `verAntes` con lo imprescindible
-de su guía). Fuera de `contenido/` no se publica, así que `/proximamente/vengadores-doomsday/`, que ya recibe visitas,
-sigue igual hasta el estreno.
+`node scripts/comprobar_estreno.mjs [id de TMDB]` dice en cada momento qué falta (✓ hecho, ! revisar, ✗ falta) y termina
+con error si falta algo después del estreno. Sin id comprueba Vengadores: Doomsday, que está completa.
 
-`node scripts/comprobar_estreno.mjs` dice en cada momento qué falta (✓ hecho, ! revisar, ✗ falta) y termina con error si
-falta algo después del estreno. Pasos:
-
-1. **Antes (días 14-16):** con el estreno mundial (14) y el de Reino Unido (16) salen las primeras críticas. Revisar el
-   especial: reparto confirmado, duración (si ya es oficial, `oficial: true` o borrar la corrección cuando TMDB la tenga),
-   doblaje si se ha publicado, fechas por país y `revisado`.
-2. **El día 17, por la mañana:** con al menos dos críticas fiables, rellenar `final` en `src/config/especiales.ts`
-   (escenas poscréditos, cómo acaba, cameos, qué significa y fuentes, en español e inglés) y poner `publicado: true`. Quitar
-   de `sinConfirmar` lo que ya se sabe. Las escenas pasan solas a «Preguntas rápidas»; la portada muestra «Ya en cines».
-   Comprobar, compilar y publicar.
-3. **Cuando TMDB tenga reparto y datos (uno o dos días después):** mover el borrador a
-   `contenido/titulos/marvel/vengadores-doomsday/index.md` y borrar sus dos líneas de aviso; copiar las escenas en
-   `conexiones.postCreditos` (con `momento`, `texto` y `textoEn`); buscar su `epoca` (la compilación avisa si falta).
+1. **Antes:** revisar el especial (reparto, duración, doblaje, fechas por país) y `revisado`. La ficha se puede preparar como
+   borrador fuera de `contenido/`, que así no se publica.
+2. **El día del estreno:** con al menos dos fuentes fiables, rellenar `final` en `src/config/especiales.ts` (escenas
+   poscréditos, cómo acaba, cameos, qué significa y fuentes, en español e inglés), poner `publicado: true` y
+   `publicadoEl`. En `final.sorpresas` van los actores de los cameos con el nombre de TMDB: así no salen en el reparto de la
+   ficha ni en las páginas de personajes y actores. Quitar de `sinConfirmar` lo que ya se sabe y pasar los `hechos` a pasado.
+3. **Cuando TMDB tenga el reparto:** crear la ficha con `conexiones.postCreditos` (`momento`, `texto` y `textoEn`) y su
+   `epoca`. Lo escrito a mano manda: si TMDB marca una escena «durante los créditos» que no lo es, no se cuenta. Si TMDB tiene
+   mal la duración, ponerla en `duracion` de la ficha y en `src/config/estrenos.ts`.
 4. Sincronizar: `.venv/Scripts/python.exe scripts/sincronizar_tmdb.py marvel` y lo mismo con `--ingles` (sin los datos
-   ingleses la ficha inglesa sale en `/en/marvel/vengadores-doomsday/` en lugar de `/en/marvel/avengers-doomsday/`, y el
-   final explicado inglés no coincidiría con ella), luego `node scripts/fechas_trailers.mjs` y, si hay actores nuevos con
-   página, `scripts/sincronizar_actores.py` tras compilar.
-5. Al compilar, la página de Próximamente pasa a redirigir a la ficha (la marca `ficha` la pone la sincronización semanal
-   de Próximamente; también se puede esperar al lunes). La ficha conserva el especial.
-6. Después: cuando Disney anuncie la fecha de Disney+, actualizar `plataforma`. Pasadas unas semanas, mover el pasatiempo
-   al final de la lista en `src/config/juegos.ts`.
+   ingleses la ficha inglesa sale con la dirección española), `scripts/sincronizar_proximamente.py` (marca que ya hay ficha)
+   y `node scripts/fechas_trailers.mjs`.
+5. **Redirecciones:** la página de Próximamente pasa a redirigir a la ficha. Añadir la dirección española y la inglesa en
+   `redirects` de `vercel.json`: es una redirección permanente de verdad, y los buscadores pasan a la ficha lo que ya tenía
+   ganado la página antigua. Los recuadros para otras webs (`/insertar/`) se siguen generando.
+6. Cambiar a `/<universo>/<ficha>/` los enlaces a `/proximamente/<ruta>/` de `contenido/` y las frases en futuro.
+7. Después: cuando se anuncie la fecha de la plataforma, actualizar `plataforma`. Pasadas unas semanas, mover el pasatiempo al
+   final de la lista en `src/config/juegos.ts` y vaciar `sorpresas` cuando los cameos ya no sean secreto.
 
 ## Instalar como aplicación
 
@@ -1067,6 +1062,11 @@ elemento a esa lista.
 - **Bing:** el sitio está dado de alta en Bing Webmaster Tools (importado desde Search Console). Bing también da
   resultados a DuckDuckGo, Ecosia y las búsquedas de ChatGPT y Copilot. Para pedir el rastreo de una página concreta:
   «URL Submission» (admite muchas más al día que Google).
+- **Una sola dirección por página:** todas acaban en barra. `vercel.json` redirige `/acerca` y `/acerca/index.html` a
+  `/acerca/`, para que Google no vea tres copias. Las páginas con `noindex` se quitan solas del mapa del sitio.
+- **Portada:** el título que ve Google es `portada.tituloSeo` y el titular visible `portada.h1`, en `src/i18n/textos.ts`.
+- **Carga de la imagen principal:** `Caratula.astro` admite `principal`, que la carga con prioridad. Solo para la imagen
+  grande que se ve al abrir la página, porque si se pone en muchas no sirve de nada.
 - **IndexNow (aviso automático a Bing, Yandex y otros):** cada día a las 08:17 UTC, `.github/workflows/indexnow.yml`
   primero compila la web (para guardar las fechas de `lastmod`, ver abajo) y después ejecuta `scripts/indexnow.mjs`,
   que lee el mapa del sitio publicado y envía las páginas nuevas o con otra fecha de modificación desde la última vez,
@@ -1084,8 +1084,8 @@ elemento a esa lista.
 - **Largo del título:** todas las páginas terminan en « · Heroteca», salvo si así pasan de 60 caracteres (Google corta a partir
   de ahí): entonces se quita la marca para que se lea lo importante (`MAX_TITULO` en `src/layouts/Base.astro`). En fichas y
   series completas el final se elige para caber: «dónde ver, reparto y orden», «dónde ver y reparto» o «dónde ver» según
-  lo largo que sea el nombre (función `cabe` al principio de `src/i18n/textos.ts`). Desde noviembre de 2026 solo pasan
-  de 60 unas 170 páginas, casi todas guías con título escrito a mano.
+  lo largo que sea el nombre (función `cabe` al principio de `src/i18n/textos.ts`). Los cómics, videojuegos,
+  sagas y estrenos usan fórmulas igual de cortas desde diciembre de 2026.
 - **«Preguntas rápidas»** en cada ficha (sustituye al antiguo «En resumen», con los mismos datos): las dudas que la gente
   escribe en los buscadores, como subtítulos con su respuesta. Por ejemplo: «¿Dónde ver X en España?», «¿Cuánto dura X?» (o
   «¿Cuántos capítulos tiene…?» en series), «¿Tiene X escena poscréditos?», «¿En qué orden se ve X?», «¿Qué ver antes de
@@ -1235,6 +1235,44 @@ La web está en **https://heroteca.vercel.app** (plan Hobby, gratuito).
 - Vercel no necesita ninguna variable de entorno: los datos de TMDB ya van en `datos/tmdb/marvel.json`.
   No subas el `.env` a Vercel.
 - Si algún día cambias la dirección, actualiza `url` en [`src/config/site.ts`](../src/config/site.ts).
+
+## Seguridad
+
+La web es estática: no hay servidor propio, base de datos, cuentas ni formularios que envíen datos. No hay nada en lo que
+«entrar» desde la web. Lo que hay que proteger es quién puede cambiarla (las cuentas) y que no se cuele código ajeno.
+
+**Las cuentas son la llave.** Quien entre en la cuenta de GitHub puede cambiar la web. En GitHub, Vercel, Cloudflare y el
+correo: verificación en dos pasos (mejor con llave de acceso) y contraseñas distintas. En los ajustes del repositorio:
+
+- _Settings → Rules_: regla para `main` que impida borrarla y forzar subidas (sin exigir _pull request_, porque las tareas
+  automáticas suben datos ahí).
+- _Settings → Actions → General_: permisos por defecto de solo lectura.
+- _Settings → Advanced Security_: avisos de Dependabot, _secret scanning_ con _push protection_ y _private vulnerability
+  reporting_ (es el contacto que publica `/.well-known/security.txt`).
+
+**Claves.** Solo están en `.env` (no se sube) y en los secretos de GitHub Actions. Ninguna llega a la web. Si alguna se
+escapa, se cambia en su servicio y se actualiza en los dos sitios.
+
+**Política de contenido (CSP).** `src/integraciones/seguridad.mjs` añade a cada página una política que solo deja ejecutar
+los scripts de Heroteca (por su huella) y cargar cosas de los sitios de la lista `ORIGENES`. **Si se añade un servicio nuevo
+(imágenes, vídeo, estadísticas), hay que apuntarlo ahí**; si no, la compilación falla y dice qué página lo usa. También falla
+con enlaces `javascript:` y con manejadores en el HTML (`onclick="…"`): los eventos se ponen con `addEventListener`.
+
+**Cabeceras.** En `vercel.json`: nadie puede meter la web en un marco (salvo los recuadros de `/insertar/` y `/en/embed/`,
+que están para eso), ni usar la cámara, el micrófono o la ubicación desde ella. Ahí están también las redirecciones.
+
+**Datos de fuera.** Los titulares de los RSS se limpian de etiquetas y solo se aceptan enlaces `https` del propio medio
+(`scripts/sincronizar_noticias.py`, y otra vez en `src/lib/noticias.ts`). Los datos que van dentro de un `<script>` pasan
+por `jsonSeguro` (`src/lib/json.ts`), nunca por `JSON.stringify` a secas. En el navegador, los textos se ponen con
+`textContent`, no con `innerHTML`.
+
+**Dependencias.** `.npmrc` impide que los paquetes ejecuten programas al instalarse. Dependabot propone las versiones nuevas
+unos días después de salir, y `.github/workflows/seguridad.yml` revisa cada semana los fallos conocidos y las firmas. A mano:
+`npm audit` y `npm audit signatures`. En `overrides` de `package.json` se fuerzan versiones corregidas de paquetes
+indirectos; se pueden quitar cuando `npm audit` siga limpio sin ellas.
+
+**Tareas de GitHub Actions.** Las acciones van fijadas por su huella, cada tarea tiene solo los permisos que necesita y las
+claves solo se dan al paso que las usa. Los paquetes de Python van con versión y huella en `scripts/requisitos.txt`.
 
 ## Aviso legal
 
