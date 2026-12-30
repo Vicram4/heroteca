@@ -14,19 +14,22 @@ interface Props {
   ancho: number;
   alt?: string;
   cargaInmediata?: boolean;
+  /** Es la imagen principal de la página: el navegador la descarga antes que las demás */
+  principal?: boolean;
   /** Mostrar la contraportada en lugar de la portada */
   contra?: boolean;
   class?: string;
 }
-const { t, ancho, alt = '', cargaInmediata = false, contra = false, class: clase } = Astro.props;
+const { t, ancho, alt = '', cargaInmediata = false, principal = false, contra = false, class: clase } = Astro.props;
 const local: ImageMetadata | undefined = contra ? t.contraportada : t.portada;
 const remota = !contra && !local ? t.m.posterTmdb : undefined;
 const carga = cargaInmediata ? 'eager' : 'lazy';
+const prioridad = principal ? 'high' : undefined;
 ---
 
 {
   local ? (
-    <Image src={local} alt={alt} width={ancho * 2} widths={[ancho, ancho * 2]} sizes={`${ancho}px`} format="webp" loading={carga} class={clase} />
+    <Image src={local} alt={alt} width={ancho * 2} widths={[ancho, ancho * 2]} sizes={`${ancho}px`} format="webp" loading={carga} fetchpriority={prioridad} class={clase} />
   ) : remota ? (
     <img
       src={imagenTmdb(remota, ancho > 200 ? 'w500' : 'w342')}
@@ -36,6 +39,7 @@ const carga = cargaInmediata ? 'eager' : 'lazy';
       width="500"
       height="750"
       loading={carga}
+      fetchpriority={prioridad}
       decoding="async"
       class:list={[clase, 'de-tmdb']}
     />

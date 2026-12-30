@@ -72,6 +72,7 @@ const guiasPortada = activos.flatMap((u) => guiasDe(u.id).filter((g) => g.tipo !
 ---
 
 <Base
+  titulo={tx.portada.tituloSeo}
   descripcion={tx.portada.descripcion}
   datos={{
     '@context': 'https://schema.org',
@@ -84,7 +85,7 @@ const guiasPortada = activos.flatMap((u) => guiasDe(u.id).filter((g) => g.tipo !
   }}
 >
   <section class="contenedor portada">
-    <h1 class="solo-lectores">{SITE.nombre}</h1>
+    <h1 class="titular">{tx.portada.h1}</h1>
     <p class="intro">{tx.general.eligeUniverso}</p>
     <div class="universos" style={`--n:${tarjetas.length}`}>
       {
@@ -93,7 +94,7 @@ const guiasPortada = activos.flatMap((u) => guiasDe(u.id).filter((g) => g.tipo !
             <a href={`/${u.id}/`} class="universo" style={estiloUniverso(u)}>
               <span class="mosaico" aria-hidden="true">
                 {mosaico.map((t) => (
-                  <Caratula t={t} ancho={100} cargaInmediata={i === 0} />
+                  <Caratula t={t} ancho={100} cargaInmediata={i === 0} principal={i === 0} />
                 ))}
               </span>
               <span class="texto">
@@ -310,6 +311,11 @@ const guiasPortada = activos.flatMap((u) => guiasDe(u.id).filter((g) => g.tipo !
   }
   .portada {
     padding-top: clamp(24px, 5vw, 48px);
+  }
+  .titular {
+    margin: 0 0 6px;
+    font-size: clamp(1.5rem, 4.2vw, 2.3rem);
+    text-wrap: balance;
   }
   .intro {
     font: 700 1rem var(--f-titulo);

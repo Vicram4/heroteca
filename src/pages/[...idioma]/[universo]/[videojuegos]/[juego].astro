@@ -1,4 +1,5 @@
 ---
+import { datosTrailer } from '../../../../lib/video';
 import { tablasEn } from '../../../../i18n/rutas';
 import { conIdiomas } from '../../../../i18n';
 /**
@@ -58,6 +59,8 @@ const steamUrl = j.steam && !j.retirado ? enlace('Steam', `https://store.steampo
 const nombreBusqueda = Astro.props.ficha.data.titulo.replace(/’/g, "'");
 
 const descripcion = `${j.sinopsis} ${v.fichaDescripcion(j.titulo, universo.data.nombre)}`;
+// Solo con la fecha real de subida del tráiler (datos/trailers-fechas.json): la del juego no vale
+const video = datosTrailer(j.trailer, `${j.titulo} – ${v.trailer}`, j.sinopsis);
 const datosSeo: Record<string, unknown> = {
   '@context': 'https://schema.org',
   '@type': 'VideoGame',
@@ -69,7 +72,7 @@ const datosSeo: Record<string, unknown> = {
   ...(j.edicion.length ? { publisher: j.edicion.map((n) => ({ '@type': 'Organization', name: n })) } : {}),
   ...(j.plataformas.length ? { gamePlatform: j.plataformas.map((p) => p.nombre) } : {}),
   ...(j.generos.length ? { genre: j.generos } : {}),
-  ...(j.trailer ? { trailer: { '@type': 'VideoObject', name: `${j.titulo} – ${v.trailer}`, embedUrl: `https://www.youtube-nocookie.com/embed/${j.trailer}`, thumbnailUrl: `https://i.ytimg.com/vi/${j.trailer}/hqdefault.jpg`, uploadDate: j.fecha ?? undefined } } : {}),
+  ...(video ? { trailer: video } : {}),
 };
 ---
 

@@ -48,7 +48,7 @@ const relacionadas = (await entradasWikiDe(universo.id, idioma)).filter((x) => i
 
 <Base
   titulo={tx.wiki.entradaSeo(e.data.nombre, universo.data.nombre)}
-  descripcion={e.data.resumen}
+  descripcion={tx.wiki.entradaDescripcion(e.data.resumen, e.data.nombre, universo.data.nombre)}
   universo={universo}
   migas={[
     { nombre: 'Heroteca', url: '/' },

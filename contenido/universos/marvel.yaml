@@ -29,11 +29,11 @@ secciones:
     nombre: Animación
     orden: estreno
     tituloSeo: Películas y series de animación de Marvel
-    descripcion: Películas y series animadas de Marvel, por orden de estreno.
+    descripcion: "Todas las películas y series animadas de Marvel, por orden de estreno. Cada ficha dice dónde verla, su reparto y sus capítulos."
     idEn: animation
     nombreEn: Animation
     tituloSeoEn: Marvel animated films and series
-    descripcionEn: Marvel animated films and series, in release order.
+    descripcionEn: "Every Marvel animated film and series, in release order. Each page tells you where to watch it, its cast and its episodes."
 # Grupos de la página «Relacionadas y sagas», por el campo `orden` de cada saga (desde ≤ orden < hasta).
 gruposSagas:
   - { titulo: Relacionadas, texto: Multiversos y sagas relacionadas con el UMC (MCU)., tituloEn: Related, textoEn: Multiverses and sagas related to the MCU., desde: 0, hasta: 10 }

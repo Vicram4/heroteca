@@ -46,7 +46,7 @@ const hijas = sagas.filter((s) => s.data.padre?.id === saga.id);
 // Descripción para buscadores: la de la saga si es completa; si es corta («Trilogía.»), resumen + primeros títulos
 const primerosSaga = new Intl.ListFormat(idioma === 'en' ? 'en-US' : 'es-ES', { type: 'conjunction' }).format([...new Set(huecos.map((h) => h.titulo))].slice(0, 3).map((t) => localizar(t, idioma).corto));
 const descripcionSaga =
-  saga.data.descripcion && saga.data.descripcion.length >= 60
+  saga.data.descripcion && saga.data.descripcion.length >= 90
     ? saga.data.descripcion
     : [tx.sagas.sagaDescripcion(saga.data.nombre, suyos.length, universo.data.nombre), saga.data.descripcion, suyos.length ? tx.general.incluye(primerosSaga) : ''].filter(Boolean).join(' ');
 ---

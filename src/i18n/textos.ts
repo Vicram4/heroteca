@@ -9,7 +9,8 @@ const cuantasObrasEn = (pelis: number, series: number) =>
   [pelis && `${pelis} ${pelis === 1 ? 'movie' : 'movies'}`, series && `${series} ${series === 1 ? 'show, season or special' : 'shows, seasons and specials'}`].filter(Boolean).join(' and ');
 
 /** Título para buscadores: el primer sufijo con el que cabe en ~60 caracteres junto a « · Heroteca» (Google corta los más largos). */
-const cabe = (t: string, ...sufijos: string[]) => t + (sufijos.find((x) => (t + x).length + 11 <= 60) ?? sufijos[sufijos.length - 1]);
+const cabe = (t: string, ...sufijos: string[]) =>
+  t + (sufijos.find((x) => (t + x).length + 11 <= 60) ?? sufijos.find((x) => (t + x).length <= 60) ?? sufijos[sufijos.length - 1]);
 
 export const ES = {
   idioma: 'es' as 'es' | 'en',
@@ -289,7 +290,7 @@ export const ES = {
   // Páginas «Dónde ver» por plataforma (/donde-ver/…)
   plataformas: {
     titulo: 'Dónde ver Marvel y DC',
-    tituloSeo: 'Dónde ver Marvel y DC en España: Disney+, HBO Max, Netflix y Prime Video',
+    tituloSeo: 'Dónde ver Marvel y DC en España: Disney+, HBO Max y más',
     descripcion: 'Qué películas y series de Marvel y DC están incluidas en Disney+, HBO Max, Netflix y Prime Video en España, actualizado cada semana.',
     intro: 'Elige una plataforma para ver qué títulos de Marvel y DC incluye su suscripción en España.',
     pie: 'Dónde ver por plataforma',
@@ -333,6 +334,8 @@ export const ES = {
     tipo: { equipo: 'Equipo u organización', lugar: 'Lugar', objeto: 'Objeto o material', concepto: 'Concepto' },
     tipoBuscador: 'Wiki',
     entradaSeo: (n: string, u: string) => `${n}: wiki de ${u}`,
+    /** Descripción para buscadores: el resumen y, si es corto, qué más hay en la página */
+    entradaDescripcion: (resumen: string, n: string, u: string) => (resumen.length >= 90 ? resumen : `${resumen} ${n}: qué es y en qué películas y series de ${u} aparece.`),
     miembros: 'Personajes relacionados',
     relacionadas: 'En la Wiki',
     dondeAparece: 'Dónde aparece',
@@ -377,7 +380,7 @@ export const ES = {
     tituloSeo: (u: string) => `Sagas y colecciones de ${u}`,
     descripcionSeo: (u: string) => `Sagas, trilogías y colecciones de ${u}, con todas sus películas y series en orden.`,
     unica: 'Sagas',
-    sagaSeo: (s: string, u: string) => `${s}: películas y series en orden · ${u}`,
+    sagaSeo: (s: string, u: string) => cabe(s, `: películas y series en orden · ${u}`, ': películas y series en orden', ': en orden'),
     sagaDescripcion: (s: string, n: number, u: string) => `${s}: las ${n} películas y series de ${u}, en orden.`,
     vacia: 'Aún no hay títulos en esta saga.',
   },
@@ -470,6 +473,8 @@ export const ES = {
     ariaCompara: (s: string) => `Gráfico: puestos de cada título de ${s} en orden de la historia y de estreno`,
   },
   portada: {
+    tituloSeo: 'Heroteca: películas y series de Marvel y DC en orden',
+    h1: 'Todas las películas y series de Marvel y DC, en orden',
     descripcion: 'Todas las películas y series de Marvel y DC en orden: el UMC (MCU) en orden cronológico, el Universo Extendido de DC, el Arrowverso capítulo a capítulo, animación, personajes y sagas.',
     guias: 'Guías para empezar',
     guiasTexto: 'Las preguntas de siempre, respondidas: por dónde empezar, en qué orden verlo y en qué año pasa cada historia.',
@@ -484,7 +489,7 @@ export const ES = {
     obras: (n: number) => `${n} ${n === 1 ? 'obra' : 'obras'}`,
     titulosEn: (n: number) => `${n} ${n === 1 ? 'título' : 'títulos'} en Heroteca`,
     tituloActor: (n: string) => `${n}: sus papeles en Marvel y DC`,
-    descripcionActor: (n: string, num: number, personajes: string) => `Los ${num} papeles de ${n} en las películas y series de Marvel y DC${personajes ? `: ${personajes}` : ''}.`,
+    descripcionActor: (n: string, num: number, personajes: string) => `Los ${num} papeles de ${n} en las películas y series de Marvel y DC${personajes ? `: ${personajes}` : ''}. Todas sus apariciones, en orden de estreno.`,
     como: (p: string) => `como ${p}`,
     papeles: 'Sus papeles',
     cameos: (n: number) => (n === 1 ? 'Otra aparición breve' : `Otras ${n} apariciones breves`),
@@ -643,11 +648,11 @@ export const ES = {
   comics: {
     titulo: 'Cómics',
     tituloGeneral: 'Cómics clave de Marvel y DC',
-    tituloSeoGeneral: 'Los cómics clave de Marvel y DC: qué leer, en qué orden y ediciones en España',
+    tituloSeoGeneral: 'Cómics clave de Marvel y DC: qué leer y en qué orden',
     descripcionGeneral: (n: number) => `${n} cómics esenciales de Marvel y DC: de qué van, qué películas y series inspiraron, en qué orden leerlos y sus ediciones en España (Panini, ECC…).`,
     introGeneral: (n: number) => `${n} sagas, etapas y novelas gráficas que conviene conocer: las que cambiaron los cómics y las que han inspirado películas y series. Cada ficha dice en qué edición española se puede leer.`,
     tituloUniverso: (u: string) => `Cómics clave de ${u}`,
-    tituloSeoUniverso: (u: string) => `Cómics clave de ${u}: qué leer, en qué orden y ediciones en España`,
+    tituloSeoUniverso: (u: string) => `Cómics clave de ${u}: qué leer y en qué orden`,
     descripcionUniverso: (u: string, n: number) => `${n} cómics esenciales de ${u}: de qué van, qué películas y series inspiraron y sus ediciones en España.`,
     intro: (n: number) => `${n} cómics esenciales, con las películas y series que inspiraron y sus ediciones en España.`,
     verGeneral: 'Ver los de Marvel y DC juntos',
@@ -668,7 +673,7 @@ export const ES = {
     decadaTexto: (d: number) => `Años ${String(d).slice(2)}`,
     contador: (n: number, t: number) => (n === t ? `${t} cómics` : `${n} de ${t} cómics`),
     ninguno: 'Ningún cómic cumple estos filtros.',
-    fichaSeo: (t: string, a: string) => `${t} (${a}): de qué va, orden de lectura y ediciones en España`,
+    fichaSeo: (t: string, a: string) => cabe(`${t} (${a})`, ': de qué va, orden de lectura y ediciones', ': de qué va y orden de lectura', ': orden de lectura', ': de qué va'),
     fichaDescripcion: (t: string, u: string) => `${t}, cómic de ${u}: de qué va, autores, qué películas inspiró, en qué orden leerlo y ediciones españolas.`,
     original: 'Título original',
     sinopsis: 'De qué va',
@@ -732,7 +737,7 @@ export const ES = {
     todosOpcion: 'Todos',
     ordenReciente: 'Más recientes',
     tituloGeneral: 'Videojuegos de Marvel y DC',
-    tituloSeoGeneral: 'Todos los videojuegos de Marvel y DC: lista completa, dónde jugarlos y precios',
+    tituloSeoGeneral: 'Todos los videojuegos de Marvel y DC: lista y precios',
     descripcionGeneral: (n: number) => `Los ${n} videojuegos de Marvel y DC, de 1979 a hoy: filtra por personaje, grupo, plataforma, década o saga y mira dónde jugarlos y cuánto cuestan.`,
     introGeneral: (n: number) => `${n} juegos de superhéroes de Marvel y DC, de las recreativas y los ordenadores de 8 bits a la generación actual. Filtra por personaje, grupo, plataforma, década o saga.`,
     verGeneral: 'Ver los de Marvel y DC juntos',
@@ -754,7 +759,7 @@ export const ES = {
     anunciados: 'Videojuegos anunciados',
     sinFecha: 'Sin fecha',
     saldra: (a?: number) => (a ? `Saldrá en ${a}` : 'Sin fecha de salida'),
-    fichaSeo: (t: string, a?: number) => `${t}${a ? ` (${a})` : ''}: plataformas, dónde jugar y precio`,
+    fichaSeo: (t: string, a?: number) => cabe(`${t}${a ? ` (${a})` : ''}`, ': plataformas, dónde jugar y precio', ': dónde jugar y precio', ': dónde jugar'),
     fichaDescripcion: (t: string, u: string) => `${t}, videojuego de ${u}: de qué va, plataformas, dónde jugarlo hoy y precios en PC.`,
     portada: (t: string) => `Portada de ${t}`,
     captura: (t: string, n: number) => `Captura ${n} de ${t}`,
@@ -979,7 +984,7 @@ export const ES = {
   },
   rankings: {
     titulo: 'Rankings',
-    tituloSeo: 'Rankings de Marvel y DC: las mejores películas y series según TMDB',
+    tituloSeo: 'Las mejores películas y series de Marvel y DC: rankings',
     descripcion: 'Las películas y series de Marvel y DC ordenadas por su nota en TMDB, por universo, tipo y década, y los actores y villanos que más aparecen.',
     intro: 'Las notas son las que dan los usuarios de TMDB; los recuentos salen de las fichas de la colección.',
     pie: 'Rankings',
@@ -1006,7 +1011,7 @@ export const ES = {
   },
   poscreditos: {
     titulo: 'Escenas poscréditos',
-    tituloSeo: 'Escenas poscréditos de Marvel y DC: en qué películas hay que quedarse',
+    tituloSeo: 'Escenas poscréditos de Marvel y DC: qué películas las tienen',
     descripcion: 'Qué películas de Marvel y DC tienen escena durante o después de los créditos, sin spoilers: filtra por universo y por momento.',
     intro: '¿Hay que quedarse en la butaca? Aquí se dice cuándo merece la pena esperar, sin contar qué pasa.',
     pie: 'Escenas poscréditos',
@@ -1027,7 +1032,7 @@ export const ES = {
   },
   maraton: {
     titulo: 'Planificador de maratones',
-    tituloSeo: 'Planificador de maratones: cuántas horas son Marvel y DC y cómo repartirlas',
+    tituloSeo: 'Cuántas horas duran Marvel y DC: planificador de maratones',
     descripcion: 'Calcula cuántas horas son una saga, una sección o tu propia lista de Marvel y DC, y repártelas en sesiones con descansos. Compártelo con un enlace.',
     intro: 'Elige qué quieres ver, di cuánto aguantas por sesión y te lo repartimos con sus descansos. Las temporadas se pueden partir entre capítulos; las películas, no.',
     pie: 'Planificador de maratones',
@@ -1197,8 +1202,8 @@ export const ES = {
     cinesEeuu: 'Cines en Estados Unidos',
     nota: (f: string) => `Fechas previstas, que pueden cambiar. Datos de TMDB del ${f}; se actualizan cada semana.`,
     masDe: (u: string) => `Más estrenos de ${u}`,
-    tituloEstreno: (t: string) => `${t}: fecha de estreno, sinopsis y tráiler`,
-    tituloEstrenoPeli: (t: string) => `${t}: estreno, duración y escenas poscréditos`,
+    tituloEstreno: (t: string) => cabe(t, ': fecha de estreno, sinopsis y tráiler', ': fecha de estreno y tráiler', ': fecha de estreno'),
+    tituloEstrenoPeli: (t: string) => cabe(t, ': estreno, duración y escenas poscréditos', ': fecha de estreno y duración', ': fecha de estreno'),
     // Preguntas rápidas (películas)
     faq: 'Preguntas rápidas',
     faqCuando: (t: string) => `¿Cuándo se estrena ${t}?`,
@@ -1554,7 +1559,7 @@ export const EN: Textos = {
   },
   plataformas: {
     titulo: 'Where to watch Marvel and DC',
-    tituloSeo: 'Where to watch Marvel and DC in the US: Disney+, HBO Max, Netflix and Prime Video',
+    tituloSeo: 'Where to watch Marvel and DC in the US: Disney+, HBO Max…',
     descripcion: 'Which Marvel and DC movies and shows are included with Disney+, HBO Max, Netflix and Prime Video in the US, updated every week.',
     intro: 'Pick a streaming service to see which Marvel and DC titles are included with a subscription in the US.',
     pie: 'Where to watch by service',
@@ -1598,6 +1603,7 @@ export const EN: Textos = {
     tipo: { equipo: 'Team or organization', lugar: 'Place', objeto: 'Object or material', concepto: 'Concept' },
     tipoBuscador: 'Wiki',
     entradaSeo: (n, u) => `${n}: ${u} wiki`,
+    entradaDescripcion: (resumen, n, u) => (resumen.length >= 90 ? resumen : `${resumen} ${n}: what it is and which ${u} films and series it appears in.`),
     miembros: 'Related characters',
     relacionadas: 'In the Wiki',
     dondeAparece: 'Where it appears',
@@ -1641,7 +1647,7 @@ export const EN: Textos = {
     tituloSeo: (u) => `${u} sagas and collections`,
     descripcionSeo: (u) => `${u} sagas, trilogies and collections, with all their films and series in order.`,
     unica: 'Sagas',
-    sagaSeo: (s, u) => `${s}: films and series in order · ${u}`,
+    sagaSeo: (s, u) => cabe(s, `: films and series in order · ${u}`, ': films and series in order', ': in order'),
     sagaDescripcion: (s, n, u) => `${s}: all ${n} ${u} films and series, in order.`,
     vacia: 'No titles in this saga yet.',
   },
@@ -1732,6 +1738,8 @@ export const EN: Textos = {
     ariaCompara: (s) => `Chart: each ${s} title’s position in story order and release order`,
   },
   portada: {
+    tituloSeo: 'Heroteca: Marvel and DC movies and series in order',
+    h1: 'Every Marvel and DC movie and series, in order',
     descripcion: 'Every Marvel and DC film and series in order: the MCU in chronological order, the DC Extended Universe, the Arrowverse episode by episode, animation, characters and sagas.',
     guias: 'Guides to get started',
     guiasTexto: 'The usual questions, answered: where to start, what order to watch in and what year each story takes place.',
@@ -1746,7 +1754,7 @@ export const EN: Textos = {
     obras: (n) => `${n} ${n === 1 ? 'work' : 'works'}`,
     titulosEn: (n) => `${n} ${n === 1 ? 'title' : 'titles'} on Heroteca`,
     tituloActor: (n) => `${n}: roles in Marvel and DC`,
-    descripcionActor: (n, num, personajes) => `${n}’s ${num} roles in Marvel and DC films and series${personajes ? `: ${personajes}` : ''}.`,
+    descripcionActor: (n, num, personajes) => `${n}’s ${num} roles in Marvel and DC films and series${personajes ? `: ${personajes}` : ''}. Every appearance, in release order.`,
     como: (p) => `as ${p}`,
     papeles: 'Roles',
     cameos: (n: number) => (n === 1 ? 'One more brief appearance' : `${n} more brief appearances`),
@@ -1893,7 +1901,7 @@ export const EN: Textos = {
   comics: {
     titulo: 'Comics',
     tituloGeneral: 'Key Marvel and DC comics',
-    tituloSeoGeneral: 'Key Marvel and DC comics: what to read, reading order and editions',
+    tituloSeoGeneral: 'Key Marvel and DC comics: what to read and reading order',
     descripcionGeneral: (n) => `${n} essential Marvel and DC comics: what they are about, which films and series they inspired, what order to read them in and their Spanish editions.`,
     introGeneral: (n) => `${n} story arcs, runs and graphic novels worth knowing: the ones that changed comics and the ones behind films and series. Each page lists its Spanish editions.`,
     tituloUniverso: (u) => `Key ${u} comics`,
@@ -1918,7 +1926,7 @@ export const EN: Textos = {
     decadaTexto: (d) => `${d}s`,
     contador: (n, t) => (n === t ? `${t} comics` : `${n} of ${t} comics`),
     ninguno: 'No comics match these filters.',
-    fichaSeo: (t, a) => `${t} (${a}): synopsis, reading order and editions`,
+    fichaSeo: (t, a) => cabe(`${t} (${a})`, ': synopsis, reading order and editions', ': synopsis and reading order', ': reading order', ': synopsis'),
     fichaDescripcion: (t, u) => `${t}, a ${u} comic: what it is about, creators, the films it inspired, reading order and Spanish editions.`,
     original: 'Spanish title',
     sinopsis: 'What it is about',
@@ -1982,7 +1990,7 @@ export const EN: Textos = {
     todosOpcion: 'All',
     ordenReciente: 'Newest',
     tituloGeneral: 'Marvel and DC video games',
-    tituloSeoGeneral: 'Every Marvel and DC video game: full list, where to play and prices',
+    tituloSeoGeneral: 'Every Marvel and DC video game: full list and prices',
     descripcionGeneral: (n) => `All ${n} Marvel and DC video games, from 1979 to today: filter by character, team, platform, decade or series and see where to play them and what they cost.`,
     introGeneral: (n) => `${n} Marvel and DC superhero games, from arcades and 8-bit computers to the current generation. Filter by character, team, platform, decade or series.`,
     verGeneral: 'See Marvel and DC together',
@@ -2004,7 +2012,7 @@ export const EN: Textos = {
     anunciados: 'Announced video games',
     sinFecha: 'TBA',
     saldra: (a) => (a ? `Out in ${a}` : 'No release date yet'),
-    fichaSeo: (t, a) => `${t}${a ? ` (${a})` : ''}: platforms, where to play and price`,
+    fichaSeo: (t, a) => cabe(`${t}${a ? ` (${a})` : ''}`, ': platforms, where to play and price', ': where to play and price', ': where to play'),
     fichaDescripcion: (t, u) => `${t}, a ${u} video game: what it is about, platforms, where to play it today and PC prices.`,
     portada: (t) => `${t} cover`,
     captura: (t, n) => `${t} screenshot ${n}`,
@@ -2229,7 +2237,7 @@ export const EN: Textos = {
   },
   rankings: {
     titulo: 'Rankings',
-    tituloSeo: 'Marvel and DC rankings: the best films and series according to TMDB',
+    tituloSeo: 'The best Marvel and DC films and series: rankings',
     descripcion: 'Marvel and DC films and series ranked by their TMDB rating, by universe, type and decade, plus the actors and villains who appear the most.',
     intro: 'Ratings come from TMDB users; the counts come from the collection’s pages.',
     pie: 'Rankings',
@@ -2277,7 +2285,7 @@ export const EN: Textos = {
   },
   maraton: {
     titulo: 'Marathon planner',
-    tituloSeo: 'Marathon planner: how many hours Marvel and DC take and how to split them',
+    tituloSeo: 'How long is the MCU? Marvel and DC marathon planner',
     descripcion: 'Work out how many hours a saga, a section or your own Marvel and DC list takes, and split it into sessions with breaks. Share it with a link.',
     intro: 'Choose what to watch, say how long you can last per session and we split it up with breaks. Seasons can be split between episodes; movies can’t.',
     pie: 'Marathon planner',
@@ -2444,8 +2452,8 @@ export const EN: Textos = {
     cinesEeuu: 'Cinemas in the United States',
     nota: (f) => `Expected dates, which may change. TMDB data from ${f}; updated weekly.`,
     masDe: (u) => `More upcoming ${u} releases`,
-    tituloEstreno: (t) => `${t}: release date, synopsis and trailer`,
-    tituloEstrenoPeli: (t) => `${t}: release date, runtime and post-credits scenes`,
+    tituloEstreno: (t) => cabe(t, ': release date, synopsis and trailer', ': release date and trailer', ': release date'),
+    tituloEstrenoPeli: (t) => cabe(t, ': release date, runtime and post-credits scenes', ': release date and runtime', ': release date'),
     faq: 'Quick answers',
     faqCuando: (t) => `When does ${t} come out?`,
     faqCuandoR: (es, us) =>

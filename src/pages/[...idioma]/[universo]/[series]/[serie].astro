@@ -140,7 +140,7 @@ const urlPagina = `/${universo.id}/series/${props.serie}/`;
       {seccion && <><span aria-hidden="true">›</span><a href={`/${universo.id}/${seccion.id}/`}>{seccion.nombre}</a></>}
     </nav>
     <div class="cabecera">
-      {(primera.portada || primera.m.posterTmdb) && <Caratula t={primera} ancho={180} cargaInmediata alt={tx.ficha.cartel(nombre)} class="cartel" />}
+      {(primera.portada || primera.m.posterTmdb) && <Caratula t={primera} ancho={180} cargaInmediata principal alt={tx.ficha.cartel(nombre)} class="cartel" />}
       <div>
         <h1>{s.h1(nombre)}</h1>
         {primera.d.tituloOriginal && <p class="original">{primera.d.tituloOriginal}</p>}

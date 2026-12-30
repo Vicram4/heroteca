@@ -45,6 +45,8 @@ const universos = await universosActivos();
 const uBase = universos.find((u) => u.id === e.universo);
 const u = uBase && universoLoc(uBase, idioma);
 const estado = estadoEstreno(e, pais);
+const otro = idioma === 'en' ? 'es' : 'en';
+const otroIndexable = Boolean(textosEstreno(e, otro).sinopsis) && estadoEstreno(e, paisDe(otro)) !== 'sinFecha';
 const larga = (dia: string) => new Date(`${dia}T00:00:00Z`).toLocaleDateString(LOCALE[idioma], { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 const dia = fechaDe(e, pais);
 const tipoTexto = e.tipo === 'pelicula' ? nombreTipo('pelicula', idioma) : enEmision(e) ? p.enEmision : (e.temporada ?? 1) > 1 ? p.temporadaNueva(e.temporada ?? 1) : p.serieNueva;
@@ -82,11 +84,12 @@ const actualizado = larga(fechaProximamente().toISOString().slice(0, 10));
 
 <Base
   titulo={esPeli ? p.tituloEstrenoPeli(x.titulo) : p.tituloEstreno(x.titulo)}
-  descripcion={x.sinopsis || p.descEstreno(x.titulo, larga(dia))}
+  descripcion={x.sinopsis.length >= 90 ? x.sinopsis : `${x.sinopsis} ${p.descEstreno(x.titulo, larga(dia))}`.trim()}
   universo={uBase}
   imagen={idioma === 'en' ? `/en/coming-soon/${e.ruta.en}/og.png` : `/proximamente/${e.ruta.es}/og.png`}
   tipoOg={e.tipo === 'pelicula' ? 'video.movie' : 'video.tv_show'}
   noIndexar={!x.sinopsis || estado === 'sinFecha'}
+  soloEsteIdioma={!otroIndexable}
   migas={[{ nombre: 'Heroteca', url: '/' }, { nombre: p.titulo, url: '/proximamente/' }, { nombre: x.titulo, url: enlaceEstreno(e) }]}
   datos={{
     '@context': 'https://schema.org',

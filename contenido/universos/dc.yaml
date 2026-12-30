@@ -63,11 +63,11 @@ secciones:
     nombre: Animación
     orden: estreno
     tituloSeo: Películas y series de animación de DC
-    descripcion: Películas y series animadas de DC, por orden de estreno.
+    descripcion: "Todas las películas y series animadas de DC, por orden de estreno: Batman, Superman, la Liga de la Justicia, los Jóvenes Titanes y más."
     idEn: animation
     nombreEn: Animation
     tituloSeoEn: DC animated films and series
-    descripcionEn: DC animated films and series, in release order.
+    descripcionEn: "Every DC animated film and series, in release order: Batman, Superman, the Justice League, the Teen Titans and more."
 # Grupos de la página «Relacionadas y sagas», por el campo `orden` de cada saga (desde ≤ orden < hasta).
 gruposSagas:
   - { titulo: Héroes, texto: "Las películas de cada héroe, según las páginas «pelis solo» de la colección.", tituloEn: Heroes, textoEn: "Each hero’s films, from the collection’s “solo films” pages.", desde: 0, hasta: 10 }

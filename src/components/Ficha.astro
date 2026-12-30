@@ -229,7 +229,7 @@ const continuaGuia = continua && GUIAS.find((g) => g.antesDe === continua.e.tmdb
     <div class="caratulas">
       {
         t.portada || m.posterTmdb ? (
-          <Caratula t={t} ancho={320} cargaInmediata alt={t.portada ? f.portadaColeccion(d.titulo) : f.cartel(d.titulo)} />
+          <Caratula t={t} ancho={320} cargaInmediata principal alt={t.portada ? f.portadaColeccion(d.titulo) : f.cartel(d.titulo)} />
         ) : (
           <div class="sin-portada" aria-hidden="true">
             <span>{tipoTexto}</span>

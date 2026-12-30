@@ -14,6 +14,7 @@ import barlow400 from '@fontsource/barlow/files/barlow-latin-400-normal.woff2?ur
 import barlow600 from '@fontsource/barlow/files/barlow-latin-600-normal.woff2?url';
 import condensada700 from '@fontsource/barlow-condensed/files/barlow-condensed-latin-700-normal.woff2?url';
 import condensada800 from '@fontsource/barlow-condensed/files/barlow-condensed-latin-800-normal.woff2?url';
+import { jsonSeguro } from '../lib/json';
 const fuentes = [barlow400, barlow600, condensada700, condensada800];
 
 interface Props {
@@ -28,6 +29,8 @@ interface Props {
   datos?: Record<string, unknown>;
   /** Pide a los buscadores que no la indexen (página de error) */
   noIndexar?: boolean;
+  /** La página del otro idioma no se indexa (p. ej. un estreno sin sinopsis): no se anuncia a los buscadores */
+  soloEsteIdioma?: boolean;
   /** Migas de pan (sin la página actual al final no hace falta: se añade sola) para los buscadores */
   migas?: { nombre: string; url: string }[];
 }
@@ -41,6 +44,7 @@ const {
   tipoOg = 'website',
   datos,
   noIndexar = false,
+  soloEsteIdioma = false,
   migas,
 } = Astro.props;
 // Descripción para buscadores: como mucho ~160 caracteres, sin partir palabras
@@ -59,7 +63,7 @@ const datosMigas = migas?.length
 const actualizado = new Date().toLocaleDateString(LOCALE[idioma], { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Europe/Madrid' });
 // Google corta los títulos de más de unos 60 caracteres: en los largos se quita « · Heroteca» para que se lea lo importante
 const MAX_TITULO = 60;
-const conMarca = titulo ? `${titulo} · ${SITE.nombre}` : `${SITE.nombre} · ${tx.lema}`;
+const conMarca = !titulo ? `${SITE.nombre} · ${tx.lema}` : titulo.startsWith(SITE.nombre) ? titulo : `${titulo} · ${SITE.nombre}`;
 const tituloPagina = titulo && conMarca.length > MAX_TITULO ? titulo : conMarca;
 const universos = await universosActivos();
 const canonica = new URL(Astro.url.pathname, Astro.site);
@@ -69,7 +73,8 @@ const rutaIngles = idioma === 'en' ? Astro.url.pathname : await rutaEn(Astro.url
 const alternativas = { es: new URL(rutaEspanol, SITE.url).href, en: new URL(rutaIngles, SITE.url).href };
 // Mientras la versión inglesa no esté publicada, sus páginas no se indexan
 const ocultar = noIndexar || (idioma === 'en' && !SITE.inglesPublicado);
-const otroIdioma = idioma === 'en' ? alternativas.es : alternativas.en;
+// La página de error es la misma en los dos idiomas: su botón lleva a la portada del otro
+const otroIdioma = Astro.url.pathname.startsWith('/404') ? new URL('/en/', SITE.url).href : idioma === 'en' ? alternativas.es : alternativas.en;
 const verBotonIdioma = SITE.inglesPublicado || idioma === 'en';
 ---
 
@@ -87,7 +92,7 @@ const verBotonIdioma = SITE.inglesPublicado || idioma === 'en';
     {/* Indexables: permiso para mostrar imágenes grandes y fragmentos largos (Google Discover y resultados enriquecidos) */}
     {ocultar ? <meta name="robots" content="noindex" /> : <><link rel="canonical" href={canonica} /><meta name="robots" content="max-image-preview:large, max-snippet:-1, max-video-preview:-1" /></>}
     {
-      SITE.inglesPublicado && !noIndexar && (
+      SITE.inglesPublicado && !noIndexar && !soloEsteIdioma && (
         <>
           <link rel="alternate" hreflang="es" href={alternativas.es} />
           <link rel="alternate" hreflang="en" href={alternativas.en} />
@@ -107,10 +112,12 @@ const verBotonIdioma = SITE.inglesPublicado || idioma === 'en';
     <meta property="og:url" content={canonica} />
     <meta property="og:site_name" content={SITE.nombre} />
     <meta property="og:locale" content={LOCALE[idioma].replace('-', '_')} />
+    {SITE.inglesPublicado && !noIndexar && !soloEsteIdioma && <meta property="og:locale:alternate" content={LOCALE[idioma === 'en' ? 'es' : 'en'].replace('-', '_')} />}
     {imagen && <meta property="og:image" content={new URL(imagen, Astro.site)} />}
+    {imagen && <meta property="og:image:alt" content={titulo ?? SITE.nombre} />}
     <meta name="twitter:card" content={imagen ? 'summary_large_image' : 'summary'} />
-    {datos && <script type="application/ld+json" set:html={JSON.stringify(datos)} />}
-    {datosMigas && <script type="application/ld+json" set:html={JSON.stringify(datosMigas)} />}
+    {datos && <script type="application/ld+json" set:html={jsonSeguro(datos)} />}
+    {datosMigas && <script type="application/ld+json" set:html={jsonSeguro(datosMigas)} />}
     <meta name="theme-color" content="#1a1d24" media="(prefers-color-scheme: dark)" />
     <meta name="theme-color" content="#f3f4f7" media="(prefers-color-scheme: light)" />
     <!-- Aplica el tema guardado antes de pintar, para que no parpadee -->
