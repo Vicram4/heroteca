@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-28",
+ "fecha": "2026-12-31",
  "fuente": "Grand Comics Database (comics.org), CC BY-SA 4.0",
  "series": {
   "17672": {
@@ -231,7 +231,7 @@
    "hasta": 1993,
    "numeros": 1,
    "formato": "one-shot",
-   "fecha": "2026-12-07"
+   "fecha": "2026-12-31"
   },
   "64774": {
    "nombre": "The Sandman",
@@ -253,7 +253,7 @@
    "hasta": null,
    "numeros": 9,
    "formato": "Serie Regular",
-   "fecha": "2026-11-29"
+   "fecha": "2026-12-31"
   },
   "64799": {
    "nombre": "Batman: Silencio",
@@ -264,7 +264,7 @@
    "hasta": null,
    "numeros": 1,
    "formato": null,
-   "fecha": "2026-12-07"
+   "fecha": "2026-12-31"
   },
   "64822": {
    "nombre": "Flashpoint",
@@ -275,7 +275,7 @@
    "hasta": 2012,
    "numeros": 4,
    "formato": null,
-   "fecha": "2026-12-28"
+   "fecha": "2026-12-31"
   },
   "64840": {
    "nombre": "Batman: Año Uno",
@@ -297,7 +297,7 @@
    "hasta": null,
    "numeros": 1,
    "formato": null,
-   "fecha": "2026-11-29"
+   "fecha": "2026-12-31"
   },
   "65048": {
    "nombre": "Batman: El Regreso del Caballero Oscuro",
@@ -308,7 +308,7 @@
    "hasta": null,
    "numeros": 1,
    "formato": null,
-   "fecha": "2026-11-29"
+   "fecha": "2026-12-31"
   },
   "67157": {
    "nombre": "La Cosa del Pantano de Alan Moore",
@@ -319,7 +319,7 @@
    "hasta": 2011,
    "numeros": 2,
    "formato": null,
-   "fecha": "2026-12-07"
+   "fecha": "2026-12-31"
   },
   "67951": {
    "nombre": "Batman: El Largo Halloween",
@@ -341,7 +341,7 @@
    "hasta": null,
    "numeros": 1,
    "formato": null,
-   "fecha": "2026-11-29"
+   "fecha": "2026-12-31"
   },
   "68245": {
    "nombre": "La Cosa del Pantano de Alan Moore",
@@ -352,7 +352,7 @@
    "hasta": null,
    "numeros": 1,
    "formato": null,
-   "fecha": "2026-12-07"
+   "fecha": "2026-12-31"
   },
   "72622": {
    "nombre": "V de Vendetta",
@@ -363,7 +363,7 @@
    "hasta": null,
    "numeros": 1,
    "formato": "Número Único",
-   "fecha": "2026-11-29"
+   "fecha": "2026-12-31"
   },
   "73536": {
    "nombre": "Superman: Hijo Rojo",
@@ -385,7 +385,7 @@
    "hasta": null,
    "numeros": 1,
    "formato": "Número Único",
-   "fecha": "2026-12-28"
+   "fecha": "2026-12-31"
   },
   "73543": {
    "nombre": "Y, el Último Hombre",
@@ -396,7 +396,7 @@
    "hasta": null,
    "numeros": 10,
    "formato": "Serie Limitada",
-   "fecha": "2026-11-29"
+   "fecha": "2026-12-31"
   },
   "75184": {
    "nombre": "All Star Superman",
@@ -451,7 +451,7 @@
    "hasta": 2014,
    "numeros": 1,
    "formato": "Número Único",
-   "fecha": "2026-12-07"
+   "fecha": "2026-12-31"
   },
   "78742": {
    "nombre": "La Cosa del Pantano de Alan Moore",
@@ -506,7 +506,7 @@
    "hasta": 2014,
    "numeros": 1,
    "formato": "Número Único",
-   "fecha": "2026-12-07"
+   "fecha": "2026-12-31"
   },
   "81629": {
    "nombre": "Batman: Bajo la Capucha",
@@ -517,7 +517,7 @@
    "hasta": null,
    "numeros": 3,
    "formato": "Serie Limitada",
-   "fecha": "2026-11-29"
+   "fecha": "2026-12-31"
   },
   "82635": {
    "nombre": "Liga de la Justicia: El Trono de Atlantis",
@@ -550,7 +550,7 @@
    "hasta": 2015,
    "numeros": 1,
    "formato": "Número Único",
-   "fecha": "2026-12-07"
+   "fecha": "2026-12-31"
   },
   "85811": {
    "nombre": "Marvel Limited Edition. Los Eternos de Jack Kirby",
@@ -756,20 +756,20 @@
   "el-regreso-del-caballero-oscuro": "2026-12-14",
   "el-trono-de-atlantis": "2026-12-14",
   "escuadron-suicida-1987": "2026-12-14",
-  "flashpoint": "2026-12-07",
-  "hellblazer-habitos-peligrosos": "2026-12-07",
-  "hush": "2026-12-07",
-  "kingdom-come": "2026-12-07",
-  "knightfall": "2026-12-07",
-  "la-broma-asesina": "2026-12-07",
-  "la-corte-de-los-buhos": "2026-12-07",
-  "la-cosa-del-pantano-alan-moore": "2026-12-07",
-  "la-muerte-de-superman": "2026-12-07",
-  "la-noche-mas-oscura": "2026-12-07",
-  "la-nueva-frontera": "2026-12-07",
-  "liga-de-la-justicia-origen": "2026-12-07",
-  "linterna-verde-flecha-verde": "2026-12-07",
-  "lucifer-de-mike-carey": "2026-12-07",
+  "flashpoint": "2026-12-31",
+  "hellblazer-habitos-peligrosos": "2026-12-31",
+  "hush": "2026-12-31",
+  "kingdom-come": "2026-12-31",
+  "knightfall": "2026-12-31",
+  "la-broma-asesina": "2026-12-31",
+  "la-corte-de-los-buhos": "2026-12-31",
+  "la-cosa-del-pantano-alan-moore": "2026-12-31",
+  "la-muerte-de-superman": "2026-12-31",
+  "la-noche-mas-oscura": "2026-12-31",
+  "la-nueva-frontera": "2026-12-31",
+  "liga-de-la-justicia-origen": "2026-12-31",
+  "linterna-verde-flecha-verde": "2026-12-31",
+  "lucifer-de-mike-carey": "2026-12-31",
   "preacher": "2026-12-07",
   "shazam-de-johns": "2026-12-07",
   "supergirl-mujer-del-manana": "2026-12-07",

@@ -942,6 +942,102 @@
     "id": "x-men-2",
     "modo": "plataforma",
     "plataforma": "fuboTV"
+   },
+   {
+    "fecha": "2026-12-31",
+    "id": "aquaman",
+    "modo": "plataforma",
+    "plataforma": "Tivify"
+   },
+   {
+    "fecha": "2026-12-31",
+    "id": "batman-begins",
+    "modo": "plataforma",
+    "plataforma": "fuboTV"
+   },
+   {
+    "fecha": "2026-12-31",
+    "id": "batman-vs-superman-el-amanecer-de-la-justicia",
+    "modo": "plataforma",
+    "plataforma": "Atres Player"
+   },
+   {
+    "fecha": "2026-12-31",
+    "id": "batman-vs-superman-el-amanecer-de-la-justicia",
+    "modo": "plataforma",
+    "plataforma": "Atresplayer"
+   },
+   {
+    "fecha": "2026-12-31",
+    "id": "batman-vs-superman-el-amanecer-de-la-justicia",
+    "modo": "plataforma",
+    "plataforma": "Tivify"
+   },
+   {
+    "fecha": "2026-12-31",
+    "id": "catwoman",
+    "modo": "plataforma",
+    "plataforma": "Tivify"
+   },
+   {
+    "fecha": "2026-12-31",
+    "id": "el-escuadron-suicida",
+    "modo": "plataforma",
+    "plataforma": "Atres Player"
+   },
+   {
+    "fecha": "2026-12-31",
+    "id": "el-escuadron-suicida",
+    "modo": "plataforma",
+    "plataforma": "Tivify"
+   },
+   {
+    "fecha": "2026-12-31",
+    "id": "flash",
+    "modo": "plataforma",
+    "plataforma": "fuboTV"
+   },
+   {
+    "fecha": "2026-12-31",
+    "id": "men-in-black",
+    "modo": "plataforma",
+    "plataforma": "Tivify"
+   },
+   {
+    "fecha": "2026-12-31",
+    "id": "men-in-black-ii",
+    "modo": "plataforma",
+    "plataforma": "Tivify"
+   },
+   {
+    "fecha": "2026-12-31",
+    "id": "morbius",
+    "modo": "plataforma",
+    "plataforma": "Tivify"
+   },
+   {
+    "fecha": "2026-12-31",
+    "id": "the-batman",
+    "modo": "plataforma",
+    "plataforma": "Tivify"
+   },
+   {
+    "fecha": "2026-12-31",
+    "id": "wonder-woman-1984",
+    "modo": "plataforma",
+    "plataforma": "fuboTV"
+   },
+   {
+    "fecha": "2026-12-31",
+    "id": "wonder-woman-2017",
+    "modo": "plataforma",
+    "plataforma": "fuboTV"
+   },
+   {
+    "fecha": "2026-12-31",
+    "id": "x-men-la-decision-final",
+    "modo": "plataforma",
+    "plataforma": "fuboTV"
    }
   ],
   "salidas": [
@@ -1778,6 +1874,72 @@
     "id": "spider-man-un-nuevo-universo",
     "modo": "plataforma",
     "plataforma": "Movistar Plus+ Ficción Total"
+   },
+   {
+    "fecha": "2026-12-31",
+    "id": "batman-begins",
+    "modo": "plataforma",
+    "plataforma": "Prime Video"
+   },
+   {
+    "fecha": "2026-12-31",
+    "id": "el-caballero-oscuro",
+    "modo": "plataforma",
+    "plataforma": "Prime Video"
+   },
+   {
+    "fecha": "2026-12-31",
+    "id": "el-caballero-oscuro-la-leyenda-renace",
+    "modo": "plataforma",
+    "plataforma": "Prime Video"
+   },
+   {
+    "fecha": "2026-12-31",
+    "id": "el-hombre-de-acero",
+    "modo": "plataforma",
+    "plataforma": "Tivify"
+   },
+   {
+    "fecha": "2026-12-31",
+    "id": "escuadron-suicida",
+    "modo": "plataforma",
+    "plataforma": "Movistar Plus+"
+   },
+   {
+    "fecha": "2026-12-31",
+    "id": "kick-ass-2-con-un-par",
+    "modo": "plataforma",
+    "plataforma": "Netflix"
+   },
+   {
+    "fecha": "2026-12-31",
+    "id": "madame-web",
+    "modo": "plataforma",
+    "plataforma": "Tivify"
+   },
+   {
+    "fecha": "2026-12-31",
+    "id": "v-de-vendetta",
+    "modo": "plataforma",
+    "plataforma": "Tivify"
+   },
+   {
+    "fecha": "2026-12-31",
+    "id": "venom",
+    "modo": "plataforma",
+    "plataforma": "fuboTV"
+   },
+   {
+    "fecha": "2026-12-31",
+    "id": "x-men",
+    "modo": "plataforma",
+    "plataforma": "fuboTV"
+   },
+   {
+    "fecha": "2026-12-31",
+    "id": "x-men-2",
+    "modo": "plataforma",
+    "plataforma": "fuboTV"
    }
   ]
  },
@@ -2790,6 +2952,42 @@
     "id": "x-men-2",
     "modo": "plataforma",
     "plataforma": "fuboTV"
+   },
+   {
+    "fecha": "2026-12-31",
+    "id": "batman",
+    "modo": "plataforma",
+    "plataforma": "Philo"
+   },
+   {
+    "fecha": "2026-12-31",
+    "id": "batman-begins",
+    "modo": "plataforma",
+    "plataforma": "fuboTV"
+   },
+   {
+    "fecha": "2026-12-31",
+    "id": "clayface",
+    "modo": "digital",
+    "plataforma": "Plex"
+   },
+   {
+    "fecha": "2026-12-31",
+    "id": "el-caballero-oscuro",
+    "modo": "plataforma",
+    "plataforma": "fuboTV"
+   },
+   {
+    "fecha": "2026-12-31",
+    "id": "spider-man-brand-new-day",
+    "modo": "plataforma",
+    "plataforma": "Netflix"
+   },
+   {
+    "fecha": "2026-12-31",
+    "id": "x-men-la-decision-final",
+    "modo": "plataforma",
+    "plataforma": "fuboTV"
    }
   ],
   "salidas": [
@@ -3728,6 +3926,36 @@
     "id": "spider-man-lejos-de-casa",
     "modo": "digital",
     "plataforma": "FlixFling"
+   },
+   {
+    "fecha": "2026-12-31",
+    "id": "el-regreso-de-la-cosa-del-pantano",
+    "modo": "plataforma",
+    "plataforma": "Xumo Play"
+   },
+   {
+    "fecha": "2026-12-31",
+    "id": "el-regreso-del-increible-hulk",
+    "modo": "plataforma",
+    "plataforma": "Xumo Play"
+   },
+   {
+    "fecha": "2026-12-31",
+    "id": "venom",
+    "modo": "plataforma",
+    "plataforma": "fuboTV"
+   },
+   {
+    "fecha": "2026-12-31",
+    "id": "x-men",
+    "modo": "plataforma",
+    "plataforma": "fuboTV"
+   },
+   {
+    "fecha": "2026-12-31",
+    "id": "x-men-2",
+    "modo": "plataforma",
+    "plataforma": "fuboTV"
    }
   ]
  }
