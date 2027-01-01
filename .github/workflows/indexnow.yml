@@ -23,11 +23,11 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0 # historial completo, para las fechas de alta de las fichas
           persist-credentials: false
-      - uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444 # v5.0.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '22'
           cache: npm
@@ -54,7 +54,7 @@ jobs:
           git pull --rebase
           git push
       - name: Recuperar la lista de la vez anterior
-        uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: indexnow-urls.txt
           key: indexnow-${{ github.run_id }}
@@ -62,7 +62,7 @@ jobs:
       - name: Enviar las páginas nuevas o modificadas
         run: node scripts/indexnow.mjs indexnow-urls.txt
       - name: Guardar la lista para la próxima vez
-        uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: indexnow-urls.txt
           key: indexnow-${{ github.run_id }}
